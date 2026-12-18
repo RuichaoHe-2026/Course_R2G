@@ -1,0 +1,9 @@
+export DESIGN_NAME = RCFilter
+export PLATFORM = nangate45
+export VERILOG_FILES = ${RTL_ROOT}/R00460__cognoscan__boostdsp/verilog/src/smallFilters/RCFilter.v
+export SDC_FILE = ${SOURCE_HOME}/p500_tight/work/C01518__RCFilter__boostdsp__nangate45__p2/constraint.sdc
+export ABC_AREA = 1
+export SYNTH_MEMORY_MAX_BITS = 131072
+export VERILOG_INCLUDE_DIRS = ${RTL_ROOT}/R00460__cognoscan__boostdsp ${RTL_ROOT}/R00460__cognoscan__boostdsp/verilog ${RTL_ROOT}/R00460__cognoscan__boostdsp/verilog/src ${RTL_ROOT}/R00460__cognoscan__boostdsp/verilog/src/smallFilters
+export DIE_AREA  = 0 0 36 36
+export CORE_AREA = 2 2 34 34

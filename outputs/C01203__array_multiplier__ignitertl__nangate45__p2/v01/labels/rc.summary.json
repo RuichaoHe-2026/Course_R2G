@@ -1,0 +1,79 @@
+{
+  "schema": "r2g2_rc_label_alignment_v1",
+  "design": "C01203__array_multiplier__ignitertl__nangate45__p2",
+  "source_dir": "${COURSE_ROOT}/outputs/C01203__array_multiplier__ignitertl__nangate45__p2/v01/labels/rc_raw_from_spef",
+  "raw_physical_values": true,
+  "label_transform": "none",
+  "source_files": {
+    "ground_cap": {
+      "path": "${COURSE_ROOT}/outputs/C01203__array_multiplier__ignitertl__nangate45__p2/v01/labels/rc_raw_from_spef/ground_cap.csv",
+      "sha256": "38c07cf6f50b3b3fc870ad05991ac9b373658c39825fa2a63e92c928fb79fad7"
+    },
+    "net_coupling": {
+      "path": "${COURSE_ROOT}/outputs/C01203__array_multiplier__ignitertl__nangate45__p2/v01/labels/rc_raw_from_spef/net_coupling.csv",
+      "sha256": "ceccc629899d9d5d3c50415314fa48555eac81bf49467379bfe80cbdbe81e546"
+    },
+    "pin_net_resistance": {
+      "path": "${COURSE_ROOT}/outputs/C01203__array_multiplier__ignitertl__nangate45__p2/v01/labels/rc_raw_from_spef/pin_net_resistance.csv",
+      "sha256": "1e75ef32159bf32223a872777f9c436bb196ad9197cf2c87bcb280511a9ec637"
+    }
+  },
+  "ground_cap": {
+    "source_rows": 306,
+    "base_nets": 272,
+    "aligned_valid_nets": 261,
+    "missing_base_nets": 11,
+    "source_route_only_nets": 11
+  },
+  "coupling_cap": {
+    "source_rows": 452,
+    "aligned_unordered_pairs": 393,
+    "source_rows_with_unaligned_net": 25,
+    "self_pairs_skipped": 11,
+    "pt_storage": "two directed net->net edges per unordered pair",
+    "scope": "positive extracted pairs only"
+  },
+  "effective_resistance": {
+    "source_rows": 418,
+    "aligned_directed_edges": 213,
+    "source_rows_with_unaligned_net": 11,
+    "source_rows_with_unaligned_endpoint": 194,
+    "duplicate_equal_rows_skipped": 0
+  },
+  "stage_boundary": "source labels are post-route; only entities that exist in the post-synthesis base graph are retained",
+  "source_mode": "spef",
+  "spef_extraction": {
+    "schema": "r2g2_spef_rc_extraction_v1",
+    "source_spef": "${COURSE_ROOT}/inputs/openroad/C01203__array_multiplier__ignitertl__nangate45__p2/6_final.spef",
+    "source_spef_sha256": "74429fd6fe2ecebca8e8df90f91186de9c71e9c42579308b78a34e4aa23b8890",
+    "source_design": "C01203__array_multiplier__ignitertl__nangate45__p2",
+    "corner": "typ",
+    "input_cap_unit": "1 PF",
+    "input_res_unit": "1 OHM",
+    "output_cap_unit": "pF",
+    "output_res_unit": "ohm",
+    "net_rows": 306,
+    "coupling_pair_rows": 452,
+    "resistance_edge_rows": 418,
+    "unresolved_coupling_segments": 0,
+    "zero_coupling_segments_skipped": 672,
+    "parser_stats": {
+      "coupling_cap_segments": 1828,
+      "disconnected_pairs": 0,
+      "fallback_driver_nets": 0,
+      "fallback_sink_nets": 0,
+      "ground_cap_segments": 853,
+      "parallel_segments": 0,
+      "resistance_segments": 547,
+      "zero_ohm_segments": 0
+    },
+    "input_completeness": "complete",
+    "truncated_tail_recovery": {
+      "enabled": false,
+      "applied": false,
+      "dropped_net_count": 0
+    },
+    "raw_physical_values": true,
+    "label_transform": "none"
+  }
+}

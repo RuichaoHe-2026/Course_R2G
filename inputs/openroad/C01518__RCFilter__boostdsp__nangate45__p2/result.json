@@ -1,0 +1,16 @@
+{
+ "design": "C01518__RCFilter__boostdsp",
+ "platform": "nangate45",
+ "status": "pass",
+ "period_ns": 0.277,
+ "clock_k": 0.369,
+ "ref_delay_ns": 0.7494,
+ "timing_path_constrained": true,
+ "wns_ns": -0.188353,
+ "tns_ns": -1.28598,
+ "violated": true,
+ "cells": 207,
+ "utilization": 0.258029,
+ "signoff": "not run (DRC/LVS not checked for this re-run)",
+ "pilot_period_ns": 2.0
+}

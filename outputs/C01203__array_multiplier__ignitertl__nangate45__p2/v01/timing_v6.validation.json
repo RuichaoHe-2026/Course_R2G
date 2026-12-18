@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "schema": "r2g2_sta_timing_graph_validation_v1",
+  "stages": {
+    "floorplan": {
+      "sta_pin_count": 692,
+      "sta_port_count": 32,
+      "arc_count": 980,
+      "path_count": 64,
+      "path_occurrence_count": 1424,
+      "relation_counts": {
+        "sta_port|net_arc|sta_pin": 16,
+        "sta_pin|net_arc|sta_pin": 386,
+        "sta_pin|net_arc|sta_port": 16,
+        "sta_pin|cell_arc|sta_pin": 562
+      }
+    },
+    "placement": {
+      "sta_pin_count": 692,
+      "sta_port_count": 32,
+      "arc_count": 980,
+      "path_count": 64,
+      "path_occurrence_count": 1424,
+      "relation_counts": {
+        "sta_port|net_arc|sta_pin": 16,
+        "sta_pin|net_arc|sta_pin": 386,
+        "sta_pin|net_arc|sta_port": 16,
+        "sta_pin|cell_arc|sta_pin": 562
+      }
+    },
+    "cts": {
+      "sta_pin_count": 692,
+      "sta_port_count": 32,
+      "arc_count": 980,
+      "path_count": 64,
+      "path_occurrence_count": 1424,
+      "relation_counts": {
+        "sta_port|net_arc|sta_pin": 16,
+        "sta_pin|net_arc|sta_pin": 386,
+        "sta_pin|net_arc|sta_port": 16,
+        "sta_pin|cell_arc|sta_pin": 562
+      }
+    },
+    "route": {
+      "sta_pin_count": 692,
+      "sta_port_count": 32,
+      "arc_count": 980,
+      "path_count": 64,
+      "path_occurrence_count": 1424,
+      "relation_counts": {
+        "sta_port|net_arc|sta_pin": 16,
+        "sta_pin|net_arc|sta_pin": 386,
+        "sta_pin|net_arc|sta_port": 16,
+        "sta_pin|cell_arc|sta_pin": 562
+      }
+    }
+  },
+  "summary_file": "${COURSE_ROOT}/outputs/C01203__array_multiplier__ignitertl__nangate45__p2/v01/labels/timing_v6/timing_v6.summary.json"
+}

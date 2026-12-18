@@ -1,0 +1,112 @@
+{
+  "schema": "r2g2_opensta_timing_alignment_v2_path_preserving",
+  "design": "C01203__array_multiplier__ignitertl__nangate45__p2",
+  "directed": true,
+  "delay_semantics": {
+    "setup_delay_ns": "per-path incremental delay in one max path",
+    "hold_delay_ns": "per-path incremental delay in one min path",
+    "path_identity": "graph_id + path_id identifies a report path; path_edge_index orders its edge occurrences",
+    "path_type_id_map": {
+      "max_setup": 0,
+      "min_hold": 1
+    }
+  },
+  "slack_semantics": {
+    "setup_slack_ns": "minimum endpoint slack observed in max paths",
+    "hold_slack_ns": "minimum endpoint slack observed in min paths"
+  },
+  "point_arrival_semantics": {
+    "setup_point_arrival_ns": "latest OpenSTA Time observed for this point over max paths",
+    "hold_point_arrival_ns": "earliest OpenSTA Time observed for this point over min paths",
+    "setup_path_id": "path_id supplying setup_point_arrival_ns for this point",
+    "hold_path_id": "path_id supplying hold_point_arrival_ns for this point"
+  },
+  "parse": {
+    "blocks": 32,
+    "parsed_paths": 32,
+    "skipped_blocks": 0,
+    "type_mismatches": 0,
+    "paths_by_type": {
+      "max": 16,
+      "min": 16
+    },
+    "source_reports": [
+      {
+        "path": "${COURSE_ROOT}/inputs/opensta/C01203__array_multiplier__ignitertl__nangate45__p2/paths_max.rpt",
+        "path_type": "max",
+        "sha256": "e139986eb936014875408dd68c0fdf8f6d3ce86d88c4a057e45badcc69bded86",
+        "blocks": 16,
+        "parsed_paths": 16,
+        "skipped_blocks": 0
+      },
+      {
+        "path": "${COURSE_ROOT}/inputs/opensta/C01203__array_multiplier__ignitertl__nangate45__p2/paths_min.rpt",
+        "path_type": "min",
+        "sha256": "327184888a9f956befe03001760e08b2cddefd98db8846cadb4929d4786aebbf",
+        "blocks": 16,
+        "parsed_paths": 16,
+        "skipped_blocks": 0
+      }
+    ],
+    "timing_point_count": 257,
+    "directed_edge_occurrence_count": 712,
+    "unique_directed_endpoint_pair_count": 266,
+    "parse_success_ratio": 1.0,
+    "verified_no_constrained_paths": false
+  },
+  "alignment": {
+    "report_timing_points": 257,
+    "mapped_timing_points": 203,
+    "verified_inserted_timing_points": 54,
+    "rejected_timing_points": 0,
+    "point_alignment_ratio": 0.7898832684824902,
+    "source_consistency_ratio": 1.0,
+    "parsed_paths": 32,
+    "fully_source_consistent_paths": 32,
+    "paths_with_contracted_inserted_cells": 32,
+    "path_source_consistency_ratio": 1.0,
+    "report_directed_edges": 712,
+    "mapped_directed_edges": 568,
+    "aligned_path_edge_occurrences": 568,
+    "edge_alignment_ratio": 0.797752808988764,
+    "relation_edge_counts": {
+      "io_pin|timing_path|pin": 32,
+      "pin|timing_path|pin": 504,
+      "pin|timing_path|io_pin": 32
+    },
+    "verified_inserted_point_examples": [
+      "input1/A",
+      "input1/Z",
+      "input11/A",
+      "input11/Z",
+      "input12/A",
+      "input12/Z",
+      "input13/A",
+      "input13/Z",
+      "input14/A",
+      "input14/Z",
+      "input15/A",
+      "input15/Z",
+      "input16/A",
+      "input16/Z",
+      "input9/A",
+      "input9/Z",
+      "output17/A",
+      "output17/Z",
+      "output18/A",
+      "output18/Z"
+    ],
+    "rejected_point_examples": [],
+    "missing_edge_examples": []
+  },
+  "finite_endpoint_labels": {
+    "pin_setup": 0,
+    "pin_hold": 0,
+    "pin_setup_point_arrival": 116,
+    "pin_hold_point_arrival": 86,
+    "io_pin_setup": 16,
+    "io_pin_hold": 16,
+    "io_pin_setup_point_arrival": 18,
+    "io_pin_hold_point_arrival": 23
+  }
+}

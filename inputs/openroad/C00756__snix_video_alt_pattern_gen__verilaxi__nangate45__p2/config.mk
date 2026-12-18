@@ -1,0 +1,9 @@
+export DESIGN_NAME = snix_video_alt_pattern_gen
+export PLATFORM = nangate45
+export VERILOG_FILES = ${RTL_ROOT}/R00009__nelsoncsc__verilaxi/rtl/video/snix_video_pkg.sv ${RTL_ROOT}/R00009__nelsoncsc__verilaxi/rtl/video/snix_video_alt_pattern_gen.sv ${RTL_ROOT}/R00009__nelsoncsc__verilaxi/rtl/video/snix_video_pattern_gen.sv
+export SDC_FILE = ${SOURCE_HOME}/p500_tight/work/C00756__snix_video_alt_pattern_gen__verilaxi__nangate45__p2/constraint.sdc
+export ABC_AREA = 1
+export SYNTH_MEMORY_MAX_BITS = 131072
+export VERILOG_INCLUDE_DIRS = ${RTL_ROOT}/R00009__nelsoncsc__verilaxi ${RTL_ROOT}/R00009__nelsoncsc__verilaxi/rtl ${RTL_ROOT}/R00009__nelsoncsc__verilaxi/rtl/video
+export DIE_AREA  = 0 0 36 36
+export CORE_AREA = 2 2 34 34

@@ -1,0 +1,43 @@
+{
+  "schema": "verified_slew_engine_v1",
+  "complete": true,
+  "engine_regression": {
+    "status": "PASS",
+    "engine": "${SOURCE_ROOT}/OpenSTA/tools/OpenSTA-73a798ece0e97f6336008c6a49f7296615219214/app/sta",
+    "engine_sha256": "5452d106dff80a0fa33fc84664e022017bdfb9ebea7bd633b50ae88cf50fec20",
+    "driver_slew": [
+      0.744575560093,
+      0.744575560093,
+      0.341987192631,
+      0.341987192631
+    ],
+    "receiver_count": 64,
+    "max_ratio_error": 2.0012945367575696e-07,
+    "std_lib_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "ram_lib_sha256": "52bec9c35e3ed922459e336aa0e3f9a9e90c1caff6a6d9fff1743902e00e5dce",
+    "fixture_sha256": "027a7eab49cbe32867c7720fd7fdee25cbc635531c41bdc546884a4f82ff1bf8"
+  },
+  "config": "${SOURCE_ROOT}/configs/pilot500_runtime/C01203__array_multiplier__ignitertl__nangate45__p2.json",
+  "started_unix": 1792785472.8756356,
+  "original_reports_modified": false,
+  "completed_unix": 1792785473.3787873,
+  "input_sha256": {
+    "${DATASET_ROOT}/nangate45_pilot500/C01203__array_multiplier__ignitertl__nangate45__p2/5_route.def": "17df9ff6baaa539b7c27b57f79a4766c7a1b9c6d7ee6cf421fe2435f3a10e3db",
+    "${DATASET_ROOT}/nangate45_pilot500/C01203__array_multiplier__ignitertl__nangate45__p2/constraint.sdc": "711b2731bff423b78e347620b9275c2ce391aec75162ba71b8572e83c6e447be",
+    "${DATASET_ROOT}/nangate45_pilot500/C01203__array_multiplier__ignitertl__nangate45__p2/6_final.spef": "74429fd6fe2ecebca8e8df90f91186de9c71e9c42579308b78a34e4aa23b8890",
+    "${DATASET_ROOT}/nangate45/lib/NangateOpenCellLibrary_typical.lib": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "${DATASET_ROOT}/nangate45/lef/NangateOpenCellLibrary.tech.lef": "834a79295054cd4209178d1bade67c353863c47bb4b3c22ee38b862b7cec37f2",
+    "${DATASET_ROOT}/nangate45/lef/NangateOpenCellLibrary.macro.mod.lef": "a43aea339f12a57a63497783e508ba16f3da2dc056d3247dec7d99707c2dedef"
+  },
+  "output_sha256": {
+    "pin_timing.rpt": "5a8a7602f8802a408dc7fc51b204d7e7aebbd391e946534faf5efcbce8ffbbf0",
+    "timing.sdf": "3ddca65e0df8ecfdff6afa81998b8c46efacf79ba1b124759505033f8d4ca862",
+    "paths_max.rpt": "e139986eb936014875408dd68c0fdf8f6d3ce86d88c4a057e45badcc69bded86",
+    "paths_min.rpt": "327184888a9f956befe03001760e08b2cddefd98db8846cadb4929d4786aebbf",
+    "paths_early_rise.rpt": "3e37efc68df9700ceac73ea97b873337a7a6642d7975259763b3529b53eb6cd3",
+    "paths_early_fall.rpt": "6f347cea528e11ea11b31a5226138e159d0c1752de2dde73f086de8d5382b2c7",
+    "paths_late_rise.rpt": "27167e07fb77b910666176ebc63fc12713f93ace0b2fa89f6fa245abec5ef4d0",
+    "paths_late_fall.rpt": "52d5e389e7be96d221e0767d5b87080f05e6e9ac0a495091cb5c27c2b3406d44"
+  },
+  "route_verilog_sha256": "06d175fde98fd30a2ea77358657ddaa8b5db20aafb7e0ff19d8823daa0641c66"
+}

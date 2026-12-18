@@ -1,0 +1,11 @@
+{
+  "original_manifest_sha256": "290bbed8994b92802f3ed7559b18cf434c2766fc9ff43b14407956ae7cd29722",
+  "old_to_local": {
+    "${DATASET_ROOT}/nangate45_pilot500/C01518__RCFilter__boostdsp__nangate45__p2/5_route.def": "inputs/openroad/C01518__RCFilter__boostdsp__nangate45__p2/5_route.def",
+    "${DATASET_ROOT}/nangate45_pilot500/C01518__RCFilter__boostdsp__nangate45__p2/constraint.sdc": "inputs/openroad/C01518__RCFilter__boostdsp__nangate45__p2/constraint.sdc",
+    "${DATASET_ROOT}/nangate45_pilot500/C01518__RCFilter__boostdsp__nangate45__p2/6_final.spef": "inputs/openroad/C01518__RCFilter__boostdsp__nangate45__p2/6_final.spef",
+    "${DATASET_ROOT}/nangate45/lib/NangateOpenCellLibrary_typical.lib": "inputs/technology/nangate45/lib/NangateOpenCellLibrary_typical.lib",
+    "${DATASET_ROOT}/nangate45/lef/NangateOpenCellLibrary.tech.lef": "inputs/technology/nangate45/lef/NangateOpenCellLibrary.tech.lef",
+    "${DATASET_ROOT}/nangate45/lef/NangateOpenCellLibrary.macro.mod.lef": "inputs/technology/nangate45/lef/NangateOpenCellLibrary.macro.mod.lef"
+  }
+}

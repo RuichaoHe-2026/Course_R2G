@@ -1,0 +1,1110 @@
+{
+  "schema": "r2g2_target_stage_snapshot_v1",
+  "design_name": "C01203__array_multiplier__ignitertl__nangate45__p2",
+  "prediction_stage": "cts",
+  "snapshot_semantics": "target_stage_completion_delta; audit/auxiliary supervision only; must_not_be_loaded_as_prediction_input",
+  "model_input_feature_cutoff": "post_placement",
+  "model_input_coordinate_policy": "post_placement_standard_cell_coordinates_trusted",
+  "model_input_physical_feature_policy": {
+    "hpwl": true,
+    "congestion_inputs": true,
+    "gate_gate_geometry": true,
+    "all_route_derived_labels_shared": true
+  },
+  "gate_geom_edge_policy": "fixed_2p1um_same_grid_undirected_max_degree_5",
+  "transition": {
+    "before": {
+      "kind": "post_placement",
+      "path": "${COURSE_ROOT}/inputs/openroad/C01203__array_multiplier__ignitertl__nangate45__p2/3_place.def",
+      "sha256": "b503075db0a3548e6771c35e80e4eb38ccc35b0edd5126db9b9ee19f417833fa"
+    },
+    "after": {
+      "kind": "post_cts",
+      "path": "${COURSE_ROOT}/inputs/openroad/C01203__array_multiplier__ignitertl__nangate45__p2/4_cts.def",
+      "sha256": "8bb49d9c41a0c5611757424d41d95b58692a67ac1ef455162eb295933df5ebcf"
+    }
+  },
+  "before_physical_summary": {
+    "component_count": 292,
+    "net_count": 306,
+    "io_pin_count": 34,
+    "dbu_per_um": 2000.0,
+    "die_um": [
+      0.0,
+      0.0,
+      43.26,
+      43.26
+    ],
+    "track_statement_counts": [
+      228,
+      309,
+      228,
+      309,
+      228,
+      309,
+      154,
+      155,
+      154,
+      155,
+      154,
+      155,
+      53,
+      53,
+      53,
+      53,
+      26,
+      26,
+      26,
+      26
+    ],
+    "gcell_step_dbu": {
+      "x": 0,
+      "y": 0
+    }
+  },
+  "after_physical_summary": {
+    "component_count": 292,
+    "net_count": 306,
+    "io_pin_count": 34,
+    "dbu_per_um": 2000.0,
+    "die_um": [
+      0.0,
+      0.0,
+      43.26,
+      43.26
+    ],
+    "track_statement_counts": [
+      228,
+      309,
+      228,
+      309,
+      228,
+      309,
+      154,
+      155,
+      154,
+      155,
+      154,
+      155,
+      53,
+      53,
+      53,
+      53,
+      26,
+      26,
+      26,
+      26
+    ],
+    "gcell_step_dbu": {
+      "x": 0,
+      "y": 0
+    }
+  },
+  "component_delta": {
+    "summary": {
+      "added": 0,
+      "removed": 0,
+      "master_changed": 4,
+      "placement_or_orientation_changed": 68
+    },
+    "added": [],
+    "removed": [],
+    "master_changed": [
+      {
+        "inst_name": "input1",
+        "before_master": "BUF_X1",
+        "after_master": "BUF_X4"
+      },
+      {
+        "inst_name": "input10",
+        "before_master": "BUF_X1",
+        "after_master": "BUF_X8"
+      },
+      {
+        "inst_name": "input2",
+        "before_master": "BUF_X1",
+        "after_master": "BUF_X8"
+      },
+      {
+        "inst_name": "input9",
+        "before_master": "BUF_X1",
+        "after_master": "BUF_X32"
+      }
+    ],
+    "placement_or_orientation_changed": [
+      {
+        "inst_name": "_086_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "_087_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_093_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "_094_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "_096_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_097_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_099_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_104_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_108_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "_109_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_116_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_119_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "_120_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "_128_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "_133_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_135_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_137_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_144_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "orientation"
+        ],
+        "before": {
+          "x_um": 27.74,
+          "y_um": 1.4,
+          "orientation": "N"
+        },
+        "after": {
+          "x_um": 26.98,
+          "y_um": 2.8,
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "_146_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_154_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "_155_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_160_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "_162_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_165_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_168_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "_172_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "_173_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_174_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "_175_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_178_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_186_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_188_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "_189_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "_192_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_205_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "_206_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "_207_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "_215_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_216_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "_272_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_275_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "_276_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_277_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "_278_",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "input1",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "input13",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "input14",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "input2",
+        "changed_fields": [
+          "x_um",
+          "orientation"
+        ],
+        "before": {
+          "x_um": 30.02,
+          "orientation": "FN"
+        },
+        "after": {
+          "x_um": 31.16,
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "input3",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "output17",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "orientation"
+        ],
+        "before": {
+          "x_um": 28.12,
+          "y_um": 1.4,
+          "orientation": "N"
+        },
+        "after": {
+          "x_um": 27.93,
+          "y_um": 2.8,
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "output18",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "output20",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "output21",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "output23",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "output30",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "output31",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "output32",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "place53",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "place56",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "place58",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "place60",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "place62",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "place63",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "S"
+        },
+        "after": {
+          "orientation": "FS"
+        }
+      },
+      {
+        "inst_name": "place64",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "place65",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "place66",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "place68",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      },
+      {
+        "inst_name": "place69",
+        "changed_fields": [
+          "orientation"
+        ],
+        "before": {
+          "orientation": "FN"
+        },
+        "after": {
+          "orientation": "N"
+        }
+      }
+    ]
+  },
+  "io_pin_delta": {
+    "summary": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0
+    },
+    "added": [],
+    "removed": [],
+    "changed": []
+  },
+  "net_lineage": {
+    "summary": {
+      "before_net_count": 306,
+      "after_net_count": 306,
+      "name_added": 0,
+      "name_removed": 0,
+      "unchanged": 302,
+      "renamed": 0,
+      "split": 4,
+      "merged": 4,
+      "missing": 0,
+      "backend_only": 0,
+      "common_endpoint_count": 726,
+      "lost_endpoint_count": 0,
+      "new_endpoint_count": 0
+    },
+    "name_added": [],
+    "name_removed": [],
+    "renamed": [],
+    "split": [
+      {
+        "before_net": "gen_adder_rows[7].gen_adder_cols[0].op1",
+        "after_nets": [
+          "gen_adder_rows[7].gen_adder_cols[0].op1",
+          "gen_adder_rows[7].gen_adder_cols[0].op2"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "gen_adder_rows[7].gen_adder_cols[0].op1": 1,
+          "gen_adder_rows[7].gen_adder_cols[0].op2": 1
+        }
+      },
+      {
+        "before_net": "gen_adder_rows[7].gen_adder_cols[0].op2",
+        "after_nets": [
+          "gen_adder_rows[7].gen_adder_cols[0].op1",
+          "gen_adder_rows[7].gen_adder_cols[0].op2"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "gen_adder_rows[7].gen_adder_cols[0].op1": 1,
+          "gen_adder_rows[7].gen_adder_cols[0].op2": 1
+        }
+      },
+      {
+        "before_net": "gen_adder_rows[7].gen_adder_cols[1].op1",
+        "after_nets": [
+          "gen_adder_rows[7].gen_adder_cols[1].op1",
+          "gen_adder_rows[7].gen_adder_cols[1].op2"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "gen_adder_rows[7].gen_adder_cols[1].op1": 1,
+          "gen_adder_rows[7].gen_adder_cols[1].op2": 1
+        }
+      },
+      {
+        "before_net": "gen_adder_rows[7].gen_adder_cols[1].op2",
+        "after_nets": [
+          "gen_adder_rows[7].gen_adder_cols[1].op1",
+          "gen_adder_rows[7].gen_adder_cols[1].op2"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "gen_adder_rows[7].gen_adder_cols[1].op1": 1,
+          "gen_adder_rows[7].gen_adder_cols[1].op2": 1
+        }
+      }
+    ],
+    "merged": [
+      {
+        "after_net": "gen_adder_rows[7].gen_adder_cols[0].op1",
+        "before_nets": [
+          "gen_adder_rows[7].gen_adder_cols[0].op1",
+          "gen_adder_rows[7].gen_adder_cols[0].op2"
+        ],
+        "before_net_count": 2,
+        "anchor_counts": {
+          "gen_adder_rows[7].gen_adder_cols[0].op1": 1,
+          "gen_adder_rows[7].gen_adder_cols[0].op2": 1
+        }
+      },
+      {
+        "after_net": "gen_adder_rows[7].gen_adder_cols[0].op2",
+        "before_nets": [
+          "gen_adder_rows[7].gen_adder_cols[0].op1",
+          "gen_adder_rows[7].gen_adder_cols[0].op2"
+        ],
+        "before_net_count": 2,
+        "anchor_counts": {
+          "gen_adder_rows[7].gen_adder_cols[0].op1": 1,
+          "gen_adder_rows[7].gen_adder_cols[0].op2": 1
+        }
+      },
+      {
+        "after_net": "gen_adder_rows[7].gen_adder_cols[1].op1",
+        "before_nets": [
+          "gen_adder_rows[7].gen_adder_cols[1].op1",
+          "gen_adder_rows[7].gen_adder_cols[1].op2"
+        ],
+        "before_net_count": 2,
+        "anchor_counts": {
+          "gen_adder_rows[7].gen_adder_cols[1].op1": 1,
+          "gen_adder_rows[7].gen_adder_cols[1].op2": 1
+        }
+      },
+      {
+        "after_net": "gen_adder_rows[7].gen_adder_cols[1].op2",
+        "before_nets": [
+          "gen_adder_rows[7].gen_adder_cols[1].op1",
+          "gen_adder_rows[7].gen_adder_cols[1].op2"
+        ],
+        "before_net_count": 2,
+        "anchor_counts": {
+          "gen_adder_rows[7].gen_adder_cols[1].op1": 1,
+          "gen_adder_rows[7].gen_adder_cols[1].op2": 1
+        }
+      }
+    ],
+    "missing": [],
+    "backend_only": []
+  },
+  "alignment_key": {
+    "internal_pin": [
+      "inst_name",
+      "pin_name"
+    ],
+    "io_pin": [
+      "iopin_name"
+    ],
+    "warning": "pin_name alone is not unique"
+  }
+}

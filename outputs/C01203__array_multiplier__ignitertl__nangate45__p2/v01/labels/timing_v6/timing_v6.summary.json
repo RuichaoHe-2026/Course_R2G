@@ -1,0 +1,48 @@
+{
+  "schema": "r2g2_sta_timing_graph_summary_v1",
+  "graph_id": "C01203__array_multiplier__ignitertl__nangate45__p2",
+  "pin_timing": {
+    "record_count": 724,
+    "port_count": 32,
+    "source": "${COURSE_ROOT}/inputs/opensta/C01203__array_multiplier__ignitertl__nangate45__p2/pin_timing.rpt",
+    "sha256": "5a8a7602f8802a408dc7fc51b204d7e7aebbd391e946534faf5efcbce8ffbbf0"
+  },
+  "slew_source": {
+    "verified": true,
+    "manifest": "${COURSE_ROOT}/inputs/opensta/C01203__array_multiplier__ignitertl__nangate45__p2/timing_source_manifest.json",
+    "engine_sha256": "5452d106dff80a0fa33fc84664e022017bdfb9ebea7bd633b50ae88cf50fec20",
+    "schema": "verified_slew_engine_v1"
+  },
+  "slew_quality": {
+    "verified_source": true,
+    "raw_finite_channels": 2896,
+    "masked_unverified_channels": 0,
+    "masked_invalid_channels": 0
+  },
+  "sdf_arcs": {
+    "source": "${COURSE_ROOT}/inputs/opensta/C01203__array_multiplier__ignitertl__nangate45__p2/timing.sdf",
+    "sha256": "3ddca65e0df8ecfdff6afa81998b8c46efacf79ba1b124759505033f8d4ca862",
+    "raw_interconnect_count": 418,
+    "raw_iopath_count": 1154,
+    "unique_net_arc_count": 418,
+    "unique_cell_arc_count": 562,
+    "duplicate_or_conditional_variants_merged": 592,
+    "delay_semantics": "SDF min/max triplet at exported PVT; not independent MCMM corners"
+  },
+  "paths": {
+    "path_count": 64,
+    "path_occurrence_count": 1424,
+    "skipped_blocks": 0,
+    "missing_arc_occurrences": 0,
+    "fully_mapped_path_count": 64,
+    "path_count_by_channel": {
+      "early_rise": 16,
+      "early_fall": 16,
+      "late_rise": 16,
+      "late_fall": 16
+    }
+  },
+  "sta_pin_count": 692,
+  "sta_port_count": 32,
+  "legacy_timing_path_edges_retained": false
+}

@@ -1,0 +1,220 @@
+{
+  "schema": "r2g2_four_stage_validation_v4",
+  "status": "PASS",
+  "base_graph": {
+    "path": "${COURSE_ROOT}/outputs/C01203__array_multiplier__ignitertl__nangate45__p2/v01/base_graph/base_graph.pt",
+    "sha256": "ca1a010d53bd046fa267772351c4c7a78e14dae587b953954bb51f8914355653"
+  },
+  "shared_labels": {
+    "edges_net_net_Cc.csv": "3de32c640fa31055e06cf262cf91f7dd49d9725d87a9ccbd14406ddae1f7347b",
+    "edges_pin_pin_Reff.csv": "2e359c71f8ca3828d512f26abee2c07a6499655ed67215757cb88eb081284d8f",
+    "gate_con_IR.csv": "16425cd7d869e6c18a985be1be408084d1ec9d5d185afcb73ad18052afddc54a",
+    "iopin_timing.csv": "b8a3293705cd9b8dc65c3c75033dfdce0ae91f00c0b54010999cb121367ab33c",
+    "net_wirelength_Cg.csv": "33fd59e3048faea4d3819332403d633579394df7d98a0b1a8559561256e82fcd",
+    "pin_timing.csv": "430ca9c1fb1f22871fc217b1378bd7107ed77be6dc867d2f97a023dd6c1bb5aa",
+    "timing_paths.csv": "4d51d94971d3eb1c3636ece4ef8162d0b9e4865d344a69e81a07b0480889ab57"
+  },
+  "stages": {
+    "floorplan": {
+      "metadata.csv": 1,
+      "nodes_gate.csv": 200,
+      "nodes_net.csv": 272,
+      "nodes_iopin.csv": 32,
+      "nodes_pin.csv": 624,
+      "edges_gate_pin.csv": 624,
+      "edges_pin_net.csv": 624,
+      "edges_iopin_net.csv": 32,
+      "feature_source": "post_yosys",
+      "snapshot": {
+        "path": "${COURSE_ROOT}/outputs/C01203__array_multiplier__ignitertl__nangate45__p2/v01/stages/floorplan/stage_snapshot.json",
+        "component_delta": {
+          "added": 58,
+          "removed": 0,
+          "master_changed": 8,
+          "placement_or_orientation_changed": 0
+        },
+        "net_lineage": {
+          "before_net_count": 272,
+          "after_net_count": 272,
+          "name_added": 0,
+          "name_removed": 0,
+          "unchanged": 270,
+          "renamed": 0,
+          "split": 2,
+          "merged": 2,
+          "missing": 0,
+          "backend_only": 0,
+          "common_endpoint_count": 656,
+          "lost_endpoint_count": 0,
+          "new_endpoint_count": 2
+        }
+      }
+    },
+    "placement": {
+      "metadata.csv": 1,
+      "nodes_gate.csv": 200,
+      "nodes_net.csv": 272,
+      "nodes_iopin.csv": 32,
+      "nodes_pin.csv": 624,
+      "edges_gate_pin.csv": 624,
+      "edges_pin_net.csv": 624,
+      "edges_iopin_net.csv": 32,
+      "feature_source": "${COURSE_ROOT}/inputs/openroad/C01203__array_multiplier__ignitertl__nangate45__p2/2_floorplan.def",
+      "snapshot": {
+        "path": "${COURSE_ROOT}/outputs/C01203__array_multiplier__ignitertl__nangate45__p2/v01/stages/placement/stage_snapshot.json",
+        "component_delta": {
+          "added": 50,
+          "removed": 16,
+          "master_changed": 0,
+          "placement_or_orientation_changed": 184
+        },
+        "net_lineage": {
+          "before_net_count": 272,
+          "after_net_count": 306,
+          "name_added": 50,
+          "name_removed": 16,
+          "unchanged": 240,
+          "renamed": 0,
+          "split": 32,
+          "merged": 0,
+          "missing": 0,
+          "backend_only": 0,
+          "common_endpoint_count": 626,
+          "lost_endpoint_count": 32,
+          "new_endpoint_count": 100
+        }
+      }
+    },
+    "cts": {
+      "metadata.csv": 1,
+      "nodes_gate.csv": 200,
+      "nodes_net.csv": 272,
+      "nodes_iopin.csv": 32,
+      "nodes_pin.csv": 624,
+      "edges_gate_pin.csv": 624,
+      "edges_pin_net.csv": 624,
+      "edges_iopin_net.csv": 32,
+      "feature_source": "${COURSE_ROOT}/inputs/openroad/C01203__array_multiplier__ignitertl__nangate45__p2/3_place.def",
+      "snapshot": {
+        "path": "${COURSE_ROOT}/outputs/C01203__array_multiplier__ignitertl__nangate45__p2/v01/stages/cts/stage_snapshot.json",
+        "component_delta": {
+          "added": 0,
+          "removed": 0,
+          "master_changed": 4,
+          "placement_or_orientation_changed": 68
+        },
+        "net_lineage": {
+          "before_net_count": 306,
+          "after_net_count": 306,
+          "name_added": 0,
+          "name_removed": 0,
+          "unchanged": 302,
+          "renamed": 0,
+          "split": 4,
+          "merged": 4,
+          "missing": 0,
+          "backend_only": 0,
+          "common_endpoint_count": 726,
+          "lost_endpoint_count": 0,
+          "new_endpoint_count": 0
+        }
+      }
+    },
+    "route": {
+      "metadata.csv": 1,
+      "nodes_gate.csv": 200,
+      "nodes_net.csv": 272,
+      "nodes_iopin.csv": 32,
+      "nodes_pin.csv": 624,
+      "edges_gate_pin.csv": 624,
+      "edges_pin_net.csv": 624,
+      "edges_iopin_net.csv": 32,
+      "feature_source": "${COURSE_ROOT}/inputs/openroad/C01203__array_multiplier__ignitertl__nangate45__p2/4_cts.def",
+      "snapshot": {
+        "path": "${COURSE_ROOT}/outputs/C01203__array_multiplier__ignitertl__nangate45__p2/v01/stages/route/stage_snapshot.json",
+        "component_delta": {
+          "added": 497,
+          "removed": 0,
+          "master_changed": 0,
+          "placement_or_orientation_changed": 0
+        },
+        "net_lineage": {
+          "before_net_count": 306,
+          "after_net_count": 306,
+          "name_added": 0,
+          "name_removed": 0,
+          "unchanged": 300,
+          "renamed": 0,
+          "split": 6,
+          "merged": 6,
+          "missing": 0,
+          "backend_only": 0,
+          "common_endpoint_count": 726,
+          "lost_endpoint_count": 0,
+          "new_endpoint_count": 0
+        }
+      }
+    }
+  },
+  "direct_base_stage_snapshots": {
+    "placement": {
+      "path": "${COURSE_ROOT}/outputs/C01203__array_multiplier__ignitertl__nangate45__p2/v01/snapshots/base_to_placement_snapshot.json",
+      "lineage_summary": {
+        "base_net_count": 272,
+        "stage_net_count": 306,
+        "split_base_net_count": 34,
+        "renamed_base_net_count": 0,
+        "base_nets_with_inferred_backend_stage_nets": 0,
+        "inferred_backend_stage_net_count": 0,
+        "ambiguous_stage_net_count": 2,
+        "unaligned_base_net_count": 0,
+        "unassigned_stage_net_count": 2,
+        "transparent_added_component_count": 50,
+        "ignored_nontransparent_added_component_count": 58
+      }
+    },
+    "route": {
+      "path": "${COURSE_ROOT}/outputs/C01203__array_multiplier__ignitertl__nangate45__p2/v01/snapshots/base_to_route_snapshot.json",
+      "lineage_summary": {
+        "base_net_count": 272,
+        "stage_net_count": 306,
+        "split_base_net_count": 43,
+        "renamed_base_net_count": 0,
+        "base_nets_with_inferred_backend_stage_nets": 0,
+        "inferred_backend_stage_net_count": 0,
+        "ambiguous_stage_net_count": 11,
+        "unaligned_base_net_count": 0,
+        "unassigned_stage_net_count": 11,
+        "transparent_added_component_count": 50,
+        "ignored_nontransparent_added_component_count": 555
+      }
+    }
+  },
+  "checks": {
+    "same_eight_csv_headers": true,
+    "same_entity_keys_and_order": true,
+    "missing_physical_values_are_nan": true,
+    "graph_x_preserves_nan": true,
+    "route_def_not_used_by_features": true,
+    "same_logical_edge_index": true,
+    "same_node_labels_and_masks": true,
+    "same_shared_edge_labels_and_masks": true,
+    "configured_irdrop_labels_are_nonempty": false,
+    "configured_timing_labels_are_nonempty": true,
+    "verified_no_constrained_paths": false,
+    "configured_timing_edge_labels_are_nonempty": false,
+    "timing_paths_preserved_by_path_id": false,
+    "timing_path_edge_order_is_complete": false,
+    "timing_node_point_arrival_labels_present": true,
+    "route_derived_edge_labels_are_label_only": true,
+    "auxiliary_relations_are_independent_edge_types": true,
+    "auxiliary_payload_not_merged_into_core_edge_attr": true,
+    "target_stage_snapshots_present": true,
+    "target_stage_snapshots_not_model_input": true,
+    "direct_base_to_placement_and_route_snapshots_present": true,
+    "fixed_2p1um_4200dbu_congestion_grid": true,
+    "stage_aware_trusted_coordinate_policy": true,
+    "stage_aware_hpwl_and_congestion_feature_policy": true,
+    "four_shifted_same_grid_undirected_degree5_per_window_gate_gate_edges": true
+  }
+}

@@ -1,0 +1,5467 @@
+{
+  "schema": "r2g2_base_to_physical_stage_snapshot_v1",
+  "design_name": "C01203__array_multiplier__ignitertl__nangate45__p2",
+  "physical_stage": "placement",
+  "snapshot_semantics": "direct canonical-base-to-physical-stage net lineage audit; not a model input",
+  "coordinate_audit_policy": "raw DEF coordinates are retained in this audit snapshot; model feature extraction applies its stage-specific trust mask",
+  "purpose": "aggregate post-placement segment HPWL as a canonical base-Net feature",
+  "transition": {
+    "before": {
+      "kind": "post_yosys_base_graph",
+      "path": "${COURSE_ROOT}/outputs/C01203__array_multiplier__ignitertl__nangate45__p2/v01/base_graph/base_graph.pt",
+      "sha256": "76cbd510a1c207ed33222eb8e595e16b926f604d1fb845be0ad7d4678e1558a3"
+    },
+    "after": {
+      "kind": "post_placement",
+      "path": "${COURSE_ROOT}/inputs/openroad/C01203__array_multiplier__ignitertl__nangate45__p2/3_place.def",
+      "sha256": "b503075db0a3548e6771c35e80e4eb38ccc35b0edd5126db9b9ee19f417833fa"
+    }
+  },
+  "before_physical_summary": {
+    "component_count": 200,
+    "net_count": 272,
+    "io_pin_count": 32,
+    "dbu_per_um": null,
+    "die_um": null,
+    "track_statement_counts": [],
+    "gcell_step_dbu": {
+      "x": 0,
+      "y": 0
+    }
+  },
+  "after_physical_summary": {
+    "component_count": 292,
+    "net_count": 306,
+    "io_pin_count": 34,
+    "dbu_per_um": 2000.0,
+    "die_um": [
+      0.0,
+      0.0,
+      43.26,
+      43.26
+    ],
+    "track_statement_counts": [
+      228,
+      309,
+      228,
+      309,
+      228,
+      309,
+      154,
+      155,
+      154,
+      155,
+      154,
+      155,
+      53,
+      53,
+      53,
+      53,
+      26,
+      26,
+      26,
+      26
+    ],
+    "gcell_step_dbu": {
+      "x": 0,
+      "y": 0
+    }
+  },
+  "component_delta_summary": {
+    "added": 108,
+    "removed": 16,
+    "master_changed": 4,
+    "placement_or_orientation_changed": 184
+  },
+  "io_pin_delta": {
+    "summary": {
+      "added": 2,
+      "removed": 0,
+      "changed": 32
+    },
+    "added": [
+      "VDD",
+      "VSS"
+    ],
+    "removed": [],
+    "changed": [
+      {
+        "iopin_name": "a[0]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal5",
+          "x": 86380,
+          "y": 15820
+        }
+      },
+      {
+        "iopin_name": "a[1]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal6",
+          "x": 67390,
+          "y": 140
+        }
+      },
+      {
+        "iopin_name": "a[2]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal5",
+          "x": 86380,
+          "y": 49420
+        }
+      },
+      {
+        "iopin_name": "a[3]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal6",
+          "x": 47230,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "a[4]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal6",
+          "x": 43870,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "a[5]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal6",
+          "x": 29310,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "a[6]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal5",
+          "x": 140,
+          "y": 18060
+        }
+      },
+      {
+        "iopin_name": "a[7]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal5",
+          "x": 140,
+          "y": 21420
+        }
+      },
+      {
+        "iopin_name": "b[0]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal6",
+          "x": 36030,
+          "y": 140
+        }
+      },
+      {
+        "iopin_name": "b[1]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal6",
+          "x": 14750,
+          "y": 140
+        }
+      },
+      {
+        "iopin_name": "b[2]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal5",
+          "x": 140,
+          "y": 28140
+        }
+      },
+      {
+        "iopin_name": "b[3]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal5",
+          "x": 140,
+          "y": 37100
+        }
+      },
+      {
+        "iopin_name": "b[4]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal5",
+          "x": 86380,
+          "y": 48300
+        }
+      },
+      {
+        "iopin_name": "b[5]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal5",
+          "x": 86380,
+          "y": 59500
+        }
+      },
+      {
+        "iopin_name": "b[6]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal6",
+          "x": 66270,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "b[7]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal6",
+          "x": 57310,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "product[0]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal6",
+          "x": 57310,
+          "y": 140
+        }
+      },
+      {
+        "iopin_name": "product[10]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal6",
+          "x": 42750,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "product[11]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal6",
+          "x": 36030,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "product[12]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal6",
+          "x": 27070,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "product[13]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal6",
+          "x": 19230,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "product[14]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal6",
+          "x": 13630,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "product[15]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal5",
+          "x": 140,
+          "y": 74060
+        }
+      },
+      {
+        "iopin_name": "product[1]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal6",
+          "x": 60670,
+          "y": 140
+        }
+      },
+      {
+        "iopin_name": "product[2]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal5",
+          "x": 86380,
+          "y": 23660
+        }
+      },
+      {
+        "iopin_name": "product[3]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal5",
+          "x": 86380,
+          "y": 34860
+        }
+      },
+      {
+        "iopin_name": "product[4]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal5",
+          "x": 86380,
+          "y": 43820
+        }
+      },
+      {
+        "iopin_name": "product[5]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal5",
+          "x": 86380,
+          "y": 55020
+        }
+      },
+      {
+        "iopin_name": "product[6]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal5",
+          "x": 86380,
+          "y": 63980
+        }
+      },
+      {
+        "iopin_name": "product[7]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal6",
+          "x": 60670,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "product[8]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal6",
+          "x": 58430,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "product[9]",
+        "changed_fields": [
+          "use",
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "use": "",
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "use": "SIGNAL",
+          "layer": "metal6",
+          "x": 51710,
+          "y": 86380
+        }
+      }
+    ]
+  },
+  "net_lineage": {
+    "schema": "r2g2_base_to_stage_net_lineage_v1",
+    "records": {
+      "_000_": {
+        "base_net": "_000_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_000_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_001_": {
+        "base_net": "_001_",
+        "base_endpoint_count": 9,
+        "mapped_base_endpoint_count": 8,
+        "anchor_coverage": 0.8888888888888888,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net57",
+          "net6"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "_002_": {
+        "base_net": "_002_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_002_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_003_": {
+        "base_net": "_003_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_003_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_004_": {
+        "base_net": "_004_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_004_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_005_": {
+        "base_net": "_005_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_005_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_006_": {
+        "base_net": "_006_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_006_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_007_": {
+        "base_net": "_007_",
+        "base_endpoint_count": 9,
+        "mapped_base_endpoint_count": 8,
+        "anchor_coverage": 0.8888888888888888,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net56",
+          "net7"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "_008_": {
+        "base_net": "_008_",
+        "base_endpoint_count": 9,
+        "mapped_base_endpoint_count": 8,
+        "anchor_coverage": 0.8888888888888888,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net13",
+          "net66"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "_009_": {
+        "base_net": "_009_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_009_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_010_": {
+        "base_net": "_010_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_010_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_011_": {
+        "base_net": "_011_",
+        "base_endpoint_count": 9,
+        "mapped_base_endpoint_count": 8,
+        "anchor_coverage": 0.8888888888888888,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net12",
+          "net67"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "_012_": {
+        "base_net": "_012_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_012_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_013_": {
+        "base_net": "_013_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_013_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_014_": {
+        "base_net": "_014_",
+        "base_endpoint_count": 9,
+        "mapped_base_endpoint_count": 8,
+        "anchor_coverage": 0.8888888888888888,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net10",
+          "net69"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "_015_": {
+        "base_net": "_015_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_015_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_016_": {
+        "base_net": "_016_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_016_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_017_": {
+        "base_net": "_017_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_017_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_018_": {
+        "base_net": "_018_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_018_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_019_": {
+        "base_net": "_019_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_019_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_020_": {
+        "base_net": "_020_",
+        "base_endpoint_count": 9,
+        "mapped_base_endpoint_count": 8,
+        "anchor_coverage": 0.8888888888888888,
+        "direct_stage_net_count": 3,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net53",
+          "net54",
+          "net9"
+        ],
+        "stage_net_count": 3,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "_021_": {
+        "base_net": "_021_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_021_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_022_": {
+        "base_net": "_022_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_022_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_023_": {
+        "base_net": "_023_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_023_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_024_": {
+        "base_net": "_024_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_024_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_025_": {
+        "base_net": "_025_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_025_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_026_": {
+        "base_net": "_026_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_026_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_027_": {
+        "base_net": "_027_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_027_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_028_": {
+        "base_net": "_028_",
+        "base_endpoint_count": 9,
+        "mapped_base_endpoint_count": 8,
+        "anchor_coverage": 0.8888888888888888,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net11",
+          "net68"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "_029_": {
+        "base_net": "_029_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_029_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_030_": {
+        "base_net": "_030_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_030_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_031_": {
+        "base_net": "_031_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_031_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_032_": {
+        "base_net": "_032_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_032_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_033_": {
+        "base_net": "_033_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_033_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_034_": {
+        "base_net": "_034_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_034_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_035_": {
+        "base_net": "_035_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_035_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_036_": {
+        "base_net": "_036_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_036_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_037_": {
+        "base_net": "_037_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_037_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_038_": {
+        "base_net": "_038_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_038_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_039_": {
+        "base_net": "_039_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_039_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_040_": {
+        "base_net": "_040_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_040_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_041_": {
+        "base_net": "_041_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_041_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_042_": {
+        "base_net": "_042_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_042_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_043_": {
+        "base_net": "_043_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_043_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_044_": {
+        "base_net": "_044_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_044_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_045_": {
+        "base_net": "_045_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_045_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_046_": {
+        "base_net": "_046_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_046_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_047_": {
+        "base_net": "_047_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_047_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_048_": {
+        "base_net": "_048_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_048_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_049_": {
+        "base_net": "_049_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_049_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_050_": {
+        "base_net": "_050_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_050_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_051_": {
+        "base_net": "_051_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_051_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_052_": {
+        "base_net": "_052_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_052_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_053_": {
+        "base_net": "_053_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_053_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_054_": {
+        "base_net": "_054_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_054_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_055_": {
+        "base_net": "_055_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_055_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_056_": {
+        "base_net": "_056_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_056_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_057_": {
+        "base_net": "_057_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_057_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_058_": {
+        "base_net": "_058_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_058_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_059_": {
+        "base_net": "_059_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_059_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_060_": {
+        "base_net": "_060_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_060_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_061_": {
+        "base_net": "_061_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_061_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_062_": {
+        "base_net": "_062_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_062_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_063_": {
+        "base_net": "_063_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_063_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_064_": {
+        "base_net": "_064_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_064_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_065_": {
+        "base_net": "_065_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_065_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_066_": {
+        "base_net": "_066_",
+        "base_endpoint_count": 9,
+        "mapped_base_endpoint_count": 8,
+        "anchor_coverage": 0.8888888888888888,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net3",
+          "net60"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "_067_": {
+        "base_net": "_067_",
+        "base_endpoint_count": 9,
+        "mapped_base_endpoint_count": 8,
+        "anchor_coverage": 0.8888888888888888,
+        "direct_stage_net_count": 3,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net14",
+          "net64",
+          "net65"
+        ],
+        "stage_net_count": 3,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "_068_": {
+        "base_net": "_068_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_068_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_069_": {
+        "base_net": "_069_",
+        "base_endpoint_count": 9,
+        "mapped_base_endpoint_count": 8,
+        "anchor_coverage": 0.8888888888888888,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net55",
+          "net8"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "_070_": {
+        "base_net": "_070_",
+        "base_endpoint_count": 9,
+        "mapped_base_endpoint_count": 8,
+        "anchor_coverage": 0.8888888888888888,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net16",
+          "net62"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "_071_": {
+        "base_net": "_071_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_071_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_072_": {
+        "base_net": "_072_",
+        "base_endpoint_count": 9,
+        "mapped_base_endpoint_count": 8,
+        "anchor_coverage": 0.8888888888888888,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net5",
+          "net58"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "_073_": {
+        "base_net": "_073_",
+        "base_endpoint_count": 9,
+        "mapped_base_endpoint_count": 8,
+        "anchor_coverage": 0.8888888888888888,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net15",
+          "net63"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "_074_": {
+        "base_net": "_074_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_074_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_075_": {
+        "base_net": "_075_",
+        "base_endpoint_count": 9,
+        "mapped_base_endpoint_count": 8,
+        "anchor_coverage": 0.8888888888888888,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net4",
+          "net59"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "_076_": {
+        "base_net": "_076_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_076_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_077_": {
+        "base_net": "_077_",
+        "base_endpoint_count": 9,
+        "mapped_base_endpoint_count": 8,
+        "anchor_coverage": 0.8888888888888888,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net2",
+          "net61"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "_078_": {
+        "base_net": "_078_",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "_078_"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "_079_": {
+        "base_net": "_079_",
+        "base_endpoint_count": 9,
+        "mapped_base_endpoint_count": 8,
+        "anchor_coverage": 0.8888888888888888,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net1",
+          "net70"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "a[0]": {
+        "base_net": "a[0]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 1,
+        "anchor_coverage": 0.5,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "a[0]"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "a[1]": {
+        "base_net": "a[1]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 1,
+        "anchor_coverage": 0.5,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "a[1]"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "a[2]": {
+        "base_net": "a[2]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 1,
+        "anchor_coverage": 0.5,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "a[2]"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "a[3]": {
+        "base_net": "a[3]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 1,
+        "anchor_coverage": 0.5,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "a[3]"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "a[4]": {
+        "base_net": "a[4]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 1,
+        "anchor_coverage": 0.5,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "a[4]"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "a[5]": {
+        "base_net": "a[5]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 1,
+        "anchor_coverage": 0.5,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "a[5]"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "a[6]": {
+        "base_net": "a[6]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 1,
+        "anchor_coverage": 0.5,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "a[6]"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "a[7]": {
+        "base_net": "a[7]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 1,
+        "anchor_coverage": 0.5,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "a[7]"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "b[0]": {
+        "base_net": "b[0]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 1,
+        "anchor_coverage": 0.5,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "b[0]"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "b[1]": {
+        "base_net": "b[1]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 1,
+        "anchor_coverage": 0.5,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "b[1]"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "b[2]": {
+        "base_net": "b[2]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 1,
+        "anchor_coverage": 0.5,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "b[2]"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "b[3]": {
+        "base_net": "b[3]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 1,
+        "anchor_coverage": 0.5,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "b[3]"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "b[4]": {
+        "base_net": "b[4]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 1,
+        "anchor_coverage": 0.5,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "b[4]"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "b[5]": {
+        "base_net": "b[5]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 1,
+        "anchor_coverage": 0.5,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "b[5]"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "b[6]": {
+        "base_net": "b[6]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 1,
+        "anchor_coverage": 0.5,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "b[6]"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "b[7]": {
+        "base_net": "b[7]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 1,
+        "anchor_coverage": 0.5,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "b[7]"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 1,
+        "lineage_valid": 0
+      },
+      "gen_adder_rows[1].gen_adder_cols[0].op1": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[0].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[0].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[1].gen_adder_cols[0].op2": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[0].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[0].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[1].gen_adder_cols[1].op1": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[1].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[1].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[1].gen_adder_cols[1].op2": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[1].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[1].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[1].gen_adder_cols[1].op3": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[1].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[1].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[1].gen_adder_cols[2].op1": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[2].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[2].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[1].gen_adder_cols[2].op2": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[2].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[2].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[1].gen_adder_cols[2].op3": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[2].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[2].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[1].gen_adder_cols[3].op1": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[3].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[3].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[1].gen_adder_cols[3].op2": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[3].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[3].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[1].gen_adder_cols[3].op3": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[3].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[3].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[1].gen_adder_cols[4].op1": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[4].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[4].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[1].gen_adder_cols[4].op2": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[4].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[4].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[1].gen_adder_cols[4].op3": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[4].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[4].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[1].gen_adder_cols[5].op1": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[5].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[5].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[1].gen_adder_cols[5].op2": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[5].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[5].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[1].gen_adder_cols[5].op3": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[5].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[5].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[1].gen_adder_cols[6].op1": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[6].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[6].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[1].gen_adder_cols[6].op2": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[6].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[6].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[1].gen_adder_cols[6].op3": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[6].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[6].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[1].gen_adder_cols[7].op1": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[7].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[7].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[1].gen_adder_cols[7].op3": {
+        "base_net": "gen_adder_rows[1].gen_adder_cols[7].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[1].gen_adder_cols[7].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[0].op1": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[0].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[0].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[0].op2": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[0].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[0].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[1].op1": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[1].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[1].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[1].op2": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[1].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[1].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[1].op3": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[1].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[1].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[2].op1": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[2].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[2].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[2].op2": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[2].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[2].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[2].op3": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[2].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[2].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[3].op1": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[3].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[3].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[3].op2": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[3].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[3].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[3].op3": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[3].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[3].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[4].op1": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[4].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[4].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[4].op2": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[4].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[4].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[4].op3": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[4].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[4].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[5].op1": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[5].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[5].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[5].op2": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[5].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[5].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[5].op3": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[5].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[5].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[6].op1": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[6].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[6].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[6].op2": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[6].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[6].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[6].op3": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[6].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[6].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[7].op1": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[7].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[7].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[7].op2": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[7].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[7].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[2].gen_adder_cols[7].op3": {
+        "base_net": "gen_adder_rows[2].gen_adder_cols[7].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[2].gen_adder_cols[7].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[0].op1": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[0].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[0].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[0].op2": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[0].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[0].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[1].op1": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[1].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[1].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[1].op2": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[1].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[1].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[1].op3": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[1].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[1].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[2].op1": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[2].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[2].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[2].op2": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[2].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[2].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[2].op3": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[2].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[2].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[3].op1": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[3].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[3].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[3].op2": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[3].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[3].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[3].op3": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[3].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[3].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[4].op1": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[4].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[4].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[4].op2": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[4].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[4].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[4].op3": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[4].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[4].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[5].op1": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[5].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[5].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[5].op2": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[5].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[5].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[5].op3": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[5].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[5].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[6].op1": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[6].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[6].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[6].op2": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[6].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[6].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[6].op3": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[6].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[6].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[7].op1": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[7].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[7].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[7].op2": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[7].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[7].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[3].gen_adder_cols[7].op3": {
+        "base_net": "gen_adder_rows[3].gen_adder_cols[7].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[3].gen_adder_cols[7].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[0].op1": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[0].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[0].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[0].op2": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[0].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[0].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[1].op1": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[1].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[1].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[1].op2": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[1].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[1].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[1].op3": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[1].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[1].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[2].op1": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[2].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[2].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[2].op2": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[2].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[2].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[2].op3": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[2].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[2].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[3].op1": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[3].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[3].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[3].op2": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[3].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[3].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[3].op3": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[3].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[3].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[4].op1": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[4].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[4].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[4].op2": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[4].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[4].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[4].op3": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[4].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[4].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[5].op1": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[5].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[5].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[5].op2": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[5].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[5].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[5].op3": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[5].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[5].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[6].op1": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[6].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[6].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[6].op2": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[6].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[6].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[6].op3": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[6].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[6].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[7].op1": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[7].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[7].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[7].op2": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[7].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[7].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[4].gen_adder_cols[7].op3": {
+        "base_net": "gen_adder_rows[4].gen_adder_cols[7].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[4].gen_adder_cols[7].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[5].gen_adder_cols[0].op1": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[0].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[0].op1",
+          "gen_adder_rows[5].gen_adder_cols[0].op2"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 2,
+        "lineage_valid": 0
+      },
+      "gen_adder_rows[5].gen_adder_cols[0].op2": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[0].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[0].op1",
+          "gen_adder_rows[5].gen_adder_cols[0].op2"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 2,
+        "lineage_valid": 0
+      },
+      "gen_adder_rows[5].gen_adder_cols[1].op1": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[1].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[1].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[5].gen_adder_cols[1].op2": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[1].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[1].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[5].gen_adder_cols[1].op3": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[1].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[1].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[5].gen_adder_cols[2].op1": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[2].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[2].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[5].gen_adder_cols[2].op2": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[2].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[2].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[5].gen_adder_cols[2].op3": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[2].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[2].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[5].gen_adder_cols[3].op1": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[3].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[3].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[5].gen_adder_cols[3].op2": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[3].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[3].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[5].gen_adder_cols[3].op3": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[3].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[3].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[5].gen_adder_cols[4].op1": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[4].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[4].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[5].gen_adder_cols[4].op2": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[4].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[4].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[5].gen_adder_cols[4].op3": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[4].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[4].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[5].gen_adder_cols[5].op1": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[5].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[5].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[5].gen_adder_cols[5].op2": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[5].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[5].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[5].gen_adder_cols[5].op3": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[5].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[5].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[5].gen_adder_cols[6].op1": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[6].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[6].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[5].gen_adder_cols[6].op2": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[6].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[6].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[5].gen_adder_cols[6].op3": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[6].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[6].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[5].gen_adder_cols[7].op1": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[7].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[7].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[5].gen_adder_cols[7].op2": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[7].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[7].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[5].gen_adder_cols[7].op3": {
+        "base_net": "gen_adder_rows[5].gen_adder_cols[7].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[5].gen_adder_cols[7].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[0].op1": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[0].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[0].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[0].op2": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[0].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[0].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[1].op1": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[1].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[1].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[1].op2": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[1].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[1].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[1].op3": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[1].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[1].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[2].op1": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[2].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[2].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[2].op2": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[2].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[2].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[2].op3": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[2].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[2].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[3].op1": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[3].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[3].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[3].op2": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[3].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[3].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[3].op3": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[3].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[3].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[4].op1": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[4].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[4].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[4].op2": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[4].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[4].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[4].op3": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[4].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[4].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[5].op1": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[5].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[5].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[5].op2": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[5].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[5].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[5].op3": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[5].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[5].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[6].op1": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[6].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[6].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[6].op2": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[6].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[6].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[6].op3": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[6].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[6].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[7].op1": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[7].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[7].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[7].op2": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[7].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[7].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[6].gen_adder_cols[7].op3": {
+        "base_net": "gen_adder_rows[6].gen_adder_cols[7].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[6].gen_adder_cols[7].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[0].op1": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[0].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[0].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[0].op2": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[0].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[0].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[1].op1": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[1].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[1].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[1].op2": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[1].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[1].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[1].op3": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[1].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[1].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[2].op1": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[2].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[2].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[2].op2": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[2].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[2].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[2].op3": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[2].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[2].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[3].op1": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[3].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[3].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[3].op2": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[3].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[3].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[3].op3": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[3].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[3].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[4].op1": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[4].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[4].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[4].op2": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[4].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[4].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[4].op3": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[4].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[4].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[5].op1": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[5].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[5].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[5].op2": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[5].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[5].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[5].op3": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[5].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[5].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[6].op1": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[6].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[6].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[6].op2": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[6].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[6].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[6].op3": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[6].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[6].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[7].op1": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[7].op1",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[7].op1"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[7].op2": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[7].op2",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[7].op2"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "gen_adder_rows[7].gen_adder_cols[7].op3": {
+        "base_net": "gen_adder_rows[7].gen_adder_cols[7].op3",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 1,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "gen_adder_rows[7].gen_adder_cols[7].op3"
+        ],
+        "stage_net_count": 1,
+        "split_flag": 0,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "product[0]": {
+        "base_net": "product[0]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net17",
+          "product[0]"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "product[10]": {
+        "base_net": "product[10]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net18",
+          "product[10]"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "product[11]": {
+        "base_net": "product[11]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net19",
+          "product[11]"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "product[12]": {
+        "base_net": "product[12]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net20",
+          "product[12]"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "product[13]": {
+        "base_net": "product[13]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net21",
+          "product[13]"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "product[14]": {
+        "base_net": "product[14]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net22",
+          "product[14]"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "product[15]": {
+        "base_net": "product[15]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net23",
+          "product[15]"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "product[1]": {
+        "base_net": "product[1]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net24",
+          "product[1]"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "product[2]": {
+        "base_net": "product[2]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net25",
+          "product[2]"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "product[3]": {
+        "base_net": "product[3]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net26",
+          "product[3]"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "product[4]": {
+        "base_net": "product[4]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net27",
+          "product[4]"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "product[5]": {
+        "base_net": "product[5]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net28",
+          "product[5]"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "product[6]": {
+        "base_net": "product[6]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net29",
+          "product[6]"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "product[7]": {
+        "base_net": "product[7]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net30",
+          "product[7]"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "product[8]": {
+        "base_net": "product[8]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net31",
+          "product[8]"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      },
+      "product[9]": {
+        "base_net": "product[9]",
+        "base_endpoint_count": 2,
+        "mapped_base_endpoint_count": 2,
+        "anchor_coverage": 1.0,
+        "direct_stage_net_count": 2,
+        "inferred_backend_stage_nets": [],
+        "inferred_backend_stage_net_count": 0,
+        "stage_nets": [
+          "net32",
+          "product[9]"
+        ],
+        "stage_net_count": 2,
+        "split_flag": 1,
+        "renamed_flag": 0,
+        "ambiguous_component_count": 0,
+        "lineage_valid": 1
+      }
+    },
+    "summary": {
+      "base_net_count": 272,
+      "stage_net_count": 306,
+      "split_base_net_count": 34,
+      "renamed_base_net_count": 0,
+      "base_nets_with_inferred_backend_stage_nets": 0,
+      "inferred_backend_stage_net_count": 0,
+      "ambiguous_stage_net_count": 2,
+      "unaligned_base_net_count": 0,
+      "unassigned_stage_net_count": 2,
+      "transparent_added_component_count": 50,
+      "ignored_nontransparent_added_component_count": 58
+    },
+    "ambiguous_stage_nets": [
+      "gen_adder_rows[5].gen_adder_cols[0].op1",
+      "gen_adder_rows[5].gen_adder_cols[0].op2"
+    ],
+    "unassigned_stage_nets": [
+      "gen_adder_rows[5].gen_adder_cols[0].op1",
+      "gen_adder_rows[5].gen_adder_cols[0].op2"
+    ]
+  },
+  "aggregation_contract": {
+    "canonical_topology": "base_graph.pt",
+    "physical_segments": "net_lineage.records[*].stage_nets",
+    "direct_physical_segments": "stage_nets minus inferred_backend_stage_nets",
+    "hpwl": "sum of valid per-stage-Net HPWL values",
+    "routed_wirelength": "sum of Route DEF Manhattan lengths over stage_nets",
+    "ground_capacitance": "sum of SPEF ground capacitance over stage_nets",
+    "ambiguous_policy": "do not aggregate added-component components anchored to multiple canonical base Nets"
+  },
+  "alignment_key": {
+    "internal_pin": [
+      "inst_name",
+      "pin_name"
+    ],
+    "io_pin": [
+      "iopin_name"
+    ],
+    "warning": "pin_name alone is not unique"
+  }
+}

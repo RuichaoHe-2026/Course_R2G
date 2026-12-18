@@ -1,0 +1,6206 @@
+{
+  "schema": "r2g2_target_stage_snapshot_v1",
+  "design_name": "C01203__array_multiplier__ignitertl__nangate45__p2",
+  "prediction_stage": "placement",
+  "snapshot_semantics": "target_stage_completion_delta; audit/auxiliary supervision only; must_not_be_loaded_as_prediction_input",
+  "model_input_feature_cutoff": "post_floorplan",
+  "model_input_coordinate_policy": "post_floorplan_fixed_macro_and_io_only;standard_cells_untrusted",
+  "model_input_physical_feature_policy": {
+    "hpwl": false,
+    "congestion_inputs": false,
+    "gate_gate_geometry": false,
+    "all_route_derived_labels_shared": true
+  },
+  "gate_geom_edge_policy": "disabled_without_trusted_standard_cell_coordinates",
+  "transition": {
+    "before": {
+      "kind": "post_floorplan",
+      "path": "${COURSE_ROOT}/inputs/openroad/C01203__array_multiplier__ignitertl__nangate45__p2/2_floorplan.def",
+      "sha256": "0190ec31f19b8427726d96e37da8925d8dcd122d28dde2f56c351ca33245b270"
+    },
+    "after": {
+      "kind": "post_placement",
+      "path": "${COURSE_ROOT}/inputs/openroad/C01203__array_multiplier__ignitertl__nangate45__p2/3_place.def",
+      "sha256": "b503075db0a3548e6771c35e80e4eb38ccc35b0edd5126db9b9ee19f417833fa"
+    }
+  },
+  "before_physical_summary": {
+    "component_count": 258,
+    "net_count": 272,
+    "io_pin_count": 34,
+    "dbu_per_um": 2000.0,
+    "die_um": [
+      0.0,
+      0.0,
+      43.26,
+      43.26
+    ],
+    "track_statement_counts": [
+      228,
+      309,
+      228,
+      309,
+      228,
+      309,
+      154,
+      155,
+      154,
+      155,
+      154,
+      155,
+      53,
+      53,
+      53,
+      53,
+      26,
+      26,
+      26,
+      26
+    ],
+    "gcell_step_dbu": {
+      "x": 0,
+      "y": 0
+    }
+  },
+  "after_physical_summary": {
+    "component_count": 292,
+    "net_count": 306,
+    "io_pin_count": 34,
+    "dbu_per_um": 2000.0,
+    "die_um": [
+      0.0,
+      0.0,
+      43.26,
+      43.26
+    ],
+    "track_statement_counts": [
+      228,
+      309,
+      228,
+      309,
+      228,
+      309,
+      154,
+      155,
+      154,
+      155,
+      154,
+      155,
+      53,
+      53,
+      53,
+      53,
+      26,
+      26,
+      26,
+      26
+    ],
+    "gcell_step_dbu": {
+      "x": 0,
+      "y": 0
+    }
+  },
+  "component_delta": {
+    "summary": {
+      "added": 50,
+      "removed": 16,
+      "master_changed": 0,
+      "placement_or_orientation_changed": 184
+    },
+    "added": [
+      {
+        "inst_name": "input1",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FN",
+        "x_um": 33.25,
+        "y_um": 7.0,
+        "position_valid": true
+      },
+      {
+        "inst_name": "input10",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "N",
+        "x_um": 11.4,
+        "y_um": 1.4,
+        "position_valid": true
+      },
+      {
+        "inst_name": "input11",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "N",
+        "x_um": 2.09,
+        "y_um": 12.6,
+        "position_valid": true
+      },
+      {
+        "inst_name": "input12",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "N",
+        "x_um": 5.89,
+        "y_um": 18.2,
+        "position_valid": true
+      },
+      {
+        "inst_name": "input13",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FN",
+        "x_um": 37.24,
+        "y_um": 23.8,
+        "position_valid": true
+      },
+      {
+        "inst_name": "input14",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "S",
+        "x_um": 35.34,
+        "y_um": 28.0,
+        "position_valid": true
+      },
+      {
+        "inst_name": "input15",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FS",
+        "x_um": 32.87,
+        "y_um": 39.2,
+        "position_valid": true
+      },
+      {
+        "inst_name": "input16",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FS",
+        "x_um": 28.88,
+        "y_um": 39.2,
+        "position_valid": true
+      },
+      {
+        "inst_name": "input2",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FN",
+        "x_um": 30.02,
+        "y_um": 1.4,
+        "position_valid": true
+      },
+      {
+        "inst_name": "input3",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "S",
+        "x_um": 36.29,
+        "y_um": 22.4,
+        "position_valid": true
+      },
+      {
+        "inst_name": "input4",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "N",
+        "x_um": 23.56,
+        "y_um": 40.6,
+        "position_valid": true
+      },
+      {
+        "inst_name": "input5",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FS",
+        "x_um": 21.66,
+        "y_um": 39.2,
+        "position_valid": true
+      },
+      {
+        "inst_name": "input6",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FS",
+        "x_um": 15.39,
+        "y_um": 39.2,
+        "position_valid": true
+      },
+      {
+        "inst_name": "input7",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "N",
+        "x_um": 3.61,
+        "y_um": 9.8,
+        "position_valid": true
+      },
+      {
+        "inst_name": "input8",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "N",
+        "x_um": 4.56,
+        "y_um": 9.8,
+        "position_valid": true
+      },
+      {
+        "inst_name": "input9",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "N",
+        "x_um": 21.85,
+        "y_um": 1.4,
+        "position_valid": true
+      },
+      {
+        "inst_name": "output17",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "N",
+        "x_um": 28.12,
+        "y_um": 1.4,
+        "position_valid": true
+      },
+      {
+        "inst_name": "output18",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FN",
+        "x_um": 21.09,
+        "y_um": 40.6,
+        "position_valid": true
+      },
+      {
+        "inst_name": "output19",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "N",
+        "x_um": 17.29,
+        "y_um": 40.6,
+        "position_valid": true
+      },
+      {
+        "inst_name": "output20",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FN",
+        "x_um": 13.49,
+        "y_um": 40.6,
+        "position_valid": true
+      },
+      {
+        "inst_name": "output21",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FN",
+        "x_um": 9.31,
+        "y_um": 40.6,
+        "position_valid": true
+      },
+      {
+        "inst_name": "output22",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "N",
+        "x_um": 6.46,
+        "y_um": 37.8,
+        "position_valid": true
+      },
+      {
+        "inst_name": "output23",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "S",
+        "x_um": 3.04,
+        "y_um": 36.4,
+        "position_valid": true
+      },
+      {
+        "inst_name": "output24",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FS",
+        "x_um": 28.5,
+        "y_um": 2.8,
+        "position_valid": true
+      },
+      {
+        "inst_name": "output25",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "N",
+        "x_um": 33.82,
+        "y_um": 9.8,
+        "position_valid": true
+      },
+      {
+        "inst_name": "output26",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FS",
+        "x_um": 38.0,
+        "y_um": 16.8,
+        "position_valid": true
+      },
+      {
+        "inst_name": "output27",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "N",
+        "x_um": 37.24,
+        "y_um": 21.0,
+        "position_valid": true
+      },
+      {
+        "inst_name": "output28",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "N",
+        "x_um": 38.19,
+        "y_um": 26.6,
+        "position_valid": true
+      },
+      {
+        "inst_name": "output29",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FS",
+        "x_um": 38.0,
+        "y_um": 30.8,
+        "position_valid": true
+      },
+      {
+        "inst_name": "output30",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FN",
+        "x_um": 30.21,
+        "y_um": 40.6,
+        "position_valid": true
+      },
+      {
+        "inst_name": "output31",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FN",
+        "x_um": 28.88,
+        "y_um": 40.6,
+        "position_valid": true
+      },
+      {
+        "inst_name": "output32",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FN",
+        "x_um": 25.84,
+        "y_um": 40.6,
+        "position_valid": true
+      },
+      {
+        "inst_name": "place53",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "S",
+        "x_um": 22.8,
+        "y_um": 5.6,
+        "position_valid": true
+      },
+      {
+        "inst_name": "place54",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FS",
+        "x_um": 26.22,
+        "y_um": 2.8,
+        "position_valid": true
+      },
+      {
+        "inst_name": "place55",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "N",
+        "x_um": 9.88,
+        "y_um": 9.8,
+        "position_valid": true
+      },
+      {
+        "inst_name": "place56",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FN",
+        "x_um": 11.21,
+        "y_um": 9.8,
+        "position_valid": true
+      },
+      {
+        "inst_name": "place57",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FS",
+        "x_um": 16.34,
+        "y_um": 36.4,
+        "position_valid": true
+      },
+      {
+        "inst_name": "place58",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FN",
+        "x_um": 21.85,
+        "y_um": 35.0,
+        "position_valid": true
+      },
+      {
+        "inst_name": "place59",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FS",
+        "x_um": 23.94,
+        "y_um": 30.8,
+        "position_valid": true
+      },
+      {
+        "inst_name": "place60",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FN",
+        "x_um": 29.07,
+        "y_um": 21.0,
+        "position_valid": true
+      },
+      {
+        "inst_name": "place61",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "N",
+        "x_um": 30.21,
+        "y_um": 7.0,
+        "position_valid": true
+      },
+      {
+        "inst_name": "place62",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "S",
+        "x_um": 28.88,
+        "y_um": 36.4,
+        "position_valid": true
+      },
+      {
+        "inst_name": "place63",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "S",
+        "x_um": 28.12,
+        "y_um": 33.6,
+        "position_valid": true
+      },
+      {
+        "inst_name": "place64",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FN",
+        "x_um": 31.73,
+        "y_um": 26.6,
+        "position_valid": true
+      },
+      {
+        "inst_name": "place65",
+        "master": "BUF_X2",
+        "placement_status": "PLACED",
+        "orientation": "FN",
+        "x_um": 34.01,
+        "y_um": 26.6,
+        "position_valid": true
+      },
+      {
+        "inst_name": "place66",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FN",
+        "x_um": 31.54,
+        "y_um": 23.8,
+        "position_valid": true
+      },
+      {
+        "inst_name": "place67",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "N",
+        "x_um": 10.45,
+        "y_um": 18.2,
+        "position_valid": true
+      },
+      {
+        "inst_name": "place68",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FN",
+        "x_um": 12.35,
+        "y_um": 12.6,
+        "position_valid": true
+      },
+      {
+        "inst_name": "place69",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "FN",
+        "x_um": 13.68,
+        "y_um": 7.0,
+        "position_valid": true
+      },
+      {
+        "inst_name": "place70",
+        "master": "BUF_X1",
+        "placement_status": "PLACED",
+        "orientation": "N",
+        "x_um": 32.11,
+        "y_um": 7.0,
+        "position_valid": true
+      }
+    ],
+    "removed": [
+      {
+        "inst_name": "_080_",
+        "master": "BUF_X4",
+        "placement_status": "",
+        "orientation": "",
+        "x_um": null,
+        "y_um": null,
+        "position_valid": false
+      },
+      {
+        "inst_name": "_081_",
+        "master": "BUF_X4",
+        "placement_status": "",
+        "orientation": "",
+        "x_um": null,
+        "y_um": null,
+        "position_valid": false
+      },
+      {
+        "inst_name": "_084_",
+        "master": "BUF_X4",
+        "placement_status": "",
+        "orientation": "",
+        "x_um": null,
+        "y_um": null,
+        "position_valid": false
+      },
+      {
+        "inst_name": "_085_",
+        "master": "BUF_X4",
+        "placement_status": "",
+        "orientation": "",
+        "x_um": null,
+        "y_um": null,
+        "position_valid": false
+      },
+      {
+        "inst_name": "_088_",
+        "master": "BUF_X4",
+        "placement_status": "",
+        "orientation": "",
+        "x_um": null,
+        "y_um": null,
+        "position_valid": false
+      },
+      {
+        "inst_name": "_089_",
+        "master": "BUF_X4",
+        "placement_status": "",
+        "orientation": "",
+        "x_um": null,
+        "y_um": null,
+        "position_valid": false
+      },
+      {
+        "inst_name": "_092_",
+        "master": "BUF_X4",
+        "placement_status": "",
+        "orientation": "",
+        "x_um": null,
+        "y_um": null,
+        "position_valid": false
+      },
+      {
+        "inst_name": "_095_",
+        "master": "BUF_X16",
+        "placement_status": "",
+        "orientation": "",
+        "x_um": null,
+        "y_um": null,
+        "position_valid": false
+      },
+      {
+        "inst_name": "_098_",
+        "master": "BUF_X8",
+        "placement_status": "",
+        "orientation": "",
+        "x_um": null,
+        "y_um": null,
+        "position_valid": false
+      },
+      {
+        "inst_name": "_101_",
+        "master": "BUF_X4",
+        "placement_status": "",
+        "orientation": "",
+        "x_um": null,
+        "y_um": null,
+        "position_valid": false
+      },
+      {
+        "inst_name": "_112_",
+        "master": "BUF_X4",
+        "placement_status": "",
+        "orientation": "",
+        "x_um": null,
+        "y_um": null,
+        "position_valid": false
+      },
+      {
+        "inst_name": "_113_",
+        "master": "BUF_X4",
+        "placement_status": "",
+        "orientation": "",
+        "x_um": null,
+        "y_um": null,
+        "position_valid": false
+      },
+      {
+        "inst_name": "_118_",
+        "master": "BUF_X4",
+        "placement_status": "",
+        "orientation": "",
+        "x_um": null,
+        "y_um": null,
+        "position_valid": false
+      },
+      {
+        "inst_name": "_123_",
+        "master": "BUF_X16",
+        "placement_status": "",
+        "orientation": "",
+        "x_um": null,
+        "y_um": null,
+        "position_valid": false
+      },
+      {
+        "inst_name": "_134_",
+        "master": "BUF_X32",
+        "placement_status": "",
+        "orientation": "",
+        "x_um": null,
+        "y_um": null,
+        "position_valid": false
+      },
+      {
+        "inst_name": "_149_",
+        "master": "BUF_X4",
+        "placement_status": "",
+        "orientation": "",
+        "x_um": null,
+        "y_um": null,
+        "position_valid": false
+      }
+    ],
+    "master_changed": [],
+    "placement_or_orientation_changed": [
+      {
+        "inst_name": "_082_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 27.93,
+          "y_um": 26.6,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_083_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 28.12,
+          "y_um": 29.4,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_086_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 10.64,
+          "y_um": 36.4,
+          "position_valid": true,
+          "orientation": "S",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_087_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 10.07,
+          "y_um": 37.8,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_090_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 18.62,
+          "y_um": 32.2,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_091_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 19.19,
+          "y_um": 32.2,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_093_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 25.27,
+          "y_um": 33.6,
+          "position_valid": true,
+          "orientation": "S",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_094_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 24.7,
+          "y_um": 33.6,
+          "position_valid": true,
+          "orientation": "S",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_096_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 33.06,
+          "y_um": 32.2,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_097_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 32.68,
+          "y_um": 32.2,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_099_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 33.82,
+          "y_um": 32.2,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_100_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 34.39,
+          "y_um": 30.8,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_102_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 14.82,
+          "y_um": 29.4,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_103_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 15.39,
+          "y_um": 29.4,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_104_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 19.57,
+          "y_um": 29.4,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_105_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 19.19,
+          "y_um": 29.4,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_106_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 32.87,
+          "y_um": 26.6,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_107_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 33.06,
+          "y_um": 29.4,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_108_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 14.25,
+          "y_um": 36.4,
+          "position_valid": true,
+          "orientation": "S",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_109_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 14.06,
+          "y_um": 37.8,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_110_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 35.34,
+          "y_um": 26.6,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_111_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 35.91,
+          "y_um": 26.6,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_114_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 11.59,
+          "y_um": 25.2,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_115_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 12.16,
+          "y_um": 25.2,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_116_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 33.44,
+          "y_um": 23.8,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_117_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 34.01,
+          "y_um": 23.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_119_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 10.64,
+          "y_um": 19.6,
+          "position_valid": true,
+          "orientation": "S",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_120_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 11.21,
+          "y_um": 19.6,
+          "position_valid": true,
+          "orientation": "S",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_121_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 35.15,
+          "y_um": 23.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_122_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 35.72,
+          "y_um": 22.4,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_124_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 12.35,
+          "y_um": 9.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_125_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 13.3,
+          "y_um": 9.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_126_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 16.53,
+          "y_um": 14.0,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_127_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 16.72,
+          "y_um": 11.2,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_128_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 24.7,
+          "y_um": 14.0,
+          "position_valid": true,
+          "orientation": "S",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_129_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 24.7,
+          "y_um": 12.6,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_130_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 26.41,
+          "y_um": 11.2,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_131_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 26.98,
+          "y_um": 11.2,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_132_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 30.59,
+          "y_um": 5.6,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_133_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 30.59,
+          "y_um": 4.2,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_135_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 15.96,
+          "y_um": 9.8,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_136_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 16.72,
+          "y_um": 9.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_137_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 18.05,
+          "y_um": 9.8,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_138_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 20.14,
+          "y_um": 9.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_139_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 23.75,
+          "y_um": 9.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_140_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 25.08,
+          "y_um": 9.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_141_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 28.5,
+          "y_um": 5.6,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_142_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 29.07,
+          "y_um": 5.6,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_143_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 27.36,
+          "y_um": 2.8,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_144_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 27.74,
+          "y_um": 1.4,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_145_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 26.41,
+          "y_um": 36.4,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_146_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 26.41,
+          "y_um": 37.8,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_147_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 15.2,
+          "y_um": 23.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_148_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 15.58,
+          "y_um": 26.6,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_150_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 20.14,
+          "y_um": 14.0,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_151_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 20.71,
+          "y_um": 14.0,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_152_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 28.31,
+          "y_um": 19.6,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_153_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 28.88,
+          "y_um": 19.6,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_154_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 10.07,
+          "y_um": 36.4,
+          "position_valid": true,
+          "orientation": "S",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_155_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 9.12,
+          "y_um": 37.8,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_156_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 11.21,
+          "y_um": 15.4,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_157_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 11.78,
+          "y_um": 15.4,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_158_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 31.54,
+          "y_um": 11.2,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_159_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 32.11,
+          "y_um": 11.2,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_160_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 30.59,
+          "y_um": 36.4,
+          "position_valid": true,
+          "orientation": "S",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_161_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 31.92,
+          "y_um": 36.4,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_162_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 9.88,
+          "y_um": 32.2,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_163_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 7.98,
+          "y_um": 32.2,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_164_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 10.26,
+          "y_um": 29.4,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_165_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 9.88,
+          "y_um": 29.4,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_166_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 22.61,
+          "y_um": 19.6,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_167_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 23.18,
+          "y_um": 19.6,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_168_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 10.45,
+          "y_um": 25.2,
+          "position_valid": true,
+          "orientation": "S",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_169_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 10.07,
+          "y_um": 25.2,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_170_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 15.01,
+          "y_um": 32.2,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_171_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 15.58,
+          "y_um": 32.2,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_172_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 30.02,
+          "y_um": 36.4,
+          "position_valid": true,
+          "orientation": "S",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_173_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 29.83,
+          "y_um": 37.8,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_174_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 18.24,
+          "y_um": 36.4,
+          "position_valid": true,
+          "orientation": "S",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_175_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 17.86,
+          "y_um": 37.8,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_176_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 26.6,
+          "y_um": 14.0,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_177_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 28.69,
+          "y_um": 14.0,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_178_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 10.64,
+          "y_um": 15.4,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_179_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 11.02,
+          "y_um": 16.8,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_180_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 31.73,
+          "y_um": 18.2,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_181_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 32.3,
+          "y_um": 18.2,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_182_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 28.88,
+          "y_um": 22.4,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_183_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 29.45,
+          "y_um": 22.4,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_184_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 21.85,
+          "y_um": 9.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_185_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 22.42,
+          "y_um": 9.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_186_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 13.87,
+          "y_um": 9.8,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_187_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 14.06,
+          "y_um": 12.6,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_188_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 29.83,
+          "y_um": 5.6,
+          "position_valid": true,
+          "orientation": "S",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_189_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 29.45,
+          "y_um": 5.6,
+          "position_valid": true,
+          "orientation": "S",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_190_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 21.66,
+          "y_um": 14.0,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_191_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 21.85,
+          "y_um": 12.6,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_192_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 10.83,
+          "y_um": 12.6,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_193_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 11.78,
+          "y_um": 12.6,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_194_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 32.87,
+          "y_um": 11.2,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_195_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 33.44,
+          "y_um": 11.2,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_196_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 15.77,
+          "y_um": 15.4,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_197_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 16.15,
+          "y_um": 18.2,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_198_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 20.14,
+          "y_um": 18.2,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_199_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 20.71,
+          "y_um": 18.2,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_200_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 16.53,
+          "y_um": 19.6,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_201_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 17.1,
+          "y_um": 21.0,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_202_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 25.46,
+          "y_um": 22.4,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_203_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 25.84,
+          "y_um": 25.2,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_204_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 20.9,
+          "y_um": 22.4,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_205_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 21.47,
+          "y_um": 22.4,
+          "position_valid": true,
+          "orientation": "S",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_206_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 24.51,
+          "y_um": 28.0,
+          "position_valid": true,
+          "orientation": "S",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_207_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 24.13,
+          "y_um": 28.0,
+          "position_valid": true,
+          "orientation": "S",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_208_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 12.73,
+          "y_um": 29.4,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_209_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 13.3,
+          "y_um": 29.4,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_210_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 26.6,
+          "y_um": 33.6,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_211_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 27.36,
+          "y_um": 33.6,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_212_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 10.45,
+          "y_um": 32.2,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_213_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 11.02,
+          "y_um": 32.2,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_214_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 22.8,
+          "y_um": 36.4,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_215_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 22.99,
+          "y_um": 37.8,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_216_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 25.84,
+          "y_um": 14.0,
+          "position_valid": true,
+          "orientation": "S",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_217_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 27.17,
+          "y_um": 14.0,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_218_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 32.87,
+          "y_um": 18.2,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_219_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 34.39,
+          "y_um": 16.8,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_220_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 11.97,
+          "y_um": 19.6,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_221_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 12.73,
+          "y_um": 19.6,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_222_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 25.65,
+          "y_um": 5.6,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_223_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 27.36,
+          "y_um": 5.6,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_224_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 27.17,
+          "y_um": 7.0,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_225_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 25.84,
+          "y_um": 9.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_226_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 23.18,
+          "y_um": 11.2,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_227_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 20.14,
+          "y_um": 11.2,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_228_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 17.1,
+          "y_um": 11.2,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_229_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 12.54,
+          "y_um": 11.2,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_230_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 32.3,
+          "y_um": 12.6,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_231_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 29.07,
+          "y_um": 14.0,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_232_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 26.22,
+          "y_um": 15.4,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_233_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 19.57,
+          "y_um": 15.4,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_234_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 14.82,
+          "y_um": 16.8,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_235_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 11.4,
+          "y_um": 16.8,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_236_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 11.02,
+          "y_um": 18.2,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_237_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 30.78,
+          "y_um": 16.8,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_238_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 28.69,
+          "y_um": 18.2,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_239_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 21.66,
+          "y_um": 18.2,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_240_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 19.57,
+          "y_um": 19.6,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_241_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 17.67,
+          "y_um": 21.0,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_242_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 11.97,
+          "y_um": 21.0,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_243_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 8.93,
+          "y_um": 21.0,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_244_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 32.68,
+          "y_um": 22.4,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_245_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 28.5,
+          "y_um": 23.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_246_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 24.51,
+          "y_um": 23.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_247_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 19.38,
+          "y_um": 23.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_248_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 14.25,
+          "y_um": 25.2,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_249_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 11.21,
+          "y_um": 26.6,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_250_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 8.17,
+          "y_um": 26.6,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_251_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 31.54,
+          "y_um": 28.0,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_252_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 26.79,
+          "y_um": 28.0,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_253_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 20.9,
+          "y_um": 28.0,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_254_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 17.86,
+          "y_um": 28.0,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_255_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 15.77,
+          "y_um": 29.4,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_256_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 11.78,
+          "y_um": 30.8,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_257_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 6.65,
+          "y_um": 30.8,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_258_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 29.07,
+          "y_um": 32.2,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_259_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 25.65,
+          "y_um": 32.2,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_260_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 21.66,
+          "y_um": 33.6,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_261_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 17.86,
+          "y_um": 33.6,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_262_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 13.68,
+          "y_um": 33.6,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_263_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 9.31,
+          "y_um": 33.6,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_264_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 6.27,
+          "y_um": 33.6,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_265_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 26.79,
+          "y_um": 37.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_266_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 23.37,
+          "y_um": 37.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_267_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 18.81,
+          "y_um": 37.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_268_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 14.44,
+          "y_um": 37.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_269_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 10.64,
+          "y_um": 37.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_270_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 7.03,
+          "y_um": 39.2,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_271_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 3.42,
+          "y_um": 37.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_272_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 27.93,
+          "y_um": 4.2,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_273_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 11.59,
+          "y_um": 14.0,
+          "position_valid": true,
+          "orientation": "FS",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_274_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 31.73,
+          "y_um": 9.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_275_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 34.77,
+          "y_um": 16.8,
+          "position_valid": true,
+          "orientation": "S",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_276_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 34.77,
+          "y_um": 21.0,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_277_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 36.29,
+          "y_um": 26.6,
+          "position_valid": true,
+          "orientation": "FN",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_278_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 34.77,
+          "y_um": 30.8,
+          "position_valid": true,
+          "orientation": "S",
+          "placement_status": "PLACED"
+        }
+      },
+      {
+        "inst_name": "_279_",
+        "changed_fields": [
+          "x_um",
+          "y_um",
+          "position_valid",
+          "orientation",
+          "placement_status"
+        ],
+        "before": {
+          "x_um": null,
+          "y_um": null,
+          "position_valid": false,
+          "orientation": "",
+          "placement_status": ""
+        },
+        "after": {
+          "x_um": 31.73,
+          "y_um": 37.8,
+          "position_valid": true,
+          "orientation": "N",
+          "placement_status": "PLACED"
+        }
+      }
+    ]
+  },
+  "io_pin_delta": {
+    "summary": {
+      "added": 0,
+      "removed": 0,
+      "changed": 32
+    },
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "iopin_name": "a[0]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal5",
+          "x": 86380,
+          "y": 15820
+        }
+      },
+      {
+        "iopin_name": "a[1]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal6",
+          "x": 67390,
+          "y": 140
+        }
+      },
+      {
+        "iopin_name": "a[2]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal5",
+          "x": 86380,
+          "y": 49420
+        }
+      },
+      {
+        "iopin_name": "a[3]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal6",
+          "x": 47230,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "a[4]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal6",
+          "x": 43870,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "a[5]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal6",
+          "x": 29310,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "a[6]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal5",
+          "x": 140,
+          "y": 18060
+        }
+      },
+      {
+        "iopin_name": "a[7]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal5",
+          "x": 140,
+          "y": 21420
+        }
+      },
+      {
+        "iopin_name": "b[0]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal6",
+          "x": 36030,
+          "y": 140
+        }
+      },
+      {
+        "iopin_name": "b[1]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal6",
+          "x": 14750,
+          "y": 140
+        }
+      },
+      {
+        "iopin_name": "b[2]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal5",
+          "x": 140,
+          "y": 28140
+        }
+      },
+      {
+        "iopin_name": "b[3]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal5",
+          "x": 140,
+          "y": 37100
+        }
+      },
+      {
+        "iopin_name": "b[4]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal5",
+          "x": 86380,
+          "y": 48300
+        }
+      },
+      {
+        "iopin_name": "b[5]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal5",
+          "x": 86380,
+          "y": 59500
+        }
+      },
+      {
+        "iopin_name": "b[6]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal6",
+          "x": 66270,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "b[7]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal6",
+          "x": 57310,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "product[0]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal6",
+          "x": 57310,
+          "y": 140
+        }
+      },
+      {
+        "iopin_name": "product[10]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal6",
+          "x": 42750,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "product[11]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal6",
+          "x": 36030,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "product[12]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal6",
+          "x": 27070,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "product[13]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal6",
+          "x": 19230,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "product[14]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal6",
+          "x": 13630,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "product[15]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal5",
+          "x": 140,
+          "y": 74060
+        }
+      },
+      {
+        "iopin_name": "product[1]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal6",
+          "x": 60670,
+          "y": 140
+        }
+      },
+      {
+        "iopin_name": "product[2]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal5",
+          "x": 86380,
+          "y": 23660
+        }
+      },
+      {
+        "iopin_name": "product[3]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal5",
+          "x": 86380,
+          "y": 34860
+        }
+      },
+      {
+        "iopin_name": "product[4]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal5",
+          "x": 86380,
+          "y": 43820
+        }
+      },
+      {
+        "iopin_name": "product[5]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal5",
+          "x": 86380,
+          "y": 55020
+        }
+      },
+      {
+        "iopin_name": "product[6]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal5",
+          "x": 86380,
+          "y": 63980
+        }
+      },
+      {
+        "iopin_name": "product[7]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal6",
+          "x": 60670,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "product[8]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal6",
+          "x": 58430,
+          "y": 86380
+        }
+      },
+      {
+        "iopin_name": "product[9]",
+        "changed_fields": [
+          "layer",
+          "x",
+          "y"
+        ],
+        "before": {
+          "layer": "",
+          "x": null,
+          "y": null
+        },
+        "after": {
+          "layer": "metal6",
+          "x": 51710,
+          "y": 86380
+        }
+      }
+    ]
+  },
+  "net_lineage": {
+    "summary": {
+      "before_net_count": 272,
+      "after_net_count": 306,
+      "name_added": 50,
+      "name_removed": 16,
+      "unchanged": 240,
+      "renamed": 0,
+      "split": 32,
+      "merged": 0,
+      "missing": 0,
+      "backend_only": 0,
+      "common_endpoint_count": 626,
+      "lost_endpoint_count": 32,
+      "new_endpoint_count": 100
+    },
+    "name_added": [
+      "net1",
+      "net10",
+      "net11",
+      "net12",
+      "net13",
+      "net14",
+      "net15",
+      "net16",
+      "net17",
+      "net18",
+      "net19",
+      "net2",
+      "net20",
+      "net21",
+      "net22",
+      "net23",
+      "net24",
+      "net25",
+      "net26",
+      "net27",
+      "net28",
+      "net29",
+      "net3",
+      "net30",
+      "net31",
+      "net32",
+      "net4",
+      "net5",
+      "net53",
+      "net54",
+      "net55",
+      "net56",
+      "net57",
+      "net58",
+      "net59",
+      "net6",
+      "net60",
+      "net61",
+      "net62",
+      "net63",
+      "net64",
+      "net65",
+      "net66",
+      "net67",
+      "net68",
+      "net69",
+      "net7",
+      "net70",
+      "net8",
+      "net9"
+    ],
+    "name_removed": [
+      "_001_",
+      "_007_",
+      "_008_",
+      "_011_",
+      "_014_",
+      "_020_",
+      "_028_",
+      "_066_",
+      "_067_",
+      "_069_",
+      "_070_",
+      "_072_",
+      "_073_",
+      "_075_",
+      "_077_",
+      "_079_"
+    ],
+    "renamed": [],
+    "split": [
+      {
+        "before_net": "_001_",
+        "after_nets": [
+          "net57",
+          "net6"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net57": 7,
+          "net6": 1
+        }
+      },
+      {
+        "before_net": "_007_",
+        "after_nets": [
+          "net56",
+          "net7"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net56": 7,
+          "net7": 1
+        }
+      },
+      {
+        "before_net": "_008_",
+        "after_nets": [
+          "net13",
+          "net66"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net13": 2,
+          "net66": 6
+        }
+      },
+      {
+        "before_net": "_011_",
+        "after_nets": [
+          "net12",
+          "net67"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net12": 2,
+          "net67": 6
+        }
+      },
+      {
+        "before_net": "_014_",
+        "after_nets": [
+          "net10",
+          "net69"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net10": 2,
+          "net69": 6
+        }
+      },
+      {
+        "before_net": "_020_",
+        "after_nets": [
+          "net53",
+          "net54",
+          "net9"
+        ],
+        "after_net_count": 3,
+        "anchor_counts": {
+          "net53": 5,
+          "net54": 1,
+          "net9": 2
+        }
+      },
+      {
+        "before_net": "_028_",
+        "after_nets": [
+          "net11",
+          "net68"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net11": 2,
+          "net68": 6
+        }
+      },
+      {
+        "before_net": "_066_",
+        "after_nets": [
+          "net3",
+          "net60"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net3": 1,
+          "net60": 7
+        }
+      },
+      {
+        "before_net": "_067_",
+        "after_nets": [
+          "net14",
+          "net64",
+          "net65"
+        ],
+        "after_net_count": 3,
+        "anchor_counts": {
+          "net14": 1,
+          "net64": 6,
+          "net65": 1
+        }
+      },
+      {
+        "before_net": "_069_",
+        "after_nets": [
+          "net55",
+          "net8"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net55": 7,
+          "net8": 1
+        }
+      },
+      {
+        "before_net": "_070_",
+        "after_nets": [
+          "net16",
+          "net62"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net16": 2,
+          "net62": 6
+        }
+      },
+      {
+        "before_net": "_072_",
+        "after_nets": [
+          "net5",
+          "net58"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net5": 1,
+          "net58": 7
+        }
+      },
+      {
+        "before_net": "_073_",
+        "after_nets": [
+          "net15",
+          "net63"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net15": 2,
+          "net63": 6
+        }
+      },
+      {
+        "before_net": "_075_",
+        "after_nets": [
+          "net4",
+          "net59"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net4": 1,
+          "net59": 7
+        }
+      },
+      {
+        "before_net": "_077_",
+        "after_nets": [
+          "net2",
+          "net61"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net2": 2,
+          "net61": 6
+        }
+      },
+      {
+        "before_net": "_079_",
+        "after_nets": [
+          "net1",
+          "net70"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net1": 1,
+          "net70": 7
+        }
+      },
+      {
+        "before_net": "product[0]",
+        "after_nets": [
+          "net17",
+          "product[0]"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net17": 1,
+          "product[0]": 1
+        }
+      },
+      {
+        "before_net": "product[10]",
+        "after_nets": [
+          "net18",
+          "product[10]"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net18": 1,
+          "product[10]": 1
+        }
+      },
+      {
+        "before_net": "product[11]",
+        "after_nets": [
+          "net19",
+          "product[11]"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net19": 1,
+          "product[11]": 1
+        }
+      },
+      {
+        "before_net": "product[12]",
+        "after_nets": [
+          "net20",
+          "product[12]"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net20": 1,
+          "product[12]": 1
+        }
+      },
+      {
+        "before_net": "product[13]",
+        "after_nets": [
+          "net21",
+          "product[13]"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net21": 1,
+          "product[13]": 1
+        }
+      },
+      {
+        "before_net": "product[14]",
+        "after_nets": [
+          "net22",
+          "product[14]"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net22": 1,
+          "product[14]": 1
+        }
+      },
+      {
+        "before_net": "product[15]",
+        "after_nets": [
+          "net23",
+          "product[15]"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net23": 1,
+          "product[15]": 1
+        }
+      },
+      {
+        "before_net": "product[1]",
+        "after_nets": [
+          "net24",
+          "product[1]"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net24": 1,
+          "product[1]": 1
+        }
+      },
+      {
+        "before_net": "product[2]",
+        "after_nets": [
+          "net25",
+          "product[2]"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net25": 1,
+          "product[2]": 1
+        }
+      },
+      {
+        "before_net": "product[3]",
+        "after_nets": [
+          "net26",
+          "product[3]"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net26": 1,
+          "product[3]": 1
+        }
+      },
+      {
+        "before_net": "product[4]",
+        "after_nets": [
+          "net27",
+          "product[4]"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net27": 1,
+          "product[4]": 1
+        }
+      },
+      {
+        "before_net": "product[5]",
+        "after_nets": [
+          "net28",
+          "product[5]"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net28": 1,
+          "product[5]": 1
+        }
+      },
+      {
+        "before_net": "product[6]",
+        "after_nets": [
+          "net29",
+          "product[6]"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net29": 1,
+          "product[6]": 1
+        }
+      },
+      {
+        "before_net": "product[7]",
+        "after_nets": [
+          "net30",
+          "product[7]"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net30": 1,
+          "product[7]": 1
+        }
+      },
+      {
+        "before_net": "product[8]",
+        "after_nets": [
+          "net31",
+          "product[8]"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net31": 1,
+          "product[8]": 1
+        }
+      },
+      {
+        "before_net": "product[9]",
+        "after_nets": [
+          "net32",
+          "product[9]"
+        ],
+        "after_net_count": 2,
+        "anchor_counts": {
+          "net32": 1,
+          "product[9]": 1
+        }
+      }
+    ],
+    "merged": [],
+    "missing": [],
+    "backend_only": []
+  },
+  "alignment_key": {
+    "internal_pin": [
+      "inst_name",
+      "pin_name"
+    ],
+    "io_pin": [
+      "iopin_name"
+    ],
+    "warning": "pin_name alone is not unique"
+  }
+}

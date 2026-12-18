@@ -1,0 +1,28 @@
+--- a/dcalc/LumpedCapDelayCalc.cc
++++ b/dcalc/LumpedCapDelayCalc.cc
+@@ -157,9 +157,13 @@
+ 
+   for (const auto [load_pin, load_idx] : load_pin_index_map) {
+     ArcDelay wire_delay = 0.0;
+-    thresholdAdjust(load_pin, drvr_library, rf, wire_delay, drvr_slew);
++    // R2G local fix (2026-10-20): each load starts from the original driver
++    // Slew. thresholdAdjust mutates its last argument; sharing drvr_slew
++    // across loads compounds cross-library threshold conversions.
++    Slew load_slew = drvr_slew;
++    thresholdAdjust(load_pin, drvr_library, rf, wire_delay, load_slew);
+     dcalc_result.setWireDelay(load_idx, wire_delay);
+-    dcalc_result.setLoadSlew(load_idx, drvr_slew);
++    dcalc_result.setLoadSlew(load_idx, load_slew);
+   }
+   return dcalc_result;
+ }
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -329,6 +329,7 @@
+   COMMAND etc/TclEncode.tcl ${STA_TCL_INIT} tcl_inits ${STA_TCL_FILES}
+   WORKING_DIRECTORY ${STA_HOME}
+   DEPENDS ${STA_TCL_FILES} etc/TclEncode.tcl
++  VERBATIM # R2G: correctly quote workspace paths containing parentheses.
+   )
+ 
+ ################################################################

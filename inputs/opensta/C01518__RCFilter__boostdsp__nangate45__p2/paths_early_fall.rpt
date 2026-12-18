@@ -1,0 +1,369 @@
+Warning: export_v01_from_env.tcl line 72, report_checks -endpoint_count is deprecated. Use -endpoint_path_count instead.
+Warning: export_v01_from_env.tcl line 72, report_checks -group_count is deprecated. Use -group_path_count instead.
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: counter[3]$_SDFFE_PP0P_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock core_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.041549999    0.041549999 ^ input external delay
+     1    1.338294864    0.000000000    0.000000000    0.041549999 ^ rst (in)
+                                                                     rst (net)
+                         0.000036035    0.000029480    0.041579481 ^ input3/A (BUF_X1)
+     6   13.957625389    0.033290263    0.047741670    0.089321151 ^ input3/Z (BUF_X1)
+                                                                     net3 (net)
+                         0.033296369    0.000762154    0.090083301 ^ _201_/A (AOI21_X2)
+     1    1.428800106    0.005735182    0.013675200    0.103758506 v _201_/ZN (AOI21_X2)
+                                                                     _020_ (net)
+                         0.005735192    0.000047545    0.103806049 v counter[3]$_SDFFE_PP0P_/D (DFF_X1)
+                                                       0.103806049   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock core_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                                       0.020000001 ^ counter[3]$_SDFFE_PP0P_/CK (DFF_X1)
+                                        0.001666179    0.021666180   library hold time
+                                                       0.021666180   data required time
+---------------------------------------------------------------------------------------------------------
+                                                       0.021666180   data required time
+                                                      -0.103806049   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.082139865   slack (MET)
+
+
+Startpoint: bitOut$_SDFFE_PP0P_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: bitOut$_SDFFE_PP0P_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock core_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                         0.000000000    0.000000000    0.000000000 ^ bitOut$_SDFFE_PP0P_/CK (DFF_X1)
+     2    2.661348104    0.007273000    0.080606125    0.080606125 v bitOut$_SDFFE_PP0P_/Q (DFF_X1)
+                                                                     net4 (net)
+                         0.007273054    0.000062721    0.080668852 v _215_/A (INV_X1)
+     1    1.716553211    0.006749627    0.011798562    0.092467412 ^ _215_/ZN (INV_X1)
+                                                                     _043_ (net)
+                         0.006749633    0.000022829    0.092490241 ^ _217_/B1 (AOI21_X1)
+     1    1.204712033    0.005888240    0.011567893    0.104058132 v _217_/ZN (AOI21_X1)
+                                                                     _024_ (net)
+                         0.005888241    0.000019360    0.104077496 v bitOut$_SDFFE_PP0P_/D (DFF_X1)
+                                                       0.104077496   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock core_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                                       0.020000001 ^ bitOut$_SDFFE_PP0P_/CK (DFF_X1)
+                                        0.001675110    0.021675110   library hold time
+                                                       0.021675110   data required time
+---------------------------------------------------------------------------------------------------------
+                                                       0.021675110   data required time
+                                                      -0.104077496   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.082402378   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: counter[1]$_SDFFE_PP0P_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock core_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.041549999    0.041549999 ^ input external delay
+     1    1.338294864    0.000000000    0.000000000    0.041549999 ^ rst (in)
+                                                                     rst (net)
+                         0.000036035    0.000029480    0.041579481 ^ input3/A (BUF_X1)
+     6   13.957625389    0.033290263    0.047741670    0.089321151 ^ input3/Z (BUF_X1)
+                                                                     net3 (net)
+                         0.033291459    0.000466280    0.089787431 ^ _208_/A (AOI21_X1)
+     1    1.315782189    0.006305499    0.015370552    0.105157979 v _208_/ZN (AOI21_X1)
+                                                                     _022_ (net)
+                         0.006305503    0.000025729    0.105183713 v counter[1]$_SDFFE_PP0P_/D (DFF_X1)
+                                                       0.105183713   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock core_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                                       0.020000001 ^ counter[1]$_SDFFE_PP0P_/CK (DFF_X1)
+                                        0.001699459    0.021699458   library hold time
+                                                       0.021699458   data required time
+---------------------------------------------------------------------------------------------------------
+                                                       0.021699458   data required time
+                                                      -0.105183713   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.083484247   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: counter[2]$_SDFFE_PP0P_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock core_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.041549999    0.041549999 ^ input external delay
+     1    1.338294864    0.000000000    0.000000000    0.041549999 ^ rst (in)
+                                                                     rst (net)
+                         0.000036035    0.000029480    0.041579481 ^ input3/A (BUF_X1)
+     6   13.957625389    0.033290263    0.047741670    0.089321151 ^ input3/Z (BUF_X1)
+                                                                     net3 (net)
+                         0.033297036    0.000793560    0.090114713 ^ _205_/A (AOI21_X1)
+     1    1.373320818    0.006547787    0.015514757    0.105629466 v _205_/ZN (AOI21_X1)
+                                                                     _021_ (net)
+                         0.006547802    0.000044263    0.105673730 v counter[2]$_SDFFE_PP0P_/D (DFF_X1)
+                                                       0.105673730   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock core_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                                       0.020000001 ^ counter[2]$_SDFFE_PP0P_/CK (DFF_X1)
+                                        0.001713598    0.021713598   library hold time
+                                                       0.021713598   data required time
+---------------------------------------------------------------------------------------------------------
+                                                       0.021713598   data required time
+                                                      -0.105673730   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.083960131   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: counter[4]$_SDFFE_PP0P_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock core_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.041549999    0.041549999 ^ input external delay
+     1    1.338294864    0.000000000    0.000000000    0.041549999 ^ rst (in)
+                                                                     rst (net)
+                         0.000036035    0.000029480    0.041579481 ^ input3/A (BUF_X1)
+     6   13.957625389    0.033290263    0.047741670    0.089321151 ^ input3/Z (BUF_X1)
+                                                                     net3 (net)
+                         0.033301130    0.000966706    0.090287857 ^ _197_/A (AOI21_X1)
+     1    1.568952084    0.006880451    0.016011547    0.106299400 v _197_/ZN (AOI21_X1)
+                                                                     _019_ (net)
+                         0.006880466    0.000044964    0.106344365 v counter[4]$_SDFFE_PP0P_/D (DFF_X1)
+                                                       0.106344365   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock core_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                                       0.020000001 ^ counter[4]$_SDFFE_PP0P_/CK (DFF_X1)
+                                        0.001733010    0.021733010   library hold time
+                                                       0.021733010   data required time
+---------------------------------------------------------------------------------------------------------
+                                                       0.021733010   data required time
+                                                      -0.106344365   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.084611356   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: counter[7]$_SDFFE_PP0P_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock core_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.041549999    0.041549999 ^ input external delay
+     1    1.338294864    0.000000000    0.000000000    0.041549999 ^ rst (in)
+                                                                     rst (net)
+                         0.000036035    0.000029480    0.041579481 ^ input3/A (BUF_X1)
+     6   13.957625389    0.033290263    0.047741670    0.089321151 ^ input3/Z (BUF_X1)
+                                                                     net3 (net)
+                         0.033303965    0.001072829    0.090393983 ^ _238_/A (AOI21_X1)
+     1    3.330521822    0.009735337    0.019905085    0.110299066 v _238_/ZN (AOI21_X1)
+                                                                     _065_ (net)
+                         0.009735408    0.000087048    0.110386111 v _239_/A2 (NAND2_X2)
+     1    1.929340482    0.007293967    0.015256220    0.125642329 ^ _239_/ZN (NAND2_X2)
+                                                                     _066_ (net)
+                         0.007293984    0.000056399    0.125698730 ^ _240_/A (INV_X1)
+     1    1.555145979    0.003478419    0.006783699    0.132482424 v _240_/ZN (INV_X1)
+                                                                     _025_ (net)
+                         0.003478469    0.000044825    0.132527262 v counter[7]$_SDFFE_PP0P_/D (DFF_X1)
+                                                       0.132527262   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock core_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                                       0.020000001 ^ counter[7]$_SDFFE_PP0P_/CK (DFF_X1)
+                                        0.001534489    0.021534489   library hold time
+                                                       0.021534489   data required time
+---------------------------------------------------------------------------------------------------------
+                                                       0.021534489   data required time
+                                                      -0.132527262   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.110992767   slack (MET)
+
+
+Startpoint: counter[0]$_SDFFE_PP0P_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: counter[0]$_SDFFE_PP0P_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock core_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                         0.000000000    0.000000000    0.000000000 ^ counter[0]$_SDFFE_PP0P_/CK (DFF_X1)
+     2    5.006559372    0.015293986    0.071461111    0.071461111 v counter[0]$_SDFFE_PP0P_/QN (DFF_X1)
+                                                                     _000_ (net)
+                         0.015293994    0.000081712    0.071542822 v place47/A (BUF_X1)
+     1    1.575751305    0.005525720    0.029902006    0.101444826 v place47/Z (BUF_X1)
+                                                                     net47 (net)
+                         0.005525721    0.000017125    0.101461954 v _209_/B2 (OAI21_X1)
+     1    1.896074772    0.011652810    0.031105980    0.132567927 ^ _209_/ZN (OAI21_X1)
+                                                                     _038_ (net)
+                         0.011652816    0.000047726    0.132615656 ^ _211_/A1 (NOR2_X1)
+     1    1.165210605    0.004481493    0.007962895    0.140578553 v _211_/ZN (NOR2_X1)
+                                                                     _023_ (net)
+                         0.004481495    0.000016598    0.140595153 v counter[0]$_SDFFE_PP0P_/D (DFF_X1)
+                                                       0.140595153   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock core_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                                       0.020000001 ^ counter[0]$_SDFFE_PP0P_/CK (DFF_X1)
+                                        0.001593020    0.021593019   library hold time
+                                                       0.021593019   data required time
+---------------------------------------------------------------------------------------------------------
+                                                       0.021593019   data required time
+                                                      -0.140595153   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.119002134   slack (MET)
+
+
+Startpoint: bitOut$_SDFFE_PP0P_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: bitOut (output port clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock core_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                         0.000000000    0.000000000    0.000000000 ^ bitOut$_SDFFE_PP0P_/CK (DFF_X1)
+     2    2.661348104    0.007273000    0.080606125    0.080606125 v bitOut$_SDFFE_PP0P_/Q (DFF_X1)
+                                                                     net4 (net)
+                         0.007273019    0.000035000    0.080641128 v output4/A (BUF_X1)
+     1    0.283601820    0.004206127    0.022846691    0.103487819 v output4/Z (BUF_X1)
+                                                                     bitOut (net)
+                         0.004206127    0.000004871    0.103492692 v bitOut (out)
+                                                       0.103492692   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock core_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.041549999   -0.021550000   output external delay
+                                                      -0.021550000   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.021550000   data required time
+                                                      -0.103492692   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.125042692   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: counter[6]$_SDFFE_PP0P_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock core_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.041549999    0.041549999 ^ input external delay
+     1    1.338294864    0.000000000    0.000000000    0.041549999 ^ rst (in)
+                                                                     rst (net)
+                         0.000036035    0.000029480    0.041579481 ^ input3/A (BUF_X1)
+     6   13.957625389    0.033290263    0.047741670    0.089321151 ^ input3/Z (BUF_X1)
+                                                                     net3 (net)
+                         0.033303604    0.001059868    0.090381019 ^ _145_/A (INV_X1)
+     4    9.715412140    0.015803212    0.026211735    0.116592750 v _145_/ZN (INV_X1)
+                                                                     _078_ (net)
+                         0.015803820    0.000297512    0.116890267 v _157_/A (OAI21_X1)
+     1    1.863168240    0.011588449    0.022879656    0.139769927 ^ _157_/ZN (OAI21_X1)
+                                                                     _090_ (net)
+                         0.011588454    0.000045561    0.139815480 ^ _178_/A1 (NOR2_X1)
+     1    1.207775235    0.004503807    0.008027731    0.147843212 v _178_/ZN (NOR2_X1)
+                                                                     _017_ (net)
+                         0.004503810    0.000018957    0.147862166 v counter[6]$_SDFFE_PP0P_/D (DFF_X1)
+                                                       0.147862166   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock core_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                                       0.020000001 ^ counter[6]$_SDFFE_PP0P_/CK (DFF_X1)
+                                        0.001594322    0.021594323   library hold time
+                                                       0.021594323   data required time
+---------------------------------------------------------------------------------------------------------
+                                                       0.021594323   data required time
+                                                      -0.147862166   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.126267850   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: counter[5]$_SDFFE_PP0P_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock core_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.041549999    0.041549999 ^ input external delay
+     1    1.338294864    0.000000000    0.000000000    0.041549999 ^ rst (in)
+                                                                     rst (net)
+                         0.000036035    0.000029480    0.041579481 ^ input3/A (BUF_X1)
+     6   13.957625389    0.033290263    0.047741670    0.089321151 ^ input3/Z (BUF_X1)
+                                                                     net3 (net)
+                         0.033303604    0.001059868    0.090381019 ^ _145_/A (INV_X1)
+     4    9.715412140    0.015803212    0.026211735    0.116592750 v _145_/ZN (INV_X1)
+                                                                     _078_ (net)
+                         0.015803732    0.000275821    0.116868570 v _179_/A (OAI21_X1)
+     1    3.541918993    0.014923214    0.026942601    0.143811181 ^ _179_/ZN (OAI21_X1)
+                                                                     _111_ (net)
+                         0.014923234    0.000065045    0.143876225 ^ _192_/A2 (NOR2_X2)
+     1    1.230718136    0.004815880    0.009264382    0.153140604 v _192_/ZN (NOR2_X2)
+                                                                     _018_ (net)
+                         0.004815881    0.000019845    0.153160453 v counter[5]$_SDFFE_PP0P_/D (DFF_X1)
+                                                       0.153160453   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock core_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                                       0.020000001 ^ counter[5]$_SDFFE_PP0P_/CK (DFF_X1)
+                                        0.001612533    0.021612534   library hold time
+                                                       0.021612534   data required time
+---------------------------------------------------------------------------------------------------------
+                                                       0.021612534   data required time
+                                                      -0.153160453   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.131547913   slack (MET)
+
+

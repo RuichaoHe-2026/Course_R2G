@@ -1,0 +1,16 @@
+.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+
+# Optional prebuilt OpenSTA binary contains machine-specific build paths.
+r2g/OpenSTA/tools/OpenSTA-73a798ece0e97f6336008c6a49f7296615219214/app/sta
+
+# Generated portability-test records.
+checks/portable_layout.log
+checks/portable_layout.json
+outputs/**/pipeline.log
+outputs_reexport/

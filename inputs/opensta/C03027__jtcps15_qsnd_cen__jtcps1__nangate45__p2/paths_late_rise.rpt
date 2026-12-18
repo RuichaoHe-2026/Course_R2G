@@ -1,0 +1,33 @@
+Warning: export_v01_from_env.tcl line 72, report_checks -endpoint_count is deprecated. Use -endpoint_path_count instead.
+Warning: export_v01_from_env.tcl line 72, report_checks -group_count is deprecated. Use -group_path_count instead.
+Startpoint: resample48$_DFF_P_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: resample48 (output port clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock core_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                         0.000000000    0.000000000    0.000000000 ^ resample48$_DFF_P_/CK (DFF_X1)
+     1    0.992085218    0.007333457    0.083744653    0.083744653 ^ resample48$_DFF_P_/Q (DFF_X1)
+                                                                     net70 (net)
+                         0.007333457    0.000010748    0.083755404 ^ output70/A (BUF_X1)
+     1    0.300536335    0.004247693    0.017410858    0.101166256 ^ output70/Z (BUF_X1)
+                                                                     resample48 (net)
+                         0.004247693    0.000005738    0.101172000 ^ resample48 (out)
+                                                       0.101172000   data arrival time
+
+                         0.000000000    0.204999998    0.204999998   clock core_clk (rise edge)
+                                        0.000000000    0.204999998   clock network delay (ideal)
+                                       -0.010250000    0.194749996   clock uncertainty
+                                        0.000000000    0.194749996   clock reconvergence pessimism
+                                       -0.030750001    0.164000005   output external delay
+                                                       0.164000005   data required time
+---------------------------------------------------------------------------------------------------------
+                                                       0.164000005   data required time
+                                                      -0.101172000   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.062828004   slack (MET)
+
+

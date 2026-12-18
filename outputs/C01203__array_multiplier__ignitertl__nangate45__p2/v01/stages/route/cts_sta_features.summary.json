@@ -1,0 +1,68 @@
+{
+  "schema": "r2g2_route_graph_cts_sta_features_summary_v1",
+  "graph_id": "C01203__array_multiplier__ignitertl__nangate45__p2",
+  "status": "PASS",
+  "input_stage": "cts",
+  "target_stage": "route",
+  "base_graph": "${COURSE_ROOT}/outputs/C01203__array_multiplier__ignitertl__nangate45__p2/v01/stages/route/heterograph.pt",
+  "output_graph": "${COURSE_ROOT}/outputs/C01203__array_multiplier__ignitertl__nangate45__p2/v01/stages/route/heterograph.pt",
+  "cts_def": "${COURSE_ROOT}/inputs/openroad/C01203__array_multiplier__ignitertl__nangate45__p2/4_cts.def",
+  "route_values_used_in_x": false,
+  "route_supervision_retained": true,
+  "duplicate_cts_to_route_pt_created": false,
+  "sta_pin_feature_count": 71,
+  "sta_port_feature_count": 39,
+  "sta_arc_feature_schema": "cts_arc_features_v2",
+  "arc_features": {
+    "sta_port|net_arc|sta_pin": {
+      "edges": 16,
+      "features": 14,
+      "matched_cts_arcs": 16
+    },
+    "sta_pin|net_arc|sta_pin": {
+      "edges": 386,
+      "features": 14,
+      "matched_cts_arcs": 380
+    },
+    "sta_pin|net_arc|sta_port": {
+      "edges": 16,
+      "features": 14,
+      "matched_cts_arcs": 16
+    },
+    "sta_pin|cell_arc|sta_pin": {
+      "edges": 562,
+      "features": 29,
+      "matched_cts_arcs": 562
+    }
+  },
+  "arc_static_libraries": [
+    "${COURSE_ROOT}/inputs/technology/nangate45/lib/NangateOpenCellLibrary_typical.lib"
+  ],
+  "slew_guard": {
+    "verified_source": true,
+    "slew_channels_removed": 0
+  },
+  "sta_pin_cts_only_not_in_route_count": 0,
+  "sta_port_cts_only_not_in_route_count": 2,
+  "cts_only_node_policy": "omit_without_route_supervision_target",
+  "sta_pin_route_count": 692,
+  "sta_pin_cts_matched_count": 692,
+  "sta_pin_route_only_count": 0,
+  "sta_port_route_count": 32,
+  "sta_port_cts_matched_count": 32,
+  "sta_port_route_only_count": 0,
+  "sta_pin_count": 692,
+  "sta_port_count": 34,
+  "cts_component_count": 292,
+  "post_synthesis_pin_count": 592,
+  "pre_cts_inserted_pin_count": 100,
+  "cts_inserted_pin_count": 0,
+  "inserted_buffer_pin_count": 100,
+  "lib_pin_match_count": 692,
+  "pin_position_valid_count": 692,
+  "port_position_valid_count": 34,
+  "r2g_pin_mapping_count": 592,
+  "r2g_port_mapping_count": 32,
+  "physical_net_count": 308,
+  "clock_domain_net_count": 0
+}

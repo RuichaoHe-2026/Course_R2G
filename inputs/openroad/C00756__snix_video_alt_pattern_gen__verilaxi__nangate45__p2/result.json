@@ -1,0 +1,16 @@
+{
+ "design": "C00756__snix_video_alt_pattern_gen__verilaxi",
+ "platform": "nangate45",
+ "status": "pass",
+ "period_ns": 0.755,
+ "clock_k": 0.622,
+ "ref_delay_ns": 1.2133,
+ "timing_path_constrained": true,
+ "wns_ns": 0.0381357,
+ "tns_ns": 0,
+ "violated": false,
+ "cells": 183,
+ "utilization": 0.170931,
+ "signoff": "not run (DRC/LVS not checked for this re-run)",
+ "pilot_period_ns": 2.0
+}

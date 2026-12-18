@@ -1,0 +1,711 @@
+Warning: export_v01_from_env.tcl line 95, report_checks -endpoint_count is deprecated. Use -endpoint_path_count instead.
+Warning: export_v01_from_env.tcl line 95, report_checks -group_count is deprecated. Use -group_path_count instead.
+Startpoint: b[0] (input port clocked by virtual_clk)
+Endpoint: product[1] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.149700001    0.149700001 ^ input external delay
+     1   27.147106171    0.000000000    0.000000000    0.149700001 ^ b[0] (in)
+                                                                     b[0] (net)
+                         0.000967358    0.000791367    0.150491372 ^ input9/A (BUF_X32)
+     4   10.629609108    0.004507965    0.014728386    0.165219754 ^ input9/Z (BUF_X32)
+                                                                     net9 (net)
+                         0.004508357    0.000247205    0.165466964 ^ _222_/A2 (NAND2_X4)
+     1    5.730214119    0.005495815    0.011777870    0.177244842 v _222_/ZN (NAND2_X4)
+                                                                     _065_ (net)
+                         0.005495871    0.000066322    0.177311152 v _223_/A (INV_X4)
+     1    3.591573000    0.004809707    0.009167847    0.186479002 ^ _223_/ZN (INV_X4)
+                                                                     gen_adder_rows[1].gen_adder_cols[0].op2 (net)
+                         0.004809819    0.000092190    0.186571196 ^ _272_/B (HA_X1)
+     1    0.984504700    0.005660146    0.011906504    0.198477700 v _272_/S (HA_X1)
+                                                                     net24 (net)
+                         0.005660147    0.000014308    0.198492005 v output24/A (BUF_X1)
+     1    0.350050151    0.004268632    0.022146480    0.220638484 v output24/Z (BUF_X1)
+                                                                     product[1] (net)
+                         0.004268632    0.000005759    0.220644251 v product[1] (out)
+                                                       0.220644251   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.149700001   -0.129700005   output external delay
+                                                      -0.129700005   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.129700005   data required time
+                                                      -0.220644251   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.350344270   slack (MET)
+
+
+Startpoint: b[0] (input port clocked by virtual_clk)
+Endpoint: product[0] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.149700001    0.149700001 ^ input external delay
+     1   27.147106171    0.000000000    0.000000000    0.149700001 ^ b[0] (in)
+                                                                     b[0] (net)
+                         0.000967358    0.000791367    0.150491372 ^ input9/A (BUF_X32)
+     4   10.629609108    0.004507965    0.014728386    0.165219754 ^ input9/Z (BUF_X32)
+                                                                     net9 (net)
+                         0.004508044    0.000118530    0.165338293 ^ place54/A (BUF_X1)
+     1    1.719668031    0.006983103    0.020169506    0.185507789 ^ place54/Z (BUF_X1)
+                                                                     net54 (net)
+                         0.006983112    0.000038844    0.185546637 ^ _143_/A2 (NAND2_X1)
+     1    1.619371295    0.006128869    0.012687518    0.198234156 v _143_/ZN (NAND2_X1)
+                                                                     _025_ (net)
+                         0.006128870    0.000021497    0.198255658 v _144_/A (INV_X1)
+     1    1.055903912    0.005130018    0.009550083    0.207805738 ^ _144_/ZN (INV_X1)
+                                                                     net17 (net)
+                         0.005130020    0.000014488    0.207820222 ^ output17/A (BUF_X1)
+     1    0.244144335    0.004076298    0.016383547    0.224203780 ^ output17/Z (BUF_X1)
+                                                                     product[0] (net)
+                         0.004076298    0.000003983    0.224207759 ^ product[0] (out)
+                                                       0.224207759   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.149700001   -0.129700005   output external delay
+                                                      -0.129700005   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.129700005   data required time
+                                                      -0.224207759   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.353907734   slack (MET)
+
+
+Startpoint: b[5] (input port clocked by virtual_clk)
+Endpoint: product[5] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.149700001    0.149700001 ^ input external delay
+     1    1.584905624    0.000000000    0.000000000    0.149700001 ^ b[5] (in)
+                                                                     b[5] (net)
+                         0.000054687    0.000044742    0.149744749 ^ input14/A (BUF_X1)
+     2    3.608170509    0.010898015    0.023122061    0.172866806 ^ input14/Z (BUF_X1)
+                                                                     net14 (net)
+                         0.010898027    0.000039316    0.172906131 ^ _110_/A1 (NAND2_X1)
+     1    1.592496634    0.007034582    0.012700646    0.185606778 v _110_/ZN (NAND2_X1)
+                                                                     _006_ (net)
+                         0.007034583    0.000019165    0.185625941 v _111_/A (INV_X1)
+     1    3.506600142    0.010372046    0.016153717    0.201779649 ^ _111_/ZN (INV_X1)
+                                                                     gen_adder_rows[5].gen_adder_cols[0].op1 (net)
+                         0.010372105    0.000080019    0.201859668 ^ _277_/B (HA_X1)
+     1    1.011831641    0.006159255    0.013458638    0.215318307 v _277_/S (HA_X1)
+                                                                     net28 (net)
+                         0.006159259    0.000025743    0.215344056 v output28/A (BUF_X1)
+     1    0.315429986    0.004234715    0.022331970    0.237676024 v output28/Z (BUF_X1)
+                                                                     product[5] (net)
+                         0.004234715    0.000004358    0.237680376 v product[5] (out)
+                                                       0.237680376   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.149700001   -0.129700005   output external delay
+                                                      -0.129700005   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.129700005   data required time
+                                                      -0.237680376   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.367380381   slack (MET)
+
+
+Startpoint: b[4] (input port clocked by virtual_clk)
+Endpoint: product[4] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.149700001    0.149700001 ^ input external delay
+     1    1.431166291    0.000000000    0.000000000    0.149700001 ^ b[4] (in)
+                                                                     b[4] (net)
+                         0.000028143    0.000023023    0.149723023 ^ input13/A (BUF_X1)
+     3    4.945593357    0.013769734    0.026364896    0.176087931 ^ input13/Z (BUF_X1)
+                                                                     net13 (net)
+                         0.013769822    0.000110800    0.176198721 ^ _121_/A2 (NAND2_X1)
+     1    1.639949322    0.006726936    0.014542090    0.190740824 v _121_/ZN (NAND2_X1)
+                                                                     _013_ (net)
+                         0.006726938    0.000022760    0.190763578 v _122_/A (INV_X1)
+     1    3.290296555    0.009898067    0.015471458    0.206235036 ^ _122_/ZN (INV_X1)
+                                                                     gen_adder_rows[4].gen_adder_cols[0].op1 (net)
+                         0.009898089    0.000047670    0.206282705 ^ _276_/A (HA_X1)
+     1    1.060469985    0.006505750    0.012411212    0.218693912 v _276_/S (HA_X1)
+                                                                     net27 (net)
+                         0.006505754    0.000028130    0.218722045 v output27/A (BUF_X1)
+     1    0.374648005    0.004297352    0.022645358    0.241367400 v output27/Z (BUF_X1)
+                                                                     product[4] (net)
+                         0.004297352    0.000005801    0.241373211 v product[4] (out)
+                                                       0.241373211   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.149700001   -0.129700005   output external delay
+                                                      -0.129700005   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.129700005   data required time
+                                                      -0.241373211   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.371073216   slack (MET)
+
+
+Startpoint: b[7] (input port clocked by virtual_clk)
+Endpoint: product[7] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.149700001    0.149700001 ^ input external delay
+     1    1.281220794    0.000000000    0.000000000    0.149700001 ^ b[7] (in)
+                                                                     b[7] (net)
+                         0.000026433    0.000021622    0.149721622 ^ input16/A (BUF_X1)
+     3    4.666436672    0.013167119    0.025687300    0.175408930 ^ input16/Z (BUF_X1)
+                                                                     net16 (net)
+                         0.013167243    0.000127995    0.175536931 ^ _160_/A1 (NAND2_X1)
+     1    1.705298901    0.007621564    0.013752735    0.189289659 v _160_/ZN (NAND2_X1)
+                                                                     _034_ (net)
+                         0.007621575    0.000040717    0.189330369 v _161_/A (INV_X1)
+     1    3.560032129    0.010540308    0.016609520    0.205939889 ^ _161_/ZN (INV_X1)
+                                                                     gen_adder_rows[7].gen_adder_cols[0].op1 (net)
+                         0.010540334    0.000053277    0.205993176 ^ _279_/B (HA_X1)
+     1    1.190174222    0.006463590    0.013915480    0.219908655 v _279_/S (HA_X1)
+                                                                     net30 (net)
+                         0.006463598    0.000036193    0.219944850 v output30/A (BUF_X1)
+     1    0.124065302    0.004036291    0.022067431    0.242012277 v output30/Z (BUF_X1)
+                                                                     product[7] (net)
+                         0.004036291    0.000001915    0.242014199 v product[7] (out)
+                                                       0.242014199   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.149700001   -0.129700005   output external delay
+                                                      -0.129700005   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.129700005   data required time
+                                                      -0.242014199   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.371714205   slack (MET)
+
+
+Startpoint: b[6] (input port clocked by virtual_clk)
+Endpoint: product[6] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.149700001    0.149700001 ^ input external delay
+     1    1.263836861    0.000000000    0.000000000    0.149700001 ^ b[6] (in)
+                                                                     b[6] (net)
+                         0.000025607    0.000020942    0.149720952 ^ input15/A (BUF_X1)
+     3    5.256229401    0.014435208    0.027103500    0.176824450 ^ input15/Z (BUF_X1)
+                                                                     net15 (net)
+                         0.014435422    0.000173042    0.176997498 ^ _099_/A1 (NAND2_X1)
+     1    1.634577036    0.007749243    0.013987270    0.190984756 v _099_/ZN (NAND2_X1)
+                                                                     _000_ (net)
+                         0.007749245    0.000022621    0.191007376 v _100_/A (INV_X1)
+     1    3.271083355    0.009969572    0.015955085    0.206962466 ^ _100_/ZN (INV_X1)
+                                                                     gen_adder_rows[6].gen_adder_cols[0].op1 (net)
+                         0.009969590    0.000046310    0.207008779 ^ _278_/A (HA_X1)
+     1    1.109980822    0.006526827    0.012554306    0.219563082 v _278_/S (HA_X1)
+                                                                     net29 (net)
+                         0.006526833    0.000032391    0.219595477 v output29/A (BUF_X1)
+     1    0.384106010    0.004307183    0.022677375    0.242272854 v output29/Z (BUF_X1)
+                                                                     product[6] (net)
+                         0.004307183    0.000006911    0.242279753 v product[6] (out)
+                                                       0.242279753   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.149700001   -0.129700005   output external delay
+                                                      -0.129700005   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.129700005   data required time
+                                                      -0.242279753   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.371979773   slack (MET)
+
+
+Startpoint: b[3] (input port clocked by virtual_clk)
+Endpoint: product[3] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.149700001    0.149700001 ^ input external delay
+     1    1.432454944    0.000000000    0.000000000    0.149700001 ^ b[3] (in)
+                                                                     b[3] (net)
+                         0.000029023    0.000023745    0.149723753 ^ input12/A (BUF_X1)
+     3    6.545644283    0.017161394    0.030086059    0.179809809 ^ input12/Z (BUF_X1)
+                                                                     net12 (net)
+                         0.017163316    0.000546257    0.180356070 ^ _218_/A2 (NAND2_X1)
+     1    1.709205866    0.007111289    0.015620588    0.195976660 v _218_/ZN (NAND2_X1)
+                                                                     _063_ (net)
+                         0.007111304    0.000045366    0.196022019 v _219_/A (INV_X1)
+     1    3.269343853    0.009896573    0.015619534    0.211641550 ^ _219_/ZN (INV_X1)
+                                                                     gen_adder_rows[3].gen_adder_cols[0].op1 (net)
+                         0.009896592    0.000046269    0.211687833 ^ _275_/A (HA_X1)
+     1    1.176201224    0.006636758    0.012689031    0.224376857 v _275_/S (HA_X1)
+                                                                     net26 (net)
+                         0.006636766    0.000034930    0.224411786 v output26/A (BUF_X1)
+     1    0.363467991    0.004286325    0.022689393    0.247101173 v output26/Z (BUF_X1)
+                                                                     product[3] (net)
+                         0.004286325    0.000006439    0.247107625 v product[3] (out)
+                                                       0.247107625   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.149700001   -0.129700005   output external delay
+                                                      -0.129700005   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.129700005   data required time
+                                                      -0.247107625   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.376807630   slack (MET)
+
+
+Startpoint: b[2] (input port clocked by virtual_clk)
+Endpoint: product[2] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.149700001    0.149700001 ^ input external delay
+     1    1.190334916    0.000000000    0.000000000    0.149700001 ^ b[2] (in)
+                                                                     b[2] (net)
+                         0.000026130    0.000021372    0.149721384 ^ input11/A (BUF_X1)
+     3    6.604554653    0.017272579    0.030189686    0.179911062 ^ input11/Z (BUF_X1)
+                                                                     net11 (net)
+                         0.017275080    0.000622377    0.180533439 ^ _158_/A2 (NAND2_X1)
+     1    1.597937942    0.006960057    0.015355412    0.195888847 v _158_/ZN (NAND2_X1)
+                                                                     _033_ (net)
+                         0.006960058    0.000019262    0.195908114 v _159_/A (INV_X1)
+     1    3.302290201    0.009947622    0.015621366    0.211529478 ^ _159_/ZN (INV_X1)
+                                                                     gen_adder_rows[2].gen_adder_cols[0].op1 (net)
+                         0.009947645    0.000049960    0.211579442 ^ _274_/A (HA_X1)
+     1    1.064993382    0.006477888    0.012438593    0.224018037 v _274_/S (HA_X1)
+                                                                     net25 (net)
+                         0.006477892    0.000028283    0.224046320 v output25/A (BUF_X1)
+     1    0.681723654    0.004607189    0.023310825    0.247357145 v output25/Z (BUF_X1)
+                                                                     product[2] (net)
+                         0.004607191    0.000017597    0.247374743 v product[2] (out)
+                                                       0.247374743   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.149700001   -0.129700005   output external delay
+                                                      -0.129700005   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.129700005   data required time
+                                                      -0.247374743   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.377074748   slack (MET)
+
+
+Startpoint: b[7] (input port clocked by virtual_clk)
+Endpoint: product[8] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.149700001    0.149700001 ^ input external delay
+     1    1.281220794    0.000000000    0.000000000    0.149700001 ^ b[7] (in)
+                                                                     b[7] (net)
+                         0.000026433    0.000021622    0.149721622 ^ input16/A (BUF_X1)
+     3    4.666436672    0.013167119    0.025687300    0.175408930 ^ input16/Z (BUF_X1)
+                                                                     net16 (net)
+                         0.013167229    0.000120598    0.175529525 ^ _172_/A1 (NAND2_X1)
+     1    1.678169727    0.007581243    0.013683263    0.189212784 v _172_/ZN (NAND2_X1)
+                                                                     _040_ (net)
+                         0.007581246    0.000026174    0.189238966 v _173_/A (INV_X1)
+     1    3.577044725    0.010570873    0.016629962    0.205868930 ^ _173_/ZN (INV_X1)
+                                                                     gen_adder_rows[7].gen_adder_cols[1].op1 (net)
+                         0.010570900    0.000055192    0.205924124 ^ _265_/B (FA_X1)
+     1    1.198024511    0.007997327    0.036513682    0.242437795 ^ _265_/S (FA_X1)
+                                                                     net31 (net)
+                         0.007997328    0.000023065    0.242460862 ^ output31/A (BUF_X1)
+     1    0.113412656    0.003886884    0.017161135    0.259622008 ^ output31/Z (BUF_X1)
+                                                                     product[8] (net)
+                         0.003886884    0.000001776    0.259623766 ^ product[8] (out)
+                                                       0.259623766   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.149700001   -0.129700005   output external delay
+                                                      -0.129700005   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.129700005   data required time
+                                                      -0.259623766   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.389323771   slack (MET)
+
+
+Startpoint: b[7] (input port clocked by virtual_clk)
+Endpoint: product[9] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.149700001    0.149700001 ^ input external delay
+     1    1.281220794    0.000000000    0.000000000    0.149700001 ^ b[7] (in)
+                                                                     b[7] (net)
+                         0.000026433    0.000021622    0.149721622 ^ input16/A (BUF_X1)
+     3    4.666436672    0.013167119    0.025687300    0.175408930 ^ input16/Z (BUF_X1)
+                                                                     net16 (net)
+                         0.013167229    0.000120598    0.175529525 ^ _172_/A1 (NAND2_X1)
+     1    1.678169727    0.007581243    0.013683263    0.189212784 v _172_/ZN (NAND2_X1)
+                                                                     _040_ (net)
+                         0.007581246    0.000026174    0.189238966 v _173_/A (INV_X1)
+     1    3.577044725    0.010570873    0.016629962    0.205868930 ^ _173_/ZN (INV_X1)
+                                                                     gen_adder_rows[7].gen_adder_cols[1].op1 (net)
+                         0.010570900    0.000055192    0.205924124 ^ _265_/B (FA_X1)
+     1    2.958639383    0.012725662    0.047916200    0.253840327 ^ _265_/CO (FA_X1)
+                                                                     gen_adder_rows[7].gen_adder_cols[2].op3 (net)
+                         0.012725687    0.000087014    0.253927320 ^ _266_/CI (FA_X1)
+     1    1.176674366    0.007955670    0.035515841    0.289443165 ^ _266_/S (FA_X1)
+                                                                     net32 (net)
+                         0.007955672    0.000021483    0.289464653 ^ output32/A (BUF_X1)
+     1    0.121954001    0.003903039    0.017168045    0.306632698 ^ output32/Z (BUF_X1)
+                                                                     product[9] (net)
+                         0.003903039    0.000001527    0.306634218 ^ product[9] (out)
+                                                       0.306634218   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.149700001   -0.129700005   output external delay
+                                                      -0.129700005   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.129700005   data required time
+                                                      -0.306634218   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.436334223   slack (MET)
+
+
+Startpoint: b[7] (input port clocked by virtual_clk)
+Endpoint: product[11] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.149700001    0.149700001 ^ input external delay
+     1    1.281220794    0.000000000    0.000000000    0.149700001 ^ b[7] (in)
+                                                                     b[7] (net)
+                         0.000026433    0.000021622    0.149721622 ^ input16/A (BUF_X1)
+     3    4.666436672    0.013167119    0.025687300    0.175408930 ^ input16/Z (BUF_X1)
+                                                                     net16 (net)
+                         0.013167158    0.000072914    0.175481841 ^ place62/A (BUF_X1)
+     6   11.162356377    0.027264895    0.046399068    0.221880913 ^ place62/Z (BUF_X1)
+                                                                     net62 (net)
+                         0.027265821    0.000481060    0.222361967 ^ _174_/A1 (NAND2_X1)
+     1    1.682369828    0.009314479    0.016443681    0.238805652 v _174_/ZN (NAND2_X1)
+                                                                     _041_ (net)
+                         0.009314481    0.000026729    0.238832384 v _175_/A (INV_X1)
+     1    3.843780756    0.011240928    0.018189672    0.257022053 ^ _175_/ZN (INV_X1)
+                                                                     gen_adder_rows[7].gen_adder_cols[4].op1 (net)
+                         0.011241007    0.000095368    0.257117420 ^ _268_/A (FA_X1)
+     1    1.143462300    0.007887845    0.038063999    0.295181423 ^ _268_/S (FA_X1)
+                                                                     net19 (net)
+                         0.007887847    0.000019318    0.295200735 ^ output19/A (BUF_X1)
+     1    0.108863994    0.003874684    0.017105291    0.312306017 ^ output19/Z (BUF_X1)
+                                                                     product[11] (net)
+                         0.003874684    0.000001332    0.312307358 ^ product[11] (out)
+                                                       0.312307358   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.149700001   -0.129700005   output external delay
+                                                      -0.129700005   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.129700005   data required time
+                                                      -0.312307358   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.442007363   slack (MET)
+
+
+Startpoint: b[7] (input port clocked by virtual_clk)
+Endpoint: product[12] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.149700001    0.149700001 ^ input external delay
+     1    1.281220794    0.000000000    0.000000000    0.149700001 ^ b[7] (in)
+                                                                     b[7] (net)
+                         0.000026433    0.000021622    0.149721622 ^ input16/A (BUF_X1)
+     3    4.666436672    0.013167119    0.025687300    0.175408930 ^ input16/Z (BUF_X1)
+                                                                     net16 (net)
+                         0.013167158    0.000072914    0.175481841 ^ place62/A (BUF_X1)
+     6   11.162356377    0.027264895    0.046399068    0.221880913 ^ place62/Z (BUF_X1)
+                                                                     net62 (net)
+                         0.027266186    0.000566006    0.222446918 ^ _108_/A1 (NAND2_X1)
+     1    1.673134565    0.009245242    0.016411109    0.238858029 v _108_/ZN (NAND2_X1)
+                                                                     _005_ (net)
+                         0.009245244    0.000025979    0.238884002 v _109_/A (INV_X1)
+     1    3.835643768    0.011218962    0.018134855    0.257018864 ^ _109_/ZN (INV_X1)
+                                                                     gen_adder_rows[7].gen_adder_cols[5].op1 (net)
+                         0.011219036    0.000092537    0.257111400 ^ _269_/A (FA_X1)
+     1    1.142393947    0.007885516    0.038052227    0.295163631 ^ _269_/S (FA_X1)
+                                                                     net20 (net)
+                         0.007885517    0.000019318    0.295182943 ^ output20/A (BUF_X1)
+     1    0.121796563    0.003900812    0.017139791    0.312322736 ^ output20/Z (BUF_X1)
+                                                                     product[12] (net)
+                         0.003900812    0.000001610    0.312324345 ^ product[12] (out)
+                                                       0.312324345   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.149700001   -0.129700005   output external delay
+                                                      -0.129700005   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.129700005   data required time
+                                                      -0.312324345   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.442024350   slack (MET)
+
+
+Startpoint: b[7] (input port clocked by virtual_clk)
+Endpoint: product[13] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.149700001    0.149700001 ^ input external delay
+     1    1.281220794    0.000000000    0.000000000    0.149700001 ^ b[7] (in)
+                                                                     b[7] (net)
+                         0.000026433    0.000021622    0.149721622 ^ input16/A (BUF_X1)
+     3    4.666436672    0.013167119    0.025687300    0.175408930 ^ input16/Z (BUF_X1)
+                                                                     net16 (net)
+                         0.013167158    0.000072914    0.175481841 ^ place62/A (BUF_X1)
+     6   11.162356377    0.027264895    0.046399068    0.221880913 ^ place62/Z (BUF_X1)
+                                                                     net62 (net)
+                         0.027266489    0.000627581    0.222508490 ^ _154_/A1 (NAND2_X1)
+     1    1.720843673    0.009356961    0.016579155    0.239087641 v _154_/ZN (NAND2_X1)
+                                                                     _031_ (net)
+                         0.009356964    0.000031225    0.239118874 v _155_/A (INV_X1)
+     1    3.831066370    0.011224743    0.018203301    0.257322162 ^ _155_/ZN (INV_X1)
+                                                                     gen_adder_rows[7].gen_adder_cols[6].op1 (net)
+                         0.011224766    0.000053763    0.257375926 ^ _270_/A (FA_X1)
+     1    1.094384193    0.007787657    0.037884612    0.295260549 ^ _270_/S (FA_X1)
+                                                                     net21 (net)
+                         0.007787658    0.000016598    0.295277148 ^ output21/A (BUF_X1)
+     1    0.103877403    0.003861844    0.017051917    0.312329054 ^ output21/Z (BUF_X1)
+                                                                     product[13] (net)
+                         0.003861844    0.000001249    0.312330306 ^ product[13] (out)
+                                                       0.312330306   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.149700001   -0.129700005   output external delay
+                                                      -0.129700005   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.129700005   data required time
+                                                      -0.312330306   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.442030311   slack (MET)
+
+
+Startpoint: b[7] (input port clocked by virtual_clk)
+Endpoint: product[10] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.149700001    0.149700001 ^ input external delay
+     1    1.281220794    0.000000000    0.000000000    0.149700001 ^ b[7] (in)
+                                                                     b[7] (net)
+                         0.000026433    0.000021622    0.149721622 ^ input16/A (BUF_X1)
+     3    4.666436672    0.013167119    0.025687300    0.175408930 ^ input16/Z (BUF_X1)
+                                                                     net16 (net)
+                         0.013167158    0.000072914    0.175481841 ^ place62/A (BUF_X1)
+     6   11.162356377    0.027264895    0.046399068    0.221880913 ^ place62/Z (BUF_X1)
+                                                                     net62 (net)
+                         0.027265407    0.000360670    0.222241580 ^ _214_/A1 (NAND2_X1)
+     1    1.638411641    0.009295206    0.016288513    0.238530084 v _214_/ZN (NAND2_X1)
+                                                                     _061_ (net)
+                         0.009295207    0.000022760    0.238552853 v _215_/A (INV_X1)
+     1    3.895914078    0.011347871    0.018300474    0.256853312 ^ _215_/ZN (INV_X1)
+                                                                     gen_adder_rows[7].gen_adder_cols[3].op1 (net)
+                         0.011347963    0.000103945    0.256957263 ^ _267_/A (FA_X1)
+     1    1.190130234    0.007983245    0.038267694    0.295224965 ^ _267_/S (FA_X1)
+                                                                     net18 (net)
+                         0.007983248    0.000022538    0.295247495 ^ output18/A (BUF_X1)
+     1    0.109336659    0.003878249    0.017144369    0.312391877 ^ output18/Z (BUF_X1)
+                                                                     product[10] (net)
+                         0.003878249    0.000001443    0.312393308 ^ product[10] (out)
+                                                       0.312393308   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.149700001   -0.129700005   output external delay
+                                                      -0.129700005   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.129700005   data required time
+                                                      -0.312393308   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.442093313   slack (MET)
+
+
+Startpoint: b[7] (input port clocked by virtual_clk)
+Endpoint: product[14] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.149700001    0.149700001 ^ input external delay
+     1    1.281220794    0.000000000    0.000000000    0.149700001 ^ b[7] (in)
+                                                                     b[7] (net)
+                         0.000026433    0.000021622    0.149721622 ^ input16/A (BUF_X1)
+     3    4.666436672    0.013167119    0.025687300    0.175408930 ^ input16/Z (BUF_X1)
+                                                                     net16 (net)
+                         0.013167158    0.000072914    0.175481841 ^ place62/A (BUF_X1)
+     6   11.162356377    0.027264895    0.046399068    0.221880913 ^ place62/Z (BUF_X1)
+                                                                     net62 (net)
+                         0.027266484    0.000626374    0.222507283 ^ _086_/A2 (NAND2_X1)
+     1    1.694105506    0.008439813    0.017012516    0.239519805 v _086_/ZN (NAND2_X1)
+                                                                     _071_ (net)
+                         0.008439815    0.000027950    0.239547744 v _087_/A (INV_X1)
+     1    4.053832531    0.011612257    0.018209934    0.257757694 ^ _087_/ZN (INV_X1)
+                                                                     gen_adder_rows[7].gen_adder_cols[7].op1 (net)
+                         0.011612434    0.000143052    0.257900745 ^ _271_/A (FA_X1)
+     1    0.992085218    0.007579440    0.037664067    0.295564801 ^ _271_/S (FA_X1)
+                                                                     net22 (net)
+                         0.007579440    0.000010741    0.295575559 ^ output22/A (BUF_X1)
+     1    0.372518629    0.004398515    0.017705671    0.313281208 ^ output22/Z (BUF_X1)
+                                                                     product[14] (net)
+                         0.004398515    0.000005357    0.313286573 ^ product[14] (out)
+                                                       0.313286573   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.149700001   -0.129700005   output external delay
+                                                      -0.129700005   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.129700005   data required time
+                                                      -0.313286573   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.442986578   slack (MET)
+
+
+Startpoint: b[7] (input port clocked by virtual_clk)
+Endpoint: product[15] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.149700001    0.149700001 ^ input external delay
+     1    1.281220794    0.000000000    0.000000000    0.149700001 ^ b[7] (in)
+                                                                     b[7] (net)
+                         0.000026433    0.000021622    0.149721622 ^ input16/A (BUF_X1)
+     3    4.666436672    0.013167119    0.025687300    0.175408930 ^ input16/Z (BUF_X1)
+                                                                     net16 (net)
+                         0.013167158    0.000072914    0.175481841 ^ place62/A (BUF_X1)
+     6   11.162356377    0.027264895    0.046399068    0.221880913 ^ place62/Z (BUF_X1)
+                                                                     net62 (net)
+                         0.027266484    0.000626374    0.222507283 ^ _086_/A2 (NAND2_X1)
+     1    1.694105506    0.008439813    0.017012516    0.239519805 v _086_/ZN (NAND2_X1)
+                                                                     _071_ (net)
+                         0.008439815    0.000027950    0.239547744 v _087_/A (INV_X1)
+     1    4.053832531    0.011612257    0.018209934    0.257757694 ^ _087_/ZN (INV_X1)
+                                                                     gen_adder_rows[7].gen_adder_cols[7].op1 (net)
+                         0.011612434    0.000143052    0.257900745 ^ _271_/A (FA_X1)
+     1    1.072199464    0.008903055    0.039658833    0.297559559 ^ _271_/CO (FA_X1)
+                                                                     net23 (net)
+                         0.008903055    0.000015210    0.297574788 ^ output23/A (BUF_X1)
+     1    0.280009985    0.004246885    0.017976426    0.315551192 ^ output23/Z (BUF_X1)
+                                                                     product[15] (net)
+                         0.004246885    0.000004247    0.315555453 ^ product[15] (out)
+                                                       0.315555453   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.149700001   -0.129700005   output external delay
+                                                      -0.129700005   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.129700005   data required time
+                                                      -0.315555453   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.445255458   slack (MET)
+
+

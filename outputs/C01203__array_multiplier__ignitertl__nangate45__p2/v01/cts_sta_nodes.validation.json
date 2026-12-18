@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "schema": "r2g2_route_graph_cts_sta_features_validation_v1",
+  "graph": "${COURSE_ROOT}/outputs/C01203__array_multiplier__ignitertl__nangate45__p2/v01/stages/route/heterograph.pt",
+  "causal_cutoff": "CTS",
+  "arc_feature_schema": "cts_arc_features_v2",
+  "slew_quality_schema": "verified_slew_engine_v1",
+  "route_labels_present": true,
+  "timing_arcs_present": true,
+  "timing_arc_count": 980,
+  "duplicate_cts_to_route_pt_created": false,
+  "nodes": {
+    "sta_pin": {
+      "node_count": 692,
+      "feature_count": 71,
+      "finite_value_count": 49132,
+      "source_value_valid_rate": 1.0,
+      "r2g_mapping_count": 592,
+      "cts_feature_available_count": 692,
+      "route_only_masked_count": 0
+    },
+    "sta_port": {
+      "node_count": 32,
+      "feature_count": 39,
+      "finite_value_count": 1248,
+      "source_value_valid_rate": 1.0,
+      "r2g_mapping_count": 32,
+      "cts_feature_available_count": 32,
+      "route_only_masked_count": 0
+    }
+  },
+  "cts_inserted_pin_count": 0,
+  "inserted_buffer_pin_count": 100,
+  "summary": "${COURSE_ROOT}/outputs/C01203__array_multiplier__ignitertl__nangate45__p2/v01/stages/route/cts_sta_features.summary.json"
+}

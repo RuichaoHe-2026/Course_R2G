@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "engine": "${SOURCE_ROOT}/OpenSTA/tools/OpenSTA-73a798ece0e97f6336008c6a49f7296615219214/app/sta",
+  "engine_sha256": "5452d106dff80a0fa33fc84664e022017bdfb9ebea7bd633b50ae88cf50fec20",
+  "driver_slew": [
+    0.744575560093,
+    0.744575560093,
+    0.341987192631,
+    0.341987192631
+  ],
+  "receiver_count": 64,
+  "max_ratio_error": 2.0012945367575696e-07,
+  "std_lib_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "ram_lib_sha256": "52bec9c35e3ed922459e336aa0e3f9a9e90c1caff6a6d9fff1743902e00e5dce",
+  "fixture_sha256": "027a7eab49cbe32867c7720fd7fdee25cbc635531c41bdc546884a4f82ff1bf8"
+}

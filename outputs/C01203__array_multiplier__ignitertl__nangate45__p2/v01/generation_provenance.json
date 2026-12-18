@@ -1,0 +1,40 @@
+{
+  "config_sha256": "e125bb72412a1a4074bab7af39f9f1f9e67de59204f6f1ae8557effba991d0ae",
+  "elapsed_seconds": 115.06062436103821,
+  "code_sha256": {
+    "r2g/01_build_base_graph.py": "252b4ca798080ea9ba5e2edfa811065bc2bfe6e584a5fffcc933558da2341733",
+    "r2g/02_extract_features.py": "a78c6bb1e1da4c3a65b32e0e2c9fe2b691ae58d4cbacd806eccf0d4178f45a79",
+    "r2g/03_extract_labels.py": "e6377c73d515d9f1f8872af9ad9f0326656166cb3ef2cdaa6ce54bff5f85e734",
+    "r2g/04_assemble_heterograph.py": "cf68c05789282f8b3847587102108f599c478f412b1081954ea956184e3b7ca5",
+    "r2g/05_build_stage_snapshots.py": "859c1bc48fc778eeec9e514f8862ed0f6775de99824caa1ad1404bd5c2749a6d",
+    "r2g/06_add_sta_timing_graph.py": "0d9850f0bdd8074a2f6e6777b93234e94c778b81dc9aa0142cf02d5e95c2c490",
+    "r2g/cts_sta_feature_helpers.py": "e416f4457527c822f40e6af46f80a7f247b30a68c07fb5797e5ff888e1b80baa",
+    "r2g/route_def_verilog.py": "b300a3793c7ae93e6de3c42d267c884fab4fdf1daa5b1fc8bda2f2f78d66b607",
+    "r2g/sta_arc_features.py": "1f204fcb9e262826abc934a56a2e979c740cad57df35f74cd5148e0f80ee22b2",
+    "r2g/sta_slew_quality.py": "2dccba294fae179d37e849673cd0a3d0f21e8dc1a43fd4927a8857dda0ee56ec"
+  },
+  "input_sha256": {
+    "${COURSE_ROOT}/inputs/openroad/C01203__array_multiplier__ignitertl__nangate45__p2/1_2_yosys.v": "ad651276442ef26d741d0364deddd1d5c75c2b124a46ab5677d324ca893bf38a",
+    "${COURSE_ROOT}/inputs/openroad/C01203__array_multiplier__ignitertl__nangate45__p2/2_floorplan.def": "0190ec31f19b8427726d96e37da8925d8dcd122d28dde2f56c351ca33245b270",
+    "${COURSE_ROOT}/inputs/openroad/C01203__array_multiplier__ignitertl__nangate45__p2/3_place.def": "b503075db0a3548e6771c35e80e4eb38ccc35b0edd5126db9b9ee19f417833fa",
+    "${COURSE_ROOT}/inputs/openroad/C01203__array_multiplier__ignitertl__nangate45__p2/4_cts.def": "8bb49d9c41a0c5611757424d41d95b58692a67ac1ef455162eb295933df5ebcf",
+    "${COURSE_ROOT}/inputs/openroad/C01203__array_multiplier__ignitertl__nangate45__p2/5_route.def": "17df9ff6baaa539b7c27b57f79a4766c7a1b9c6d7ee6cf421fe2435f3a10e3db",
+    "${COURSE_ROOT}/inputs/openroad/C01203__array_multiplier__ignitertl__nangate45__p2/6_final.spef": "74429fd6fe2ecebca8e8df90f91186de9c71e9c42579308b78a34e4aa23b8890",
+    "${COURSE_ROOT}/inputs/openroad/C01203__array_multiplier__ignitertl__nangate45__p2/constraint.sdc": "711b2731bff423b78e347620b9275c2ce391aec75162ba71b8572e83c6e447be",
+    "${COURSE_ROOT}/inputs/openroad/C01203__array_multiplier__ignitertl__nangate45__p2/feature_source_constraints.sdc": "f5de39f36e025317d2387ffcf7e61cc76363ac11ab99a910e2f00ec10d604105",
+    "${COURSE_ROOT}/inputs/encode_map.csv": "975fc54a05d74ab7dc7c38b73b7c339a221a1f091bf96b46def3015b9b2e0d91",
+    "${COURSE_ROOT}/inputs/technology/nangate45/lib/NangateOpenCellLibrary_typical.lib": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "${COURSE_ROOT}/inputs/technology/nangate45/lef/NangateOpenCellLibrary.tech.lef": "834a79295054cd4209178d1bade67c353863c47bb4b3c22ee38b862b7cec37f2",
+    "${COURSE_ROOT}/inputs/technology/nangate45/lef/NangateOpenCellLibrary.macro.mod.lef": "a43aea339f12a57a63497783e508ba16f3da2dc056d3247dec7d99707c2dedef"
+  },
+  "status": "PASS",
+  "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "complete": true
+}

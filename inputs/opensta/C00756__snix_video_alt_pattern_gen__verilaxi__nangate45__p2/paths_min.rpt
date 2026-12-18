@@ -1,0 +1,1058 @@
+Warning: export_v01_from_env.tcl line 95, report_checks -endpoint_count is deprecated. Use -endpoint_path_count instead.
+Warning: export_v01_from_env.tcl line 95, report_checks -group_count is deprecated. Use -group_path_count instead.
+Startpoint: active_video (input port clocked by virtual_clk)
+Endpoint: pixel_data[16] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.414064407    0.000000000    0.000000000    0.113250002 ^ active_video (in)
+                                                                     active_video (net)
+                         0.000042919    0.000035111    0.113285117 ^ input1/A (BUF_X1)
+     2    3.946553946    0.011614672    0.023952626    0.137237743 ^ input1/Z (BUF_X1)
+                                                                     net1 (net)
+                         0.011614693    0.000051389    0.137289122 ^ _121_/A (INV_X1)
+     3    5.478039265    0.007786078    0.013738497    0.151027620 v _121_/ZN (INV_X1)
+                                                                     _060_ (net)
+                         0.007786211    0.000098449    0.151126072 v _186_/A2 (NOR2_X1)
+     1    2.423298597    0.018506819    0.031248685    0.182374761 ^ _186_/ZN (NOR2_X1)
+                                                                     _039_ (net)
+                         0.018506836    0.000061548    0.182436302 ^ _187_/A (XNOR2_X1)
+     8    7.612801075    0.017582765    0.029792905    0.212229207 v _187_/ZN (XNOR2_X1)
+                                                                     net17 (net)
+                         0.017582940    0.000172196    0.212401405 v output23/A (BUF_X1)
+     1    0.437517822    0.004428909    0.028569425    0.240970835 v output23/Z (BUF_X1)
+                                                                     pixel_data[16] (net)
+                         0.004428909    0.000008049    0.240978882 v pixel_data[16] (out)
+                                                       0.240978882   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.240978882   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.334228873   slack (MET)
+
+
+Startpoint: active_video (input port clocked by virtual_clk)
+Endpoint: pixel_data[20] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.414064407    0.000000000    0.000000000    0.113250002 ^ active_video (in)
+                                                                     active_video (net)
+                         0.000042919    0.000035111    0.113285117 ^ input1/A (BUF_X1)
+     2    3.946553946    0.011614672    0.023952626    0.137237743 ^ input1/Z (BUF_X1)
+                                                                     net1 (net)
+                         0.011614693    0.000051389    0.137289122 ^ _121_/A (INV_X1)
+     3    5.478039265    0.007786078    0.013738497    0.151027620 v _121_/ZN (INV_X1)
+                                                                     _060_ (net)
+                         0.007786211    0.000098449    0.151126072 v _186_/A2 (NOR2_X1)
+     1    2.423298597    0.018506819    0.031248685    0.182374761 ^ _186_/ZN (NOR2_X1)
+                                                                     _039_ (net)
+                         0.018506836    0.000061548    0.182436302 ^ _187_/A (XNOR2_X1)
+     8    7.612801075    0.017582765    0.029792905    0.212229207 v _187_/ZN (XNOR2_X1)
+                                                                     net17 (net)
+                         0.017582867    0.000133046    0.212362260 v output28/A (BUF_X1)
+     1    0.470213503    0.004462452    0.028641133    0.241003394 v output28/Z (BUF_X1)
+                                                                     pixel_data[20] (net)
+                         0.004462452    0.000009936    0.241013333 v pixel_data[20] (out)
+                                                       0.241013333   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.241013333   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.334263325   slack (MET)
+
+
+Startpoint: active_video (input port clocked by virtual_clk)
+Endpoint: pixel_data[17] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.414064407    0.000000000    0.000000000    0.113250002 ^ active_video (in)
+                                                                     active_video (net)
+                         0.000042919    0.000035111    0.113285117 ^ input1/A (BUF_X1)
+     2    3.946553946    0.011614672    0.023952626    0.137237743 ^ input1/Z (BUF_X1)
+                                                                     net1 (net)
+                         0.011614693    0.000051389    0.137289122 ^ _121_/A (INV_X1)
+     3    5.478039265    0.007786078    0.013738497    0.151027620 v _121_/ZN (INV_X1)
+                                                                     _060_ (net)
+                         0.007786211    0.000098449    0.151126072 v _186_/A2 (NOR2_X1)
+     1    2.423298597    0.018506819    0.031248685    0.182374761 ^ _186_/ZN (NOR2_X1)
+                                                                     _039_ (net)
+                         0.018506836    0.000061548    0.182436302 ^ _187_/A (XNOR2_X1)
+     8    7.612801075    0.017582765    0.029792905    0.212229207 v _187_/ZN (XNOR2_X1)
+                                                                     net17 (net)
+                         0.017583037    0.000214329    0.212443545 v output24/A (BUF_X1)
+     1    0.435766995    0.004427112    0.028565651    0.241009191 v output24/Z (BUF_X1)
+                                                                     pixel_data[17] (net)
+                         0.004427112    0.000007855    0.241017044 v pixel_data[17] (out)
+                                                       0.241017044   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.241017044   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.334267050   slack (MET)
+
+
+Startpoint: active_video (input port clocked by virtual_clk)
+Endpoint: pixel_data[21] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.414064407    0.000000000    0.000000000    0.113250002 ^ active_video (in)
+                                                                     active_video (net)
+                         0.000042919    0.000035111    0.113285117 ^ input1/A (BUF_X1)
+     2    3.946553946    0.011614672    0.023952626    0.137237743 ^ input1/Z (BUF_X1)
+                                                                     net1 (net)
+                         0.011614693    0.000051389    0.137289122 ^ _121_/A (INV_X1)
+     3    5.478039265    0.007786078    0.013738497    0.151027620 v _121_/ZN (INV_X1)
+                                                                     _060_ (net)
+                         0.007786211    0.000098449    0.151126072 v _186_/A2 (NOR2_X1)
+     1    2.423298597    0.018506819    0.031248685    0.182374761 ^ _186_/ZN (NOR2_X1)
+                                                                     _039_ (net)
+                         0.018506836    0.000061548    0.182436302 ^ _187_/A (XNOR2_X1)
+     8    7.612801075    0.017582765    0.029792905    0.212229207 v _187_/ZN (XNOR2_X1)
+                                                                     net17 (net)
+                         0.017582960    0.000182507    0.212411717 v output29/A (BUF_X1)
+     1    0.471461028    0.004463734    0.028643908    0.241055623 v output29/Z (BUF_X1)
+                                                                     pixel_data[21] (net)
+                         0.004463734    0.000009992    0.241065621 v pixel_data[21] (out)
+                                                       0.241065621   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.241065621   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.334315598   slack (MET)
+
+
+Startpoint: active_video (input port clocked by virtual_clk)
+Endpoint: pixel_data[19] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.414064407    0.000000000    0.000000000    0.113250002 ^ active_video (in)
+                                                                     active_video (net)
+                         0.000042919    0.000035111    0.113285117 ^ input1/A (BUF_X1)
+     2    3.946553946    0.011614672    0.023952626    0.137237743 ^ input1/Z (BUF_X1)
+                                                                     net1 (net)
+                         0.011614693    0.000051389    0.137289122 ^ _121_/A (INV_X1)
+     3    5.478039265    0.007786078    0.013738497    0.151027620 v _121_/ZN (INV_X1)
+                                                                     _060_ (net)
+                         0.007786211    0.000098449    0.151126072 v _186_/A2 (NOR2_X1)
+     1    2.423298597    0.018506819    0.031248685    0.182374761 ^ _186_/ZN (NOR2_X1)
+                                                                     _039_ (net)
+                         0.018506836    0.000061548    0.182436302 ^ _187_/A (XNOR2_X1)
+     8    7.612801075    0.017582765    0.029792905    0.212229207 v _187_/ZN (XNOR2_X1)
+                                                                     net17 (net)
+                         0.017582985    0.000193040    0.212422252 v output26/A (BUF_X1)
+     1    0.472708613    0.004465011    0.028646668    0.241068915 v output26/Z (BUF_X1)
+                                                                     pixel_data[19] (net)
+                         0.004465012    0.000010020    0.241078943 v pixel_data[19] (out)
+                                                       0.241078943   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.241078943   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.334328949   slack (MET)
+
+
+Startpoint: active_video (input port clocked by virtual_clk)
+Endpoint: pixel_data[18] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.414064407    0.000000000    0.000000000    0.113250002 ^ active_video (in)
+                                                                     active_video (net)
+                         0.000042919    0.000035111    0.113285117 ^ input1/A (BUF_X1)
+     2    3.946553946    0.011614672    0.023952626    0.137237743 ^ input1/Z (BUF_X1)
+                                                                     net1 (net)
+                         0.011614693    0.000051389    0.137289122 ^ _121_/A (INV_X1)
+     3    5.478039265    0.007786078    0.013738497    0.151027620 v _121_/ZN (INV_X1)
+                                                                     _060_ (net)
+                         0.007786211    0.000098449    0.151126072 v _186_/A2 (NOR2_X1)
+     1    2.423298597    0.018506819    0.031248685    0.182374761 ^ _186_/ZN (NOR2_X1)
+                                                                     _039_ (net)
+                         0.018506836    0.000061548    0.182436302 ^ _187_/A (XNOR2_X1)
+     8    7.612801075    0.017582765    0.029792905    0.212229207 v _187_/ZN (XNOR2_X1)
+                                                                     net17 (net)
+                         0.017583005    0.000201464    0.212430671 v output25/A (BUF_X1)
+     1    0.473956108    0.004466289    0.028649431    0.241080105 v output25/Z (BUF_X1)
+                                                                     pixel_data[18] (net)
+                         0.004466289    0.000010048    0.241090149 v pixel_data[18] (out)
+                                                       0.241090149   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.241090149   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.334340155   slack (MET)
+
+
+Startpoint: active_video (input port clocked by virtual_clk)
+Endpoint: pixel_data[22] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.414064407    0.000000000    0.000000000    0.113250002 ^ active_video (in)
+                                                                     active_video (net)
+                         0.000042919    0.000035111    0.113285117 ^ input1/A (BUF_X1)
+     2    3.946553946    0.011614672    0.023952626    0.137237743 ^ input1/Z (BUF_X1)
+                                                                     net1 (net)
+                         0.011614693    0.000051389    0.137289122 ^ _121_/A (INV_X1)
+     3    5.478039265    0.007786078    0.013738497    0.151027620 v _121_/ZN (INV_X1)
+                                                                     _060_ (net)
+                         0.007786211    0.000098449    0.151126072 v _186_/A2 (NOR2_X1)
+     1    2.423298597    0.018506819    0.031248685    0.182374761 ^ _186_/ZN (NOR2_X1)
+                                                                     _039_ (net)
+                         0.018506836    0.000061548    0.182436302 ^ _187_/A (XNOR2_X1)
+     8    7.612801075    0.017582765    0.029792905    0.212229207 v _187_/ZN (XNOR2_X1)
+                                                                     net17 (net)
+                         0.017583020    0.000207764    0.212436974 v output30/A (BUF_X1)
+     1    0.475203693    0.004467565    0.028652178    0.241089150 v output30/Z (BUF_X1)
+                                                                     pixel_data[22] (net)
+                         0.004467566    0.000010103    0.241099253 v pixel_data[22] (out)
+                                                       0.241099253   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.241099253   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.334349245   slack (MET)
+
+
+Startpoint: active_video (input port clocked by virtual_clk)
+Endpoint: pixel_data[23] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.414064407    0.000000000    0.000000000    0.113250002 ^ active_video (in)
+                                                                     active_video (net)
+                         0.000042919    0.000035111    0.113285117 ^ input1/A (BUF_X1)
+     2    3.946553946    0.011614672    0.023952626    0.137237743 ^ input1/Z (BUF_X1)
+                                                                     net1 (net)
+                         0.011614693    0.000051389    0.137289122 ^ _121_/A (INV_X1)
+     3    5.478039265    0.007786078    0.013738497    0.151027620 v _121_/ZN (INV_X1)
+                                                                     _060_ (net)
+                         0.007786211    0.000098449    0.151126072 v _186_/A2 (NOR2_X1)
+     1    2.423298597    0.018506819    0.031248685    0.182374761 ^ _186_/ZN (NOR2_X1)
+                                                                     _039_ (net)
+                         0.018506836    0.000061548    0.182436302 ^ _187_/A (XNOR2_X1)
+     8    7.612801075    0.017582765    0.029792905    0.212229207 v _187_/ZN (XNOR2_X1)
+                                                                     net17 (net)
+                         0.017583031    0.000211942    0.212441161 v output31/A (BUF_X1)
+     1    0.476451278    0.004468841    0.028654912    0.241096064 v output31/Z (BUF_X1)
+                                                                     pixel_data[23] (net)
+                         0.004468842    0.000010131    0.241106197 v pixel_data[23] (out)
+                                                       0.241106197   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.241106197   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.334356189   slack (MET)
+
+
+Startpoint: active_video (input port clocked by virtual_clk)
+Endpoint: pixel_data[10] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.414064407    0.000000000    0.000000000    0.113250002 ^ active_video (in)
+                                                                     active_video (net)
+                         0.000042919    0.000035111    0.113285117 ^ input1/A (BUF_X1)
+     2    3.946553946    0.011614672    0.023952626    0.137237743 ^ input1/Z (BUF_X1)
+                                                                     net1 (net)
+                         0.011614693    0.000051389    0.137289122 ^ _121_/A (INV_X1)
+     3    5.478039265    0.007786078    0.013738497    0.151027620 v _121_/ZN (INV_X1)
+                                                                     _060_ (net)
+                         0.007786303    0.000127232    0.151154861 v _142_/A2 (NOR2_X1)
+     1    2.639961481    0.019476345    0.032376893    0.183531746 ^ _142_/ZN (NOR2_X1)
+                                                                     _081_ (net)
+                         0.019476349    0.000035277    0.183567032 ^ _143_/B (XNOR2_X1)
+     8    7.596497059    0.017710682    0.032525346    0.216092378 v _143_/ZN (XNOR2_X1)
+                                                                     net18 (net)
+                         0.017710747    0.000107553    0.216199920 v output17/A (BUF_X1)
+     1    0.442957520    0.004441828    0.028637676    0.244837597 v output17/Z (BUF_X1)
+                                                                     pixel_data[10] (net)
+                         0.004441828    0.000008105    0.244845703 v pixel_data[10] (out)
+                                                       0.244845703   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.244845703   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.338095695   slack (MET)
+
+
+Startpoint: active_video (input port clocked by virtual_clk)
+Endpoint: pixel_data[12] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.414064407    0.000000000    0.000000000    0.113250002 ^ active_video (in)
+                                                                     active_video (net)
+                         0.000042919    0.000035111    0.113285117 ^ input1/A (BUF_X1)
+     2    3.946553946    0.011614672    0.023952626    0.137237743 ^ input1/Z (BUF_X1)
+                                                                     net1 (net)
+                         0.011614693    0.000051389    0.137289122 ^ _121_/A (INV_X1)
+     3    5.478039265    0.007786078    0.013738497    0.151027620 v _121_/ZN (INV_X1)
+                                                                     _060_ (net)
+                         0.007786303    0.000127232    0.151154861 v _142_/A2 (NOR2_X1)
+     1    2.639961481    0.019476345    0.032376893    0.183531746 ^ _142_/ZN (NOR2_X1)
+                                                                     _081_ (net)
+                         0.019476349    0.000035277    0.183567032 ^ _143_/B (XNOR2_X1)
+     8    7.596497059    0.017710682    0.032525346    0.216092378 v _143_/ZN (XNOR2_X1)
+                                                                     net18 (net)
+                         0.017710926    0.000204212    0.216296583 v output19/A (BUF_X1)
+     1    0.463400036    0.004462791    0.028682683    0.244979262 v output19/Z (BUF_X1)
+                                                                     pixel_data[12] (net)
+                         0.004462791    0.000009076    0.244988337 v pixel_data[12] (out)
+                                                       0.244988337   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.244988337   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.338238329   slack (MET)
+
+
+Startpoint: active_video (input port clocked by virtual_clk)
+Endpoint: pixel_data[15] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.414064407    0.000000000    0.000000000    0.113250002 ^ active_video (in)
+                                                                     active_video (net)
+                         0.000042919    0.000035111    0.113285117 ^ input1/A (BUF_X1)
+     2    3.946553946    0.011614672    0.023952626    0.137237743 ^ input1/Z (BUF_X1)
+                                                                     net1 (net)
+                         0.011614693    0.000051389    0.137289122 ^ _121_/A (INV_X1)
+     3    5.478039265    0.007786078    0.013738497    0.151027620 v _121_/ZN (INV_X1)
+                                                                     _060_ (net)
+                         0.007786303    0.000127232    0.151154861 v _142_/A2 (NOR2_X1)
+     1    2.639961481    0.019476345    0.032376893    0.183531746 ^ _142_/ZN (NOR2_X1)
+                                                                     _081_ (net)
+                         0.019476349    0.000035277    0.183567032 ^ _143_/B (XNOR2_X1)
+     8    7.596497059    0.017710682    0.032525346    0.216092378 v _143_/ZN (XNOR2_X1)
+                                                                     net18 (net)
+                         0.017710827    0.000159373    0.216251746 v output22/A (BUF_X1)
+     1    0.493165553    0.004493223    0.028747978    0.244999722 v output22/Z (BUF_X1)
+                                                                     pixel_data[15] (net)
+                         0.004493223    0.000010658    0.245010376 v pixel_data[15] (out)
+                                                       0.245010376   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.245010376   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.338260382   slack (MET)
+
+
+Startpoint: active_video (input port clocked by virtual_clk)
+Endpoint: pixel_data[13] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.414064407    0.000000000    0.000000000    0.113250002 ^ active_video (in)
+                                                                     active_video (net)
+                         0.000042919    0.000035111    0.113285117 ^ input1/A (BUF_X1)
+     2    3.946553946    0.011614672    0.023952626    0.137237743 ^ input1/Z (BUF_X1)
+                                                                     net1 (net)
+                         0.011614693    0.000051389    0.137289122 ^ _121_/A (INV_X1)
+     3    5.478039265    0.007786078    0.013738497    0.151027620 v _121_/ZN (INV_X1)
+                                                                     _060_ (net)
+                         0.007786303    0.000127232    0.151154861 v _142_/A2 (NOR2_X1)
+     1    2.639961481    0.019476345    0.032376893    0.183531746 ^ _142_/ZN (NOR2_X1)
+                                                                     _081_ (net)
+                         0.019476349    0.000035277    0.183567032 ^ _143_/B (XNOR2_X1)
+     8    7.596497059    0.017710682    0.032525346    0.216092378 v _143_/ZN (XNOR2_X1)
+                                                                     net18 (net)
+                         0.017710853    0.000172126    0.216264501 v output20/A (BUF_X1)
+     1    0.492546916    0.004492596    0.028746603    0.245011106 v output20/Z (BUF_X1)
+                                                                     pixel_data[13] (net)
+                         0.004492597    0.000010714    0.245021820 v pixel_data[13] (out)
+                                                       0.245021820   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.245021820   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.338271797   slack (MET)
+
+
+Startpoint: active_video (input port clocked by virtual_clk)
+Endpoint: pixel_data[9] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.414064407    0.000000000    0.000000000    0.113250002 ^ active_video (in)
+                                                                     active_video (net)
+                         0.000042919    0.000035111    0.113285117 ^ input1/A (BUF_X1)
+     2    3.946553946    0.011614672    0.023952626    0.137237743 ^ input1/Z (BUF_X1)
+                                                                     net1 (net)
+                         0.011614693    0.000051389    0.137289122 ^ _121_/A (INV_X1)
+     3    5.478039265    0.007786078    0.013738497    0.151027620 v _121_/ZN (INV_X1)
+                                                                     _060_ (net)
+                         0.007786303    0.000127232    0.151154861 v _142_/A2 (NOR2_X1)
+     1    2.639961481    0.019476345    0.032376893    0.183531746 ^ _142_/ZN (NOR2_X1)
+                                                                     _081_ (net)
+                         0.019476349    0.000035277    0.183567032 ^ _143_/B (XNOR2_X1)
+     8    7.596497059    0.017710682    0.032525346    0.216092378 v _143_/ZN (XNOR2_X1)
+                                                                     net18 (net)
+                         0.017710876    0.000182743    0.216275111 v output39/A (BUF_X1)
+     1    0.493640840    0.004493713    0.028749032    0.245024145 v output39/Z (BUF_X1)
+                                                                     pixel_data[9] (net)
+                         0.004493714    0.000010741    0.245034888 v pixel_data[9] (out)
+                                                       0.245034888   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.245034888   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.338284880   slack (MET)
+
+
+Startpoint: active_video (input port clocked by virtual_clk)
+Endpoint: pixel_data[11] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.414064407    0.000000000    0.000000000    0.113250002 ^ active_video (in)
+                                                                     active_video (net)
+                         0.000042919    0.000035111    0.113285117 ^ input1/A (BUF_X1)
+     2    3.946553946    0.011614672    0.023952626    0.137237743 ^ input1/Z (BUF_X1)
+                                                                     net1 (net)
+                         0.011614693    0.000051389    0.137289122 ^ _121_/A (INV_X1)
+     3    5.478039265    0.007786078    0.013738497    0.151027620 v _121_/ZN (INV_X1)
+                                                                     _060_ (net)
+                         0.007786303    0.000127232    0.151154861 v _142_/A2 (NOR2_X1)
+     1    2.639961481    0.019476345    0.032376893    0.183531746 ^ _142_/ZN (NOR2_X1)
+                                                                     _081_ (net)
+                         0.019476349    0.000035277    0.183567032 ^ _143_/B (XNOR2_X1)
+     8    7.596497059    0.017710682    0.032525346    0.216092378 v _143_/ZN (XNOR2_X1)
+                                                                     net18 (net)
+                         0.017710894    0.000191222    0.216283590 v output18/A (BUF_X1)
+     1    0.494734794    0.004494830    0.028751433    0.245035022 v output18/Z (BUF_X1)
+                                                                     pixel_data[11] (net)
+                         0.004494830    0.000010797    0.245045826 v pixel_data[11] (out)
+                                                       0.245045826   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.245045826   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.338295817   slack (MET)
+
+
+Startpoint: active_video (input port clocked by virtual_clk)
+Endpoint: pixel_data[14] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.414064407    0.000000000    0.000000000    0.113250002 ^ active_video (in)
+                                                                     active_video (net)
+                         0.000042919    0.000035111    0.113285117 ^ input1/A (BUF_X1)
+     2    3.946553946    0.011614672    0.023952626    0.137237743 ^ input1/Z (BUF_X1)
+                                                                     net1 (net)
+                         0.011614693    0.000051389    0.137289122 ^ _121_/A (INV_X1)
+     3    5.478039265    0.007786078    0.013738497    0.151027620 v _121_/ZN (INV_X1)
+                                                                     _060_ (net)
+                         0.007786303    0.000127232    0.151154861 v _142_/A2 (NOR2_X1)
+     1    2.639961481    0.019476345    0.032376893    0.183531746 ^ _142_/ZN (NOR2_X1)
+                                                                     _081_ (net)
+                         0.019476349    0.000035277    0.183567032 ^ _143_/B (XNOR2_X1)
+     8    7.596497059    0.017710682    0.032525346    0.216092378 v _143_/ZN (XNOR2_X1)
+                                                                     net18 (net)
+                         0.017710909    0.000197578    0.216289952 v output21/A (BUF_X1)
+     1    0.495826781    0.004495944    0.028753847    0.245043799 v output21/Z (BUF_X1)
+                                                                     pixel_data[14] (net)
+                         0.004495944    0.000010825    0.245054618 v pixel_data[14] (out)
+                                                       0.245054618   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.245054618   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.338304609   slack (MET)
+
+
+Startpoint: active_video (input port clocked by virtual_clk)
+Endpoint: pixel_data[8] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.414064407    0.000000000    0.000000000    0.113250002 ^ active_video (in)
+                                                                     active_video (net)
+                         0.000042919    0.000035111    0.113285117 ^ input1/A (BUF_X1)
+     2    3.946553946    0.011614672    0.023952626    0.137237743 ^ input1/Z (BUF_X1)
+                                                                     net1 (net)
+                         0.011614693    0.000051389    0.137289122 ^ _121_/A (INV_X1)
+     3    5.478039265    0.007786078    0.013738497    0.151027620 v _121_/ZN (INV_X1)
+                                                                     _060_ (net)
+                         0.007786303    0.000127232    0.151154861 v _142_/A2 (NOR2_X1)
+     1    2.639961481    0.019476345    0.032376893    0.183531746 ^ _142_/ZN (NOR2_X1)
+                                                                     _081_ (net)
+                         0.019476349    0.000035277    0.183567032 ^ _143_/B (XNOR2_X1)
+     8    7.596497059    0.017710682    0.032525346    0.216092378 v _143_/ZN (XNOR2_X1)
+                                                                     net18 (net)
+                         0.017710920    0.000201783    0.216294155 v output38/A (BUF_X1)
+     1    0.496920556    0.004497060    0.028756248    0.245050400 v output38/Z (BUF_X1)
+                                                                     pixel_data[8] (net)
+                         0.004497060    0.000010880    0.245061278 v pixel_data[8] (out)
+                                                       0.245061278   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.245061278   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.338311285   slack (MET)
+
+
+Startpoint: pixel_y[8] (input port clocked by virtual_clk)
+Endpoint: pixel_data[2] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.299618244    0.000000000    0.000000000    0.113250002 ^ pixel_y[8] (in)
+                                                                     pixel_y[8] (net)
+                         0.000027854    0.000022787    0.113272794 ^ input14/A (BUF_X1)
+     2    3.825049162    0.011352278    0.023651408    0.136924192 ^ input14/Z (BUF_X1)
+                                                                     net14 (net)
+                         0.011352348    0.000091316    0.137015507 ^ _127_/B1 (AOI21_X1)
+     1    2.042944670    0.006416560    0.015119767    0.152135283 v _127_/ZN (AOI21_X1)
+                                                                     _066_ (net)
+                         0.006416641    0.000094591    0.152229875 v _128_/A3 (NAND3_X1)
+     4    9.921253204    0.026843861    0.038413189    0.190643057 ^ _128_/ZN (NAND3_X1)
+                                                                     _067_ (net)
+                         0.026845377    0.000617284    0.191260353 ^ _182_/A2 (NAND2_X1)
+     1    1.699496031    0.007356795    0.016963931    0.208224282 v _182_/ZN (NAND2_X1)
+                                                                     _036_ (net)
+                         0.007356810    0.000045741    0.208270013 v _185_/A1 (NAND2_X1)
+     8    8.692698479    0.023027485    0.030546650    0.238816664 ^ _185_/ZN (NAND2_X1)
+                                                                     net16 (net)
+                         0.023027826    0.000275613    0.239092276 ^ output32/A (BUF_X1)
+     1    0.185295597    0.004572182    0.022096658    0.261188924 ^ output32/Z (BUF_X1)
+                                                                     pixel_data[2] (net)
+                         0.004572182    0.000003580    0.261192530 ^ pixel_data[2] (out)
+                                                       0.261192530   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.261192530   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.354442507   slack (MET)
+
+
+Startpoint: pixel_y[8] (input port clocked by virtual_clk)
+Endpoint: pixel_data[0] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.299618244    0.000000000    0.000000000    0.113250002 ^ pixel_y[8] (in)
+                                                                     pixel_y[8] (net)
+                         0.000027854    0.000022787    0.113272794 ^ input14/A (BUF_X1)
+     2    3.825049162    0.011352278    0.023651408    0.136924192 ^ input14/Z (BUF_X1)
+                                                                     net14 (net)
+                         0.011352348    0.000091316    0.137015507 ^ _127_/B1 (AOI21_X1)
+     1    2.042944670    0.006416560    0.015119767    0.152135283 v _127_/ZN (AOI21_X1)
+                                                                     _066_ (net)
+                         0.006416641    0.000094591    0.152229875 v _128_/A3 (NAND3_X1)
+     4    9.921253204    0.026843861    0.038413189    0.190643057 ^ _128_/ZN (NAND3_X1)
+                                                                     _067_ (net)
+                         0.026845377    0.000617284    0.191260353 ^ _182_/A2 (NAND2_X1)
+     1    1.699496031    0.007356795    0.016963931    0.208224282 v _182_/ZN (NAND2_X1)
+                                                                     _036_ (net)
+                         0.007356810    0.000045741    0.208270013 v _185_/A1 (NAND2_X1)
+     8    8.692698479    0.023027485    0.030546650    0.238816664 ^ _185_/ZN (NAND2_X1)
+                                                                     net16 (net)
+                         0.023027841    0.000280720    0.239097387 ^ output16/A (BUF_X1)
+     1    0.193653509    0.004587860    0.022119945    0.261217326 ^ output16/Z (BUF_X1)
+                                                                     pixel_data[0] (net)
+                         0.004587860    0.000003247    0.261220574 ^ pixel_data[0] (out)
+                                                       0.261220574   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.261220574   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.354470581   slack (MET)
+
+
+Startpoint: pixel_y[8] (input port clocked by virtual_clk)
+Endpoint: pixel_data[4] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.299618244    0.000000000    0.000000000    0.113250002 ^ pixel_y[8] (in)
+                                                                     pixel_y[8] (net)
+                         0.000027854    0.000022787    0.113272794 ^ input14/A (BUF_X1)
+     2    3.825049162    0.011352278    0.023651408    0.136924192 ^ input14/Z (BUF_X1)
+                                                                     net14 (net)
+                         0.011352348    0.000091316    0.137015507 ^ _127_/B1 (AOI21_X1)
+     1    2.042944670    0.006416560    0.015119767    0.152135283 v _127_/ZN (AOI21_X1)
+                                                                     _066_ (net)
+                         0.006416641    0.000094591    0.152229875 v _128_/A3 (NAND3_X1)
+     4    9.921253204    0.026843861    0.038413189    0.190643057 ^ _128_/ZN (NAND3_X1)
+                                                                     _067_ (net)
+                         0.026845377    0.000617284    0.191260353 ^ _182_/A2 (NAND2_X1)
+     1    1.699496031    0.007356795    0.016963931    0.208224282 v _182_/ZN (NAND2_X1)
+                                                                     _036_ (net)
+                         0.007356810    0.000045741    0.208270013 v _185_/A1 (NAND2_X1)
+     8    8.692698479    0.023027485    0.030546650    0.238816664 ^ _185_/ZN (NAND2_X1)
+                                                                     net16 (net)
+                         0.023028050    0.000351386    0.239168048 ^ output34/A (BUF_X1)
+     1    0.185295597    0.004572194    0.022096714    0.261264771 ^ output34/Z (BUF_X1)
+                                                                     pixel_data[4] (net)
+                         0.004572194    0.000003580    0.261268348 ^ pixel_data[4] (out)
+                                                       0.261268348   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.261268348   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.354518354   slack (MET)
+
+
+Startpoint: pixel_y[8] (input port clocked by virtual_clk)
+Endpoint: pixel_data[6] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.299618244    0.000000000    0.000000000    0.113250002 ^ pixel_y[8] (in)
+                                                                     pixel_y[8] (net)
+                         0.000027854    0.000022787    0.113272794 ^ input14/A (BUF_X1)
+     2    3.825049162    0.011352278    0.023651408    0.136924192 ^ input14/Z (BUF_X1)
+                                                                     net14 (net)
+                         0.011352348    0.000091316    0.137015507 ^ _127_/B1 (AOI21_X1)
+     1    2.042944670    0.006416560    0.015119767    0.152135283 v _127_/ZN (AOI21_X1)
+                                                                     _066_ (net)
+                         0.006416641    0.000094591    0.152229875 v _128_/A3 (NAND3_X1)
+     4    9.921253204    0.026843861    0.038413189    0.190643057 ^ _128_/ZN (NAND3_X1)
+                                                                     _067_ (net)
+                         0.026845377    0.000617284    0.191260353 ^ _182_/A2 (NAND2_X1)
+     1    1.699496031    0.007356795    0.016963931    0.208224282 v _182_/ZN (NAND2_X1)
+                                                                     _036_ (net)
+                         0.007356810    0.000045741    0.208270013 v _185_/A1 (NAND2_X1)
+     8    8.692698479    0.023027485    0.030546650    0.238816664 ^ _185_/ZN (NAND2_X1)
+                                                                     net16 (net)
+                         0.023027953    0.000321160    0.239137828 ^ output36/A (BUF_X1)
+     1    0.208434001    0.004615587    0.022161080    0.261298895 ^ output36/Z (BUF_X1)
+                                                                     pixel_data[6] (net)
+                         0.004615587    0.000003580    0.261302501 ^ pixel_data[6] (out)
+                                                       0.261302501   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.261302501   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.354552478   slack (MET)
+
+
+Startpoint: pixel_y[8] (input port clocked by virtual_clk)
+Endpoint: pixel_data[1] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.299618244    0.000000000    0.000000000    0.113250002 ^ pixel_y[8] (in)
+                                                                     pixel_y[8] (net)
+                         0.000027854    0.000022787    0.113272794 ^ input14/A (BUF_X1)
+     2    3.825049162    0.011352278    0.023651408    0.136924192 ^ input14/Z (BUF_X1)
+                                                                     net14 (net)
+                         0.011352348    0.000091316    0.137015507 ^ _127_/B1 (AOI21_X1)
+     1    2.042944670    0.006416560    0.015119767    0.152135283 v _127_/ZN (AOI21_X1)
+                                                                     _066_ (net)
+                         0.006416641    0.000094591    0.152229875 v _128_/A3 (NAND3_X1)
+     4    9.921253204    0.026843861    0.038413189    0.190643057 ^ _128_/ZN (NAND3_X1)
+                                                                     _067_ (net)
+                         0.026845377    0.000617284    0.191260353 ^ _182_/A2 (NAND2_X1)
+     1    1.699496031    0.007356795    0.016963931    0.208224282 v _182_/ZN (NAND2_X1)
+                                                                     _036_ (net)
+                         0.007356810    0.000045741    0.208270013 v _185_/A1 (NAND2_X1)
+     8    8.692698479    0.023027485    0.030546650    0.238816664 ^ _185_/ZN (NAND2_X1)
+                                                                     net16 (net)
+                         0.023027785    0.000258571    0.239075243 ^ output27/A (BUF_X1)
+     1    0.234878004    0.004665155    0.022234576    0.261309803 ^ output27/Z (BUF_X1)
+                                                                     pixel_data[1] (net)
+                         0.004665155    0.000004247    0.261314064 ^ pixel_data[1] (out)
+                                                       0.261314064   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.261314064   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.354564041   slack (MET)
+
+
+Startpoint: pixel_y[8] (input port clocked by virtual_clk)
+Endpoint: pixel_data[3] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.299618244    0.000000000    0.000000000    0.113250002 ^ pixel_y[8] (in)
+                                                                     pixel_y[8] (net)
+                         0.000027854    0.000022787    0.113272794 ^ input14/A (BUF_X1)
+     2    3.825049162    0.011352278    0.023651408    0.136924192 ^ input14/Z (BUF_X1)
+                                                                     net14 (net)
+                         0.011352348    0.000091316    0.137015507 ^ _127_/B1 (AOI21_X1)
+     1    2.042944670    0.006416560    0.015119767    0.152135283 v _127_/ZN (AOI21_X1)
+                                                                     _066_ (net)
+                         0.006416641    0.000094591    0.152229875 v _128_/A3 (NAND3_X1)
+     4    9.921253204    0.026843861    0.038413189    0.190643057 ^ _128_/ZN (NAND3_X1)
+                                                                     _067_ (net)
+                         0.026845377    0.000617284    0.191260353 ^ _182_/A2 (NAND2_X1)
+     1    1.699496031    0.007356795    0.016963931    0.208224282 v _182_/ZN (NAND2_X1)
+                                                                     _036_ (net)
+                         0.007356810    0.000045741    0.208270013 v _185_/A1 (NAND2_X1)
+     8    8.692698479    0.023027485    0.030546650    0.238816664 ^ _185_/ZN (NAND2_X1)
+                                                                     net16 (net)
+                         0.023028033    0.000346445    0.239163116 ^ output33/A (BUF_X1)
+     1    0.289692849    0.004767498    0.022386871    0.261549979 ^ output33/Z (BUF_X1)
+                                                                     pixel_data[3] (net)
+                         0.004767498    0.000006523    0.261556506 ^ pixel_data[3] (out)
+                                                       0.261556506   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.261556506   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.354806513   slack (MET)
+
+
+Startpoint: pixel_y[8] (input port clocked by virtual_clk)
+Endpoint: pixel_data[5] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.299618244    0.000000000    0.000000000    0.113250002 ^ pixel_y[8] (in)
+                                                                     pixel_y[8] (net)
+                         0.000027854    0.000022787    0.113272794 ^ input14/A (BUF_X1)
+     2    3.825049162    0.011352278    0.023651408    0.136924192 ^ input14/Z (BUF_X1)
+                                                                     net14 (net)
+                         0.011352348    0.000091316    0.137015507 ^ _127_/B1 (AOI21_X1)
+     1    2.042944670    0.006416560    0.015119767    0.152135283 v _127_/ZN (AOI21_X1)
+                                                                     _066_ (net)
+                         0.006416641    0.000094591    0.152229875 v _128_/A3 (NAND3_X1)
+     4    9.921253204    0.026843861    0.038413189    0.190643057 ^ _128_/ZN (NAND3_X1)
+                                                                     _067_ (net)
+                         0.026845377    0.000617284    0.191260353 ^ _182_/A2 (NAND2_X1)
+     1    1.699496031    0.007356795    0.016963931    0.208224282 v _182_/ZN (NAND2_X1)
+                                                                     _036_ (net)
+                         0.007356810    0.000045741    0.208270013 v _185_/A1 (NAND2_X1)
+     8    8.692698479    0.023027485    0.030546650    0.238816664 ^ _185_/ZN (NAND2_X1)
+                                                                     net16 (net)
+                         0.023027940    0.000316136    0.239132807 ^ output35/A (BUF_X1)
+     1    0.440292209    0.005046993    0.022805424    0.261938214 ^ output35/Z (BUF_X1)
+                                                                     pixel_data[5] (net)
+                         0.005046994    0.000009909    0.261948138 ^ pixel_data[5] (out)
+                                                       0.261948138   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.261948138   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.355198145   slack (MET)
+
+
+Startpoint: pixel_y[8] (input port clocked by virtual_clk)
+Endpoint: pixel_data[7] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout            Cap           Slew          Delay           Time   Description
+---------------------------------------------------------------------------------------------------------
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.113250002    0.113250002 ^ input external delay
+     1    1.299618244    0.000000000    0.000000000    0.113250002 ^ pixel_y[8] (in)
+                                                                     pixel_y[8] (net)
+                         0.000027854    0.000022787    0.113272794 ^ input14/A (BUF_X1)
+     2    3.825049162    0.011352278    0.023651408    0.136924192 ^ input14/Z (BUF_X1)
+                                                                     net14 (net)
+                         0.011352348    0.000091316    0.137015507 ^ _127_/B1 (AOI21_X1)
+     1    2.042944670    0.006416560    0.015119767    0.152135283 v _127_/ZN (AOI21_X1)
+                                                                     _066_ (net)
+                         0.006416641    0.000094591    0.152229875 v _128_/A3 (NAND3_X1)
+     4    9.921253204    0.026843861    0.038413189    0.190643057 ^ _128_/ZN (NAND3_X1)
+                                                                     _067_ (net)
+                         0.026845377    0.000617284    0.191260353 ^ _182_/A2 (NAND2_X1)
+     1    1.699496031    0.007356795    0.016963931    0.208224282 v _182_/ZN (NAND2_X1)
+                                                                     _036_ (net)
+                         0.007356810    0.000045741    0.208270013 v _185_/A1 (NAND2_X1)
+     8    8.692698479    0.023027485    0.030546650    0.238816664 ^ _185_/ZN (NAND2_X1)
+                                                                     net16 (net)
+                         0.023028009    0.000339034    0.239155695 ^ output37/A (BUF_X1)
+     1    0.534989953    0.005220486    0.023068242    0.262223959 ^ output37/Z (BUF_X1)
+                                                                     pixel_data[7] (net)
+                         0.005220486    0.000013545    0.262237489 ^ pixel_data[7] (out)
+                                                       0.262237489   data arrival time
+
+                         0.000000000    0.000000000    0.000000000   clock virtual_clk (rise edge)
+                                        0.000000000    0.000000000   clock network delay (ideal)
+                                        0.020000001    0.020000001   clock uncertainty
+                                        0.000000000    0.020000001   clock reconvergence pessimism
+                                       -0.113250002   -0.093249999   output external delay
+                                                      -0.093249999   data required time
+---------------------------------------------------------------------------------------------------------
+                                                      -0.093249999   data required time
+                                                      -0.262237489   data arrival time
+---------------------------------------------------------------------------------------------------------
+                                                       0.355487496   slack (MET)
+
+

@@ -1,0 +1,9 @@
+{
+  "commit": "73a798ece0e97f6336008c6a49f7296615219214",
+  "source_archive": "OpenSTA-73a798e.tar.gz",
+  "source_sha256": "b18fe06c490b7bb75da73afc5fc8ccff492eb6cffed9ed1f4941f1d98e1ded82",
+  "fix_patch": "slew_fix.patch",
+  "binary": "r2g/OpenSTA/tools/OpenSTA-73a798ece0e97f6336008c6a49f7296615219214/app/sta",
+  "binary_sha256": "5452d106dff80a0fa33fc84664e022017bdfb9ebea7bd633b50ae88cf50fec20",
+  "note": "Existing verified Linux engine; source archive + patch + GPL license included. Yosys/OpenROAD are external tools."
+}

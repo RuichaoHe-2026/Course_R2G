@@ -1,0 +1,6933 @@
+*SPEF "ieee 1481-1999"
+*DESIGN "array_multiplier"
+*DATE "20:05:27 Thursday October 22, 2026"
+*VENDOR "The OpenROAD Project"
+*PROGRAM "OpenROAD"
+*VERSION "26Q3-318-g6b9d7fb806"
+*DESIGN_FLOW "NAME_SCOPE LOCAL" "PIN_CAP NONE"
+*DIVIDER /
+*DELIMITER :
+*BUS_DELIMITER []
+*T_UNIT 1 NS
+*C_UNIT 1 PF
+*R_UNIT 1 OHM
+*L_UNIT 1 HENRY
+
+*NAME_MAP
+*1 _000_
+*3 _002_
+*4 _003_
+*5 _004_
+*6 _005_
+*7 _006_
+*10 _009_
+*11 _010_
+*13 _012_
+*14 _013_
+*16 _015_
+*17 _016_
+*18 _017_
+*19 _018_
+*20 _019_
+*22 _021_
+*23 _022_
+*24 _023_
+*25 _024_
+*26 _025_
+*27 _026_
+*28 _027_
+*30 _029_
+*31 _030_
+*32 _031_
+*33 _032_
+*34 _033_
+*35 _034_
+*36 _035_
+*37 _036_
+*38 _037_
+*39 _038_
+*40 _039_
+*41 _040_
+*42 _041_
+*43 _042_
+*44 _043_
+*45 _044_
+*46 _045_
+*47 _046_
+*48 _047_
+*49 _048_
+*50 _049_
+*51 _050_
+*52 _051_
+*53 _052_
+*54 _053_
+*55 _054_
+*56 _055_
+*57 _056_
+*58 _057_
+*59 _058_
+*60 _059_
+*61 _060_
+*62 _061_
+*63 _062_
+*64 _063_
+*65 _064_
+*66 _065_
+*69 _068_
+*72 _071_
+*75 _074_
+*77 _076_
+*79 _078_
+*29 a[0]
+*21 a[1]
+*15 a[2]
+*12 a[3]
+*9 a[4]
+*8 a[5]
+*2 a[6]
+*80 a[7]
+*78 b[0]
+*76 b[1]
+*74 b[2]
+*73 b[3]
+*71 b[4]
+*70 b[5]
+*68 b[6]
+*67 b[7]
+*97 gen_adder_rows\[1\]\.gen_adder_cols\[0\]\.op1
+*98 gen_adder_rows\[1\]\.gen_adder_cols\[0\]\.op2
+*99 gen_adder_rows\[1\]\.gen_adder_cols\[1\]\.op1
+*100 gen_adder_rows\[1\]\.gen_adder_cols\[1\]\.op2
+*101 gen_adder_rows\[1\]\.gen_adder_cols\[1\]\.op3
+*102 gen_adder_rows\[1\]\.gen_adder_cols\[2\]\.op1
+*103 gen_adder_rows\[1\]\.gen_adder_cols\[2\]\.op2
+*104 gen_adder_rows\[1\]\.gen_adder_cols\[2\]\.op3
+*105 gen_adder_rows\[1\]\.gen_adder_cols\[3\]\.op1
+*106 gen_adder_rows\[1\]\.gen_adder_cols\[3\]\.op2
+*107 gen_adder_rows\[1\]\.gen_adder_cols\[3\]\.op3
+*108 gen_adder_rows\[1\]\.gen_adder_cols\[4\]\.op1
+*109 gen_adder_rows\[1\]\.gen_adder_cols\[4\]\.op2
+*110 gen_adder_rows\[1\]\.gen_adder_cols\[4\]\.op3
+*111 gen_adder_rows\[1\]\.gen_adder_cols\[5\]\.op1
+*112 gen_adder_rows\[1\]\.gen_adder_cols\[5\]\.op2
+*113 gen_adder_rows\[1\]\.gen_adder_cols\[5\]\.op3
+*114 gen_adder_rows\[1\]\.gen_adder_cols\[6\]\.op1
+*115 gen_adder_rows\[1\]\.gen_adder_cols\[6\]\.op2
+*116 gen_adder_rows\[1\]\.gen_adder_cols\[6\]\.op3
+*117 gen_adder_rows\[1\]\.gen_adder_cols\[7\]\.op1
+*118 gen_adder_rows\[1\]\.gen_adder_cols\[7\]\.op3
+*119 gen_adder_rows\[2\]\.gen_adder_cols\[0\]\.op1
+*120 gen_adder_rows\[2\]\.gen_adder_cols\[0\]\.op2
+*121 gen_adder_rows\[2\]\.gen_adder_cols\[1\]\.op1
+*122 gen_adder_rows\[2\]\.gen_adder_cols\[1\]\.op2
+*123 gen_adder_rows\[2\]\.gen_adder_cols\[1\]\.op3
+*124 gen_adder_rows\[2\]\.gen_adder_cols\[2\]\.op1
+*125 gen_adder_rows\[2\]\.gen_adder_cols\[2\]\.op2
+*126 gen_adder_rows\[2\]\.gen_adder_cols\[2\]\.op3
+*127 gen_adder_rows\[2\]\.gen_adder_cols\[3\]\.op1
+*128 gen_adder_rows\[2\]\.gen_adder_cols\[3\]\.op2
+*129 gen_adder_rows\[2\]\.gen_adder_cols\[3\]\.op3
+*130 gen_adder_rows\[2\]\.gen_adder_cols\[4\]\.op1
+*131 gen_adder_rows\[2\]\.gen_adder_cols\[4\]\.op2
+*132 gen_adder_rows\[2\]\.gen_adder_cols\[4\]\.op3
+*133 gen_adder_rows\[2\]\.gen_adder_cols\[5\]\.op1
+*134 gen_adder_rows\[2\]\.gen_adder_cols\[5\]\.op2
+*135 gen_adder_rows\[2\]\.gen_adder_cols\[5\]\.op3
+*136 gen_adder_rows\[2\]\.gen_adder_cols\[6\]\.op1
+*137 gen_adder_rows\[2\]\.gen_adder_cols\[6\]\.op2
+*138 gen_adder_rows\[2\]\.gen_adder_cols\[6\]\.op3
+*139 gen_adder_rows\[2\]\.gen_adder_cols\[7\]\.op1
+*140 gen_adder_rows\[2\]\.gen_adder_cols\[7\]\.op2
+*141 gen_adder_rows\[2\]\.gen_adder_cols\[7\]\.op3
+*142 gen_adder_rows\[3\]\.gen_adder_cols\[0\]\.op1
+*143 gen_adder_rows\[3\]\.gen_adder_cols\[0\]\.op2
+*144 gen_adder_rows\[3\]\.gen_adder_cols\[1\]\.op1
+*145 gen_adder_rows\[3\]\.gen_adder_cols\[1\]\.op2
+*146 gen_adder_rows\[3\]\.gen_adder_cols\[1\]\.op3
+*147 gen_adder_rows\[3\]\.gen_adder_cols\[2\]\.op1
+*148 gen_adder_rows\[3\]\.gen_adder_cols\[2\]\.op2
+*149 gen_adder_rows\[3\]\.gen_adder_cols\[2\]\.op3
+*150 gen_adder_rows\[3\]\.gen_adder_cols\[3\]\.op1
+*151 gen_adder_rows\[3\]\.gen_adder_cols\[3\]\.op2
+*152 gen_adder_rows\[3\]\.gen_adder_cols\[3\]\.op3
+*153 gen_adder_rows\[3\]\.gen_adder_cols\[4\]\.op1
+*154 gen_adder_rows\[3\]\.gen_adder_cols\[4\]\.op2
+*155 gen_adder_rows\[3\]\.gen_adder_cols\[4\]\.op3
+*156 gen_adder_rows\[3\]\.gen_adder_cols\[5\]\.op1
+*157 gen_adder_rows\[3\]\.gen_adder_cols\[5\]\.op2
+*158 gen_adder_rows\[3\]\.gen_adder_cols\[5\]\.op3
+*159 gen_adder_rows\[3\]\.gen_adder_cols\[6\]\.op1
+*160 gen_adder_rows\[3\]\.gen_adder_cols\[6\]\.op2
+*161 gen_adder_rows\[3\]\.gen_adder_cols\[6\]\.op3
+*162 gen_adder_rows\[3\]\.gen_adder_cols\[7\]\.op1
+*163 gen_adder_rows\[3\]\.gen_adder_cols\[7\]\.op2
+*164 gen_adder_rows\[3\]\.gen_adder_cols\[7\]\.op3
+*165 gen_adder_rows\[4\]\.gen_adder_cols\[0\]\.op1
+*166 gen_adder_rows\[4\]\.gen_adder_cols\[0\]\.op2
+*167 gen_adder_rows\[4\]\.gen_adder_cols\[1\]\.op1
+*168 gen_adder_rows\[4\]\.gen_adder_cols\[1\]\.op2
+*169 gen_adder_rows\[4\]\.gen_adder_cols\[1\]\.op3
+*170 gen_adder_rows\[4\]\.gen_adder_cols\[2\]\.op1
+*171 gen_adder_rows\[4\]\.gen_adder_cols\[2\]\.op2
+*172 gen_adder_rows\[4\]\.gen_adder_cols\[2\]\.op3
+*173 gen_adder_rows\[4\]\.gen_adder_cols\[3\]\.op1
+*174 gen_adder_rows\[4\]\.gen_adder_cols\[3\]\.op2
+*175 gen_adder_rows\[4\]\.gen_adder_cols\[3\]\.op3
+*176 gen_adder_rows\[4\]\.gen_adder_cols\[4\]\.op1
+*177 gen_adder_rows\[4\]\.gen_adder_cols\[4\]\.op2
+*178 gen_adder_rows\[4\]\.gen_adder_cols\[4\]\.op3
+*179 gen_adder_rows\[4\]\.gen_adder_cols\[5\]\.op1
+*180 gen_adder_rows\[4\]\.gen_adder_cols\[5\]\.op2
+*181 gen_adder_rows\[4\]\.gen_adder_cols\[5\]\.op3
+*182 gen_adder_rows\[4\]\.gen_adder_cols\[6\]\.op1
+*183 gen_adder_rows\[4\]\.gen_adder_cols\[6\]\.op2
+*184 gen_adder_rows\[4\]\.gen_adder_cols\[6\]\.op3
+*185 gen_adder_rows\[4\]\.gen_adder_cols\[7\]\.op1
+*186 gen_adder_rows\[4\]\.gen_adder_cols\[7\]\.op2
+*187 gen_adder_rows\[4\]\.gen_adder_cols\[7\]\.op3
+*188 gen_adder_rows\[5\]\.gen_adder_cols\[0\]\.op1
+*189 gen_adder_rows\[5\]\.gen_adder_cols\[0\]\.op2
+*190 gen_adder_rows\[5\]\.gen_adder_cols\[1\]\.op1
+*191 gen_adder_rows\[5\]\.gen_adder_cols\[1\]\.op2
+*192 gen_adder_rows\[5\]\.gen_adder_cols\[1\]\.op3
+*193 gen_adder_rows\[5\]\.gen_adder_cols\[2\]\.op1
+*194 gen_adder_rows\[5\]\.gen_adder_cols\[2\]\.op2
+*195 gen_adder_rows\[5\]\.gen_adder_cols\[2\]\.op3
+*196 gen_adder_rows\[5\]\.gen_adder_cols\[3\]\.op1
+*197 gen_adder_rows\[5\]\.gen_adder_cols\[3\]\.op2
+*198 gen_adder_rows\[5\]\.gen_adder_cols\[3\]\.op3
+*199 gen_adder_rows\[5\]\.gen_adder_cols\[4\]\.op1
+*200 gen_adder_rows\[5\]\.gen_adder_cols\[4\]\.op2
+*201 gen_adder_rows\[5\]\.gen_adder_cols\[4\]\.op3
+*202 gen_adder_rows\[5\]\.gen_adder_cols\[5\]\.op1
+*203 gen_adder_rows\[5\]\.gen_adder_cols\[5\]\.op2
+*204 gen_adder_rows\[5\]\.gen_adder_cols\[5\]\.op3
+*205 gen_adder_rows\[5\]\.gen_adder_cols\[6\]\.op1
+*206 gen_adder_rows\[5\]\.gen_adder_cols\[6\]\.op2
+*207 gen_adder_rows\[5\]\.gen_adder_cols\[6\]\.op3
+*208 gen_adder_rows\[5\]\.gen_adder_cols\[7\]\.op1
+*209 gen_adder_rows\[5\]\.gen_adder_cols\[7\]\.op2
+*210 gen_adder_rows\[5\]\.gen_adder_cols\[7\]\.op3
+*211 gen_adder_rows\[6\]\.gen_adder_cols\[0\]\.op1
+*212 gen_adder_rows\[6\]\.gen_adder_cols\[0\]\.op2
+*213 gen_adder_rows\[6\]\.gen_adder_cols\[1\]\.op1
+*214 gen_adder_rows\[6\]\.gen_adder_cols\[1\]\.op2
+*215 gen_adder_rows\[6\]\.gen_adder_cols\[1\]\.op3
+*216 gen_adder_rows\[6\]\.gen_adder_cols\[2\]\.op1
+*217 gen_adder_rows\[6\]\.gen_adder_cols\[2\]\.op2
+*218 gen_adder_rows\[6\]\.gen_adder_cols\[2\]\.op3
+*219 gen_adder_rows\[6\]\.gen_adder_cols\[3\]\.op1
+*220 gen_adder_rows\[6\]\.gen_adder_cols\[3\]\.op2
+*221 gen_adder_rows\[6\]\.gen_adder_cols\[3\]\.op3
+*222 gen_adder_rows\[6\]\.gen_adder_cols\[4\]\.op1
+*223 gen_adder_rows\[6\]\.gen_adder_cols\[4\]\.op2
+*224 gen_adder_rows\[6\]\.gen_adder_cols\[4\]\.op3
+*225 gen_adder_rows\[6\]\.gen_adder_cols\[5\]\.op1
+*226 gen_adder_rows\[6\]\.gen_adder_cols\[5\]\.op2
+*227 gen_adder_rows\[6\]\.gen_adder_cols\[5\]\.op3
+*228 gen_adder_rows\[6\]\.gen_adder_cols\[6\]\.op1
+*229 gen_adder_rows\[6\]\.gen_adder_cols\[6\]\.op2
+*230 gen_adder_rows\[6\]\.gen_adder_cols\[6\]\.op3
+*231 gen_adder_rows\[6\]\.gen_adder_cols\[7\]\.op1
+*232 gen_adder_rows\[6\]\.gen_adder_cols\[7\]\.op2
+*233 gen_adder_rows\[6\]\.gen_adder_cols\[7\]\.op3
+*234 gen_adder_rows\[7\]\.gen_adder_cols\[0\]\.op1
+*235 gen_adder_rows\[7\]\.gen_adder_cols\[0\]\.op2
+*236 gen_adder_rows\[7\]\.gen_adder_cols\[1\]\.op1
+*237 gen_adder_rows\[7\]\.gen_adder_cols\[1\]\.op2
+*238 gen_adder_rows\[7\]\.gen_adder_cols\[1\]\.op3
+*239 gen_adder_rows\[7\]\.gen_adder_cols\[2\]\.op1
+*240 gen_adder_rows\[7\]\.gen_adder_cols\[2\]\.op2
+*241 gen_adder_rows\[7\]\.gen_adder_cols\[2\]\.op3
+*242 gen_adder_rows\[7\]\.gen_adder_cols\[3\]\.op1
+*243 gen_adder_rows\[7\]\.gen_adder_cols\[3\]\.op2
+*244 gen_adder_rows\[7\]\.gen_adder_cols\[3\]\.op3
+*245 gen_adder_rows\[7\]\.gen_adder_cols\[4\]\.op1
+*246 gen_adder_rows\[7\]\.gen_adder_cols\[4\]\.op2
+*247 gen_adder_rows\[7\]\.gen_adder_cols\[4\]\.op3
+*248 gen_adder_rows\[7\]\.gen_adder_cols\[5\]\.op1
+*249 gen_adder_rows\[7\]\.gen_adder_cols\[5\]\.op2
+*250 gen_adder_rows\[7\]\.gen_adder_cols\[5\]\.op3
+*251 gen_adder_rows\[7\]\.gen_adder_cols\[6\]\.op1
+*252 gen_adder_rows\[7\]\.gen_adder_cols\[6\]\.op2
+*253 gen_adder_rows\[7\]\.gen_adder_cols\[6\]\.op3
+*254 gen_adder_rows\[7\]\.gen_adder_cols\[7\]\.op1
+*255 gen_adder_rows\[7\]\.gen_adder_cols\[7\]\.op2
+*256 gen_adder_rows\[7\]\.gen_adder_cols\[7\]\.op3
+*81 net1
+*90 net10
+*91 net11
+*92 net12
+*93 net13
+*94 net14
+*95 net15
+*96 net16
+*257 net17
+*258 net18
+*259 net19
+*82 net2
+*260 net20
+*261 net21
+*262 net22
+*263 net23
+*264 net24
+*265 net25
+*266 net26
+*267 net27
+*268 net28
+*269 net29
+*83 net3
+*270 net30
+*271 net31
+*272 net32
+*84 net4
+*85 net5
+*311 net53
+*312 net54
+*292 net55
+*293 net56
+*294 net57
+*295 net58
+*296 net59
+*86 net6
+*297 net60
+*298 net61
+*299 net62
+*300 net63
+*301 net64
+*302 net65
+*303 net66
+*305 net67
+*307 net68
+*308 net69
+*87 net7
+*309 net70
+*88 net8
+*89 net9
+*275 product[0]
+*276 product[10]
+*277 product[11]
+*278 product[12]
+*279 product[13]
+*280 product[14]
+*281 product[15]
+*282 product[1]
+*283 product[2]
+*284 product[3]
+*285 product[4]
+*286 product[5]
+*287 product[6]
+*288 product[7]
+*289 product[8]
+*290 product[9]
+*606 FILLER_0_1
+*611 FILLER_0_107
+*612 FILLER_0_171
+*613 FILLER_0_203
+*614 FILLER_0_211
+*602 FILLER_0_33
+*600 FILLER_0_49
+*587 FILLER_0_53
+*609 FILLER_0_67
+*610 FILLER_0_99
+*760 FILLER_10_1
+*768 FILLER_10_113
+*769 FILLER_10_129
+*770 FILLER_10_131
+*771 FILLER_10_148
+*772 FILLER_10_180
+*773 FILLER_10_212
+*774 FILLER_10_214
+*761 FILLER_10_33
+*762 FILLER_10_49
+*763 FILLER_10_58
+*764 FILLER_10_74
+*765 FILLER_10_76
+*766 FILLER_10_80
+*767 FILLER_10_96
+*775 FILLER_11_1
+*781 FILLER_11_120
+*782 FILLER_11_152
+*783 FILLER_11_172
+*784 FILLER_11_174
+*785 FILLER_11_187
+*786 FILLER_11_191
+*787 FILLER_11_193
+*788 FILLER_11_197
+*789 FILLER_11_213
+*776 FILLER_11_33
+*777 FILLER_11_49
+*778 FILLER_11_51
+*779 FILLER_11_70
+*780 FILLER_11_88
+*790 FILLER_12_1
+*801 FILLER_12_105
+*802 FILLER_12_107
+*803 FILLER_12_124
+*804 FILLER_12_140
+*805 FILLER_12_144
+*806 FILLER_12_166
+*791 FILLER_12_17
+*807 FILLER_12_170
+*808 FILLER_12_202
+*809 FILLER_12_210
+*810 FILLER_12_214
+*792 FILLER_12_28
+*793 FILLER_12_44
+*794 FILLER_12_48
+*795 FILLER_12_68
+*796 FILLER_12_76
+*797 FILLER_12_78
+*798 FILLER_12_81
+*799 FILLER_12_97
+*800 FILLER_12_99
+*811 FILLER_13_1
+*821 FILLER_13_118
+*822 FILLER_13_134
+*823 FILLER_13_142
+*824 FILLER_13_148
+*825 FILLER_13_180
+*826 FILLER_13_212
+*827 FILLER_13_214
+*812 FILLER_13_33
+*813 FILLER_13_49
+*814 FILLER_13_55
+*815 FILLER_13_60
+*816 FILLER_13_63
+*817 FILLER_13_79
+*818 FILLER_13_84
+*819 FILLER_13_92
+*820 FILLER_13_96
+*828 FILLER_14_1
+*834 FILLER_14_103
+*835 FILLER_14_135
+*836 FILLER_14_143
+*837 FILLER_14_150
+*838 FILLER_14_166
+*839 FILLER_14_174
+*840 FILLER_14_176
+*841 FILLER_14_187
+*842 FILLER_14_189
+*843 FILLER_14_193
+*844 FILLER_14_209
+*845 FILLER_14_213
+*829 FILLER_14_33
+*830 FILLER_14_73
+*831 FILLER_14_81
+*832 FILLER_14_83
+*833 FILLER_14_86
+*846 FILLER_15_1
+*850 FILLER_15_101
+*851 FILLER_15_103
+*852 FILLER_15_109
+*853 FILLER_15_125
+*854 FILLER_15_127
+*855 FILLER_15_131
+*856 FILLER_15_139
+*857 FILLER_15_143
+*858 FILLER_15_145
+*859 FILLER_15_151
+*860 FILLER_15_159
+*861 FILLER_15_163
+*862 FILLER_15_165
+*863 FILLER_15_184
+*864 FILLER_15_188
+*865 FILLER_15_204
+*866 FILLER_15_212
+*867 FILLER_15_214
+*847 FILLER_15_33
+*848 FILLER_15_65
+*849 FILLER_15_97
+*868 FILLER_16_1
+*875 FILLER_16_112
+*876 FILLER_16_120
+*877 FILLER_16_122
+*878 FILLER_16_139
+*879 FILLER_16_143
+*880 FILLER_16_163
+*881 FILLER_16_167
+*882 FILLER_16_169
+*883 FILLER_16_175
+*884 FILLER_16_182
+*885 FILLER_16_193
+*886 FILLER_16_209
+*887 FILLER_16_213
+*869 FILLER_16_33
+*870 FILLER_16_65
+*871 FILLER_16_73
+*872 FILLER_16_77
+*873 FILLER_16_93
+*874 FILLER_16_95
+*888 FILLER_17_1
+*897 FILLER_17_117
+*898 FILLER_17_125
+*899 FILLER_17_129
+*900 FILLER_17_132
+*901 FILLER_17_164
+*902 FILLER_17_196
+*903 FILLER_17_212
+*904 FILLER_17_214
+*889 FILLER_17_33
+*890 FILLER_17_41
+*891 FILLER_17_45
+*892 FILLER_17_52
+*893 FILLER_17_54
+*894 FILLER_17_60
+*895 FILLER_17_68
+*896 FILLER_17_85
+*905 FILLER_18_1
+*911 FILLER_18_110
+*912 FILLER_18_126
+*913 FILLER_18_134
+*914 FILLER_18_138
+*915 FILLER_18_140
+*916 FILLER_18_144
+*917 FILLER_18_160
+*918 FILLER_18_164
+*919 FILLER_18_166
+*920 FILLER_18_170
+*921 FILLER_18_172
+*922 FILLER_18_177
+*923 FILLER_18_179
+*924 FILLER_18_198
+*925 FILLER_18_214
+*906 FILLER_18_33
+*907 FILLER_18_69
+*908 FILLER_18_73
+*909 FILLER_18_75
+*910 FILLER_18_78
+*926 FILLER_19_1
+*932 FILLER_19_120
+*933 FILLER_19_126
+*934 FILLER_19_134
+*935 FILLER_19_151
+*936 FILLER_19_159
+*937 FILLER_19_176
+*938 FILLER_19_183
+*927 FILLER_19_33
+*928 FILLER_19_65
+*929 FILLER_19_81
+*930 FILLER_19_85
+*931 FILLER_19_87
+*615 FILLER_1_1
+*619 FILLER_1_129
+*620 FILLER_1_131
+*621 FILLER_1_135
+*622 FILLER_1_147
+*623 FILLER_1_179
+*624 FILLER_1_211
+*616 FILLER_1_33
+*617 FILLER_1_65
+*618 FILLER_1_97
+*939 FILLER_20_1
+*948 FILLER_20_100
+*949 FILLER_20_132
+*950 FILLER_20_140
+*951 FILLER_20_144
+*952 FILLER_20_160
+*953 FILLER_20_170
+*954 FILLER_20_202
+*955 FILLER_20_210
+*956 FILLER_20_214
+*940 FILLER_20_33
+*941 FILLER_20_41
+*942 FILLER_20_45
+*943 FILLER_20_51
+*944 FILLER_20_59
+*945 FILLER_20_66
+*946 FILLER_20_70
+*947 FILLER_20_93
+*957 FILLER_21_1
+*964 FILLER_21_104
+*965 FILLER_21_123
+*966 FILLER_21_155
+*958 FILLER_21_17
+*967 FILLER_21_171
+*968 FILLER_21_187
+*969 FILLER_21_191
+*970 FILLER_21_193
+*971 FILLER_21_197
+*972 FILLER_21_213
+*959 FILLER_21_25
+*960 FILLER_21_45
+*961 FILLER_21_53
+*962 FILLER_21_55
+*963 FILLER_21_72
+*973 FILLER_22_1
+*984 FILLER_22_145
+*985 FILLER_22_163
+*986 FILLER_22_165
+*987 FILLER_22_171
+*988 FILLER_22_175
+*989 FILLER_22_207
+*974 FILLER_22_33
+*975 FILLER_22_35
+*976 FILLER_22_38
+*977 FILLER_22_54
+*978 FILLER_22_70
+*979 FILLER_22_72
+*980 FILLER_22_78
+*981 FILLER_22_86
+*982 FILLER_22_90
+*983 FILLER_22_97
+*990 FILLER_23_1
+*998 FILLER_23_104
+*999 FILLER_23_126
+*1000 FILLER_23_130
+*1001 FILLER_23_137
+*1002 FILLER_23_140
+*1003 FILLER_23_145
+*991 FILLER_23_17
+*1004 FILLER_23_177
+*1005 FILLER_23_209
+*1006 FILLER_23_213
+*992 FILLER_23_25
+*993 FILLER_23_59
+*994 FILLER_23_63
+*995 FILLER_23_65
+*996 FILLER_23_82
+*997 FILLER_23_86
+*1007 FILLER_24_1
+*1011 FILLER_24_105
+*1012 FILLER_24_112
+*1013 FILLER_24_144
+*1014 FILLER_24_176
+*1015 FILLER_24_208
+*1016 FILLER_24_212
+*1017 FILLER_24_214
+*1008 FILLER_24_33
+*1009 FILLER_24_65
+*1010 FILLER_24_97
+*1018 FILLER_25_1
+*1028 FILLER_25_109
+*1029 FILLER_25_113
+*1030 FILLER_25_117
+*1020 FILLER_25_13
+*1031 FILLER_25_136
+*1032 FILLER_25_144
+*1033 FILLER_25_149
+*1034 FILLER_25_151
+*1035 FILLER_25_158
+*1036 FILLER_25_164
+*1037 FILLER_25_196
+*1038 FILLER_25_212
+*1039 FILLER_25_214
+*1021 FILLER_25_45
+*1022 FILLER_25_53
+*1023 FILLER_25_72
+*1024 FILLER_25_83
+*1025 FILLER_25_87
+*1026 FILLER_25_89
+*1019 FILLER_25_9
+*1027 FILLER_25_93
+*1040 FILLER_26_1
+*1053 FILLER_26_109
+*1042 FILLER_26_11
+*1054 FILLER_26_113
+*1055 FILLER_26_153
+*1056 FILLER_26_171
+*1057 FILLER_26_203
+*1058 FILLER_26_211
+*1043 FILLER_26_31
+*1044 FILLER_26_39
+*1045 FILLER_26_41
+*1046 FILLER_26_44
+*1047 FILLER_26_46
+*1048 FILLER_26_49
+*1049 FILLER_26_66
+*1050 FILLER_26_86
+*1041 FILLER_26_9
+*1051 FILLER_26_90
+*1052 FILLER_26_92
+*1059 FILLER_27_1
+*1068 FILLER_27_102
+*1069 FILLER_27_106
+*1070 FILLER_27_111
+*1071 FILLER_27_143
+*1072 FILLER_27_145
+*1073 FILLER_27_149
+*1074 FILLER_27_165
+*1060 FILLER_27_17
+*1075 FILLER_27_170
+*1076 FILLER_27_202
+*1077 FILLER_27_210
+*1078 FILLER_27_214
+*1061 FILLER_27_25
+*1062 FILLER_27_29
+*1063 FILLER_27_47
+*1064 FILLER_27_63
+*1065 FILLER_27_71
+*1066 FILLER_27_78
+*1067 FILLER_27_94
+*1079 FILLER_28_1
+*1088 FILLER_28_104
+*1089 FILLER_28_108
+*1090 FILLER_28_116
+*1091 FILLER_28_121
+*1092 FILLER_28_129
+*1093 FILLER_28_133
+*1094 FILLER_28_141
+*1095 FILLER_28_145
+*1096 FILLER_28_149
+*1097 FILLER_28_156
+*1098 FILLER_28_188
+*1099 FILLER_28_204
+*1100 FILLER_28_212
+*1101 FILLER_28_214
+*1080 FILLER_28_33
+*1081 FILLER_28_41
+*1082 FILLER_28_46
+*1083 FILLER_28_62
+*1084 FILLER_28_64
+*1085 FILLER_28_68
+*1086 FILLER_28_84
+*1087 FILLER_28_88
+*625 FILLER_2_1
+*629 FILLER_2_129
+*630 FILLER_2_137
+*631 FILLER_2_151
+*632 FILLER_2_158
+*633 FILLER_2_190
+*634 FILLER_2_206
+*635 FILLER_2_214
+*626 FILLER_2_33
+*627 FILLER_2_65
+*628 FILLER_2_97
+*636 FILLER_3_1
+*640 FILLER_3_113
+*641 FILLER_3_117
+*642 FILLER_3_125
+*643 FILLER_3_143
+*644 FILLER_3_154
+*645 FILLER_3_164
+*646 FILLER_3_196
+*647 FILLER_3_212
+*648 FILLER_3_214
+*637 FILLER_3_33
+*638 FILLER_3_65
+*639 FILLER_3_97
+*649 FILLER_4_1
+*653 FILLER_4_101
+*654 FILLER_4_133
+*655 FILLER_4_156
+*656 FILLER_4_160
+*657 FILLER_4_162
+*658 FILLER_4_166
+*659 FILLER_4_168
+*660 FILLER_4_176
+*661 FILLER_4_208
+*662 FILLER_4_212
+*663 FILLER_4_214
+*650 FILLER_4_33
+*651 FILLER_4_65
+*652 FILLER_4_69
+*664 FILLER_5_1
+*668 FILLER_5_129
+*669 FILLER_5_161
+*670 FILLER_5_193
+*671 FILLER_5_209
+*672 FILLER_5_213
+*665 FILLER_5_33
+*666 FILLER_5_65
+*667 FILLER_5_97
+*673 FILLER_6_1
+*689 FILLER_6_102
+*690 FILLER_6_106
+*691 FILLER_6_108
+*692 FILLER_6_114
+*693 FILLER_6_118
+*694 FILLER_6_122
+*695 FILLER_6_128
+*696 FILLER_6_146
+*697 FILLER_6_154
+*698 FILLER_6_158
+*675 FILLER_6_16
+*699 FILLER_6_160
+*700 FILLER_6_171
+*701 FILLER_6_175
+*702 FILLER_6_207
+*676 FILLER_6_21
+*677 FILLER_6_37
+*678 FILLER_6_45
+*679 FILLER_6_49
+*680 FILLER_6_56
+*681 FILLER_6_58
+*682 FILLER_6_62
+*683 FILLER_6_66
+*684 FILLER_6_70
+*685 FILLER_6_81
+*686 FILLER_6_84
+*687 FILLER_6_88
+*674 FILLER_6_9
+*688 FILLER_6_92
+*703 FILLER_7_1
+*710 FILLER_7_132
+*711 FILLER_7_138
+*712 FILLER_7_154
+*713 FILLER_7_158
+*714 FILLER_7_165
+*715 FILLER_7_172
+*716 FILLER_7_204
+*717 FILLER_7_212
+*718 FILLER_7_214
+*704 FILLER_7_33
+*705 FILLER_7_49
+*706 FILLER_7_57
+*707 FILLER_7_59
+*708 FILLER_7_76
+*709 FILLER_7_80
+*719 FILLER_8_1
+*729 FILLER_8_102
+*730 FILLER_8_106
+*731 FILLER_8_108
+*732 FILLER_8_111
+*733 FILLER_8_119
+*734 FILLER_8_123
+*735 FILLER_8_126
+*736 FILLER_8_158
+*737 FILLER_8_162
+*738 FILLER_8_180
+*739 FILLER_8_212
+*740 FILLER_8_214
+*721 FILLER_8_40
+*722 FILLER_8_48
+*723 FILLER_8_50
+*724 FILLER_8_54
+*725 FILLER_8_58
+*726 FILLER_8_62
+*727 FILLER_8_66
+*728 FILLER_8_70
+*720 FILLER_8_8
+*741 FILLER_9_1
+*747 FILLER_9_105
+*748 FILLER_9_107
+*749 FILLER_9_111
+*750 FILLER_9_119
+*751 FILLER_9_123
+*752 FILLER_9_127
+*753 FILLER_9_129
+*754 FILLER_9_133
+*755 FILLER_9_139
+*756 FILLER_9_143
+*757 FILLER_9_163
+*758 FILLER_9_195
+*759 FILLER_9_211
+*742 FILLER_9_33
+*743 FILLER_9_49
+*744 FILLER_9_53
+*745 FILLER_9_65
+*746 FILLER_9_84
+*542 PHY_EDGE_ROW_0_Left_29
+*513 PHY_EDGE_ROW_0_Right_0
+*552 PHY_EDGE_ROW_10_Left_39
+*523 PHY_EDGE_ROW_10_Right_10
+*553 PHY_EDGE_ROW_11_Left_40
+*524 PHY_EDGE_ROW_11_Right_11
+*554 PHY_EDGE_ROW_12_Left_41
+*525 PHY_EDGE_ROW_12_Right_12
+*555 PHY_EDGE_ROW_13_Left_42
+*526 PHY_EDGE_ROW_13_Right_13
+*556 PHY_EDGE_ROW_14_Left_43
+*527 PHY_EDGE_ROW_14_Right_14
+*557 PHY_EDGE_ROW_15_Left_44
+*528 PHY_EDGE_ROW_15_Right_15
+*558 PHY_EDGE_ROW_16_Left_45
+*529 PHY_EDGE_ROW_16_Right_16
+*559 PHY_EDGE_ROW_17_Left_46
+*530 PHY_EDGE_ROW_17_Right_17
+*560 PHY_EDGE_ROW_18_Left_47
+*531 PHY_EDGE_ROW_18_Right_18
+*561 PHY_EDGE_ROW_19_Left_48
+*532 PHY_EDGE_ROW_19_Right_19
+*543 PHY_EDGE_ROW_1_Left_30
+*514 PHY_EDGE_ROW_1_Right_1
+*562 PHY_EDGE_ROW_20_Left_49
+*533 PHY_EDGE_ROW_20_Right_20
+*563 PHY_EDGE_ROW_21_Left_50
+*534 PHY_EDGE_ROW_21_Right_21
+*564 PHY_EDGE_ROW_22_Left_51
+*535 PHY_EDGE_ROW_22_Right_22
+*565 PHY_EDGE_ROW_23_Left_52
+*536 PHY_EDGE_ROW_23_Right_23
+*566 PHY_EDGE_ROW_24_Left_53
+*537 PHY_EDGE_ROW_24_Right_24
+*567 PHY_EDGE_ROW_25_Left_54
+*538 PHY_EDGE_ROW_25_Right_25
+*568 PHY_EDGE_ROW_26_Left_55
+*539 PHY_EDGE_ROW_26_Right_26
+*569 PHY_EDGE_ROW_27_Left_56
+*540 PHY_EDGE_ROW_27_Right_27
+*570 PHY_EDGE_ROW_28_Left_57
+*541 PHY_EDGE_ROW_28_Right_28
+*544 PHY_EDGE_ROW_2_Left_31
+*515 PHY_EDGE_ROW_2_Right_2
+*545 PHY_EDGE_ROW_3_Left_32
+*516 PHY_EDGE_ROW_3_Right_3
+*546 PHY_EDGE_ROW_4_Left_33
+*517 PHY_EDGE_ROW_4_Right_4
+*547 PHY_EDGE_ROW_5_Left_34
+*518 PHY_EDGE_ROW_5_Right_5
+*548 PHY_EDGE_ROW_6_Left_35
+*519 PHY_EDGE_ROW_6_Right_6
+*549 PHY_EDGE_ROW_7_Left_36
+*520 PHY_EDGE_ROW_7_Right_7
+*550 PHY_EDGE_ROW_8_Left_37
+*521 PHY_EDGE_ROW_8_Right_8
+*551 PHY_EDGE_ROW_9_Left_38
+*522 PHY_EDGE_ROW_9_Right_9
+*315 _082_
+*316 _083_
+*319 _086_
+*320 _087_
+*323 _090_
+*324 _091_
+*326 _093_
+*327 _094_
+*329 _096_
+*330 _097_
+*332 _099_
+*333 _100_
+*335 _102_
+*336 _103_
+*337 _104_
+*338 _105_
+*339 _106_
+*340 _107_
+*341 _108_
+*342 _109_
+*343 _110_
+*344 _111_
+*347 _114_
+*348 _115_
+*349 _116_
+*350 _117_
+*352 _119_
+*353 _120_
+*354 _121_
+*355 _122_
+*357 _124_
+*358 _125_
+*359 _126_
+*360 _127_
+*361 _128_
+*362 _129_
+*363 _130_
+*364 _131_
+*365 _132_
+*366 _133_
+*368 _135_
+*369 _136_
+*370 _137_
+*371 _138_
+*372 _139_
+*373 _140_
+*374 _141_
+*375 _142_
+*376 _143_
+*377 _144_
+*378 _145_
+*379 _146_
+*380 _147_
+*381 _148_
+*383 _150_
+*384 _151_
+*385 _152_
+*386 _153_
+*387 _154_
+*388 _155_
+*389 _156_
+*390 _157_
+*391 _158_
+*392 _159_
+*393 _160_
+*394 _161_
+*395 _162_
+*396 _163_
+*397 _164_
+*398 _165_
+*399 _166_
+*400 _167_
+*401 _168_
+*402 _169_
+*403 _170_
+*404 _171_
+*405 _172_
+*406 _173_
+*407 _174_
+*408 _175_
+*409 _176_
+*410 _177_
+*411 _178_
+*412 _179_
+*413 _180_
+*414 _181_
+*415 _182_
+*416 _183_
+*417 _184_
+*418 _185_
+*419 _186_
+*420 _187_
+*421 _188_
+*422 _189_
+*423 _190_
+*424 _191_
+*425 _192_
+*426 _193_
+*427 _194_
+*428 _195_
+*429 _196_
+*430 _197_
+*431 _198_
+*432 _199_
+*433 _200_
+*434 _201_
+*435 _202_
+*436 _203_
+*437 _204_
+*438 _205_
+*439 _206_
+*440 _207_
+*441 _208_
+*442 _209_
+*443 _210_
+*444 _211_
+*445 _212_
+*446 _213_
+*447 _214_
+*448 _215_
+*449 _216_
+*450 _217_
+*451 _218_
+*452 _219_
+*453 _220_
+*454 _221_
+*455 _222_
+*456 _223_
+*457 _224_
+*458 _225_
+*459 _226_
+*460 _227_
+*461 _228_
+*462 _229_
+*463 _230_
+*464 _231_
+*465 _232_
+*466 _233_
+*467 _234_
+*468 _235_
+*469 _236_
+*470 _237_
+*471 _238_
+*472 _239_
+*473 _240_
+*474 _241_
+*475 _242_
+*476 _243_
+*477 _244_
+*478 _245_
+*479 _246_
+*480 _247_
+*481 _248_
+*482 _249_
+*483 _250_
+*484 _251_
+*485 _252_
+*486 _253_
+*487 _254_
+*488 _255_
+*489 _256_
+*490 _257_
+*491 _258_
+*492 _259_
+*493 _260_
+*494 _261_
+*495 _262_
+*496 _263_
+*497 _264_
+*498 _265_
+*499 _266_
+*500 _267_
+*501 _268_
+*502 _269_
+*503 _270_
+*504 _271_
+*505 _272_
+*506 _273_
+*507 _274_
+*508 _275_
+*509 _276_
+*510 _277_
+*511 _278_
+*512 _279_
+*382 input1
+*325 input10
+*322 input11
+*321 input12
+*318 input13
+*317 input14
+*314 input15
+*313 input16
+*367 input2
+*356 input3
+*351 input4
+*346 input5
+*345 input6
+*334 input7
+*331 input8
+*328 input9
+*571 output17
+*572 output18
+*573 output19
+*574 output20
+*575 output21
+*576 output22
+*577 output23
+*578 output24
+*579 output25
+*580 output26
+*581 output27
+*582 output28
+*583 output29
+*584 output30
+*585 output31
+*586 output32
+*607 place53
+*608 place54
+*588 place55
+*589 place56
+*590 place57
+*591 place58
+*592 place59
+*593 place60
+*594 place61
+*595 place62
+*596 place63
+*597 place64
+*598 place65
+*599 place66
+*601 place67
+*603 place68
+*604 place69
+*605 place70
+
+*PORTS
+a[0] I
+a[1] I
+a[2] I
+a[3] I
+a[4] I
+a[5] I
+a[6] I
+a[7] I
+b[0] I
+b[1] I
+b[2] I
+b[3] I
+b[4] I
+b[5] I
+b[6] I
+b[7] I
+product[0] O
+product[10] O
+product[11] O
+product[12] O
+product[13] O
+product[14] O
+product[15] O
+product[1] O
+product[2] O
+product[3] O
+product[4] O
+product[5] O
+product[6] O
+product[7] O
+product[8] O
+product[9] O
+
+*D_NET *1 8.5217e-05
+*CONN
+*I *333:A I *D INV_X1
+*I *332:ZN O *D NAND2_X1
+*CAP
+1 *333:A 3.90123e-05
+2 *332:ZN 3.90123e-05
+3 *333:A *309:80 7.19234e-06
+*RES
+1 *332:ZN *333:A 14.1786 
+*END
+
+*D_NET *3 4.76568e-05
+*CONN
+*I *336:A I *D INV_X1
+*I *335:ZN O *D NAND2_X1
+*CAP
+1 *336:A 2.2305e-05
+2 *335:ZN 2.2305e-05
+3 *336:A *294:29 2.16072e-07
+4 *336:A *294:35 2.83077e-06
+*RES
+1 *335:ZN *336:A 12.1786 
+*END
+
+*D_NET *4 7.33458e-05
+*CONN
+*I *338:A I *D INV_X1
+*I *337:ZN O *D NAND2_X1
+*CAP
+1 *338:A 1.47872e-05
+2 *337:ZN 1.47872e-05
+3 *338:A *494:B 0
+4 *338:A *301:30 4.37715e-05
+*RES
+1 *337:ZN *338:A 22.2857 
+*END
+
+*D_NET *5 0.000210944
+*CONN
+*I *340:A I *D INV_X1
+*I *339:ZN O *D NAND2_X1
+*CAP
+1 *340:A 6.17201e-05
+2 *339:ZN 6.17201e-05
+3 *340:A *484:A 0
+4 *340:A *511:B 0
+5 *340:A *298:42 8.75034e-05
+*RES
+1 *339:ZN *340:A 18.25 
+*END
+
+*D_NET *6 0.000123775
+*CONN
+*I *342:A I *D INV_X1
+*I *341:ZN O *D NAND2_X1
+*CAP
+1 *342:A 6.06889e-05
+2 *341:ZN 6.06889e-05
+3 *342:A *341:A1 2.39679e-06
+4 *342:A *502:B 0
+5 *342:A *86:12 0
+*RES
+1 *341:ZN *342:A 16.1071 
+*END
+
+*D_NET *7 4.31366e-05
+*CONN
+*I *344:A I *D INV_X1
+*I *343:ZN O *D NAND2_X1
+*CAP
+1 *344:A 1.90626e-05
+2 *343:ZN 1.90626e-05
+3 *344:A *510:A 0
+4 *344:A *94:6 2.39679e-06
+5 *344:A *309:59 2.61469e-06
+*RES
+1 *343:ZN *344:A 12.1786 
+*END
+
+*D_NET *10 4.51273e-05
+*CONN
+*I *348:A I *D INV_X1
+*I *347:ZN O *D NAND2_X1
+*CAP
+1 *348:A 1.86004e-05
+2 *347:ZN 1.86004e-05
+3 *348:A *482:B 5.52959e-06
+4 *348:A *292:59 0
+5 *348:A *293:27 2.39679e-06
+*RES
+1 *347:ZN *348:A 12.1786 
+*END
+
+*D_NET *11 4.19686e-05
+*CONN
+*I *350:A I *D INV_X1
+*I *349:ZN O *D NAND2_X1
+*CAP
+1 *350:A 2.08763e-05
+2 *349:ZN 2.08763e-05
+3 *350:A *349:A2 2.16072e-07
+4 *350:A *354:A2 0
+5 *350:A *298:29 0
+6 *350:A *309:57 0
+*RES
+1 *349:ZN *350:A 12.1786 
+*END
+
+*D_NET *13 4.55218e-05
+*CONN
+*I *353:A I *D INV_X1
+*I *352:ZN O *D NAND2_X1
+*CAP
+1 *353:A 1.65976e-05
+2 *352:ZN 1.65976e-05
+3 *353:A *476:B 4.94978e-06
+4 *353:A *292:38 5.46179e-06
+5 *353:A *293:27 0
+6 *353:A *305:16 6.38328e-07
+7 *353:A *305:31 1.27666e-06
+*RES
+1 *352:ZN *353:A 12.1786 
+*END
+
+*D_NET *14 9.05894e-05
+*CONN
+*I *355:A I *D INV_X1
+*I *354:ZN O *D NAND2_X1
+*CAP
+1 *355:A 3.50373e-05
+2 *354:ZN 3.50373e-05
+3 *355:A *354:A1 1.04584e-06
+4 *355:A *356:A 6.19568e-06
+5 *355:A *509:A 0
+6 *355:A *309:57 1.32732e-05
+*RES
+1 *354:ZN *355:A 14.1786 
+*END
+
+*D_NET *16 6.85057e-05
+*CONN
+*I *358:A I *D INV_X1
+*I *357:ZN O *D NAND2_X1
+*CAP
+1 *358:A 3.41448e-05
+2 *357:ZN 3.41448e-05
+3 *358:A *357:A1 2.16072e-07
+4 *358:A *308:12 0
+*RES
+1 *357:ZN *358:A 13.5357 
+*END
+
+*D_NET *17 0.000173412
+*CONN
+*I *360:A I *D INV_X1
+*I *359:ZN O *D NAND2_X1
+*CAP
+1 *360:A 8.6569e-05
+2 *359:ZN 8.6569e-05
+3 *360:A *370:A1 0
+4 *360:A *467:B 0
+5 *360:A *86:20 2.73569e-07
+*RES
+1 *359:ZN *360:A 18.25 
+*END
+
+*D_NET *18 9.75623e-05
+*CONN
+*I *362:A I *D INV_X1
+*I *361:ZN O *D NAND2_X1
+*CAP
+1 *362:A 4.48597e-05
+2 *361:ZN 4.48597e-05
+3 *362:A *372:A1 7.32112e-06
+4 *362:A *464:B 0
+5 *362:A *84:16 5.21889e-07
+*RES
+1 *361:ZN *362:A 14.6786 
+*END
+
+*D_NET *19 4.47152e-05
+*CONN
+*I *364:A I *D INV_X1
+*I *363:ZN O *D NAND2_X1
+*CAP
+1 *364:A 1.87108e-05
+2 *363:ZN 1.87108e-05
+3 *364:A *363:A1 7.29357e-06
+*RES
+1 *363:ZN *364:A 12.1786 
+*END
+
+*D_NET *20 0.000105766
+*CONN
+*I *366:A I *D INV_X2
+*I *365:ZN O *D NAND2_X4
+*CAP
+1 *366:A 5.28828e-05
+2 *365:ZN 5.28828e-05
+3 *366:A *82:10 0
+*RES
+1 *365:ZN *366:A 15.1786 
+*END
+
+*D_NET *22 5.38648e-05
+*CONN
+*I *369:A I *D INV_X1
+*I *368:ZN O *D NAND2_X1
+*CAP
+1 *369:A 2.63235e-05
+2 *368:ZN 2.63235e-05
+3 *369:A *368:A1 1.21774e-06
+4 *369:A *370:A2 0
+*RES
+1 *368:ZN *369:A 12.8571 
+*END
+
+*D_NET *23 0.000219296
+*CONN
+*I *371:A I *D INV_X1
+*I *370:ZN O *D NAND2_X1
+*CAP
+1 *371:A 4.2676e-05
+2 *370:ZN 4.2676e-05
+3 *371:A *311:16 0.000133944
+*RES
+1 *370:ZN *371:A 27.0357 
+*END
+
+*D_NET *24 9.21784e-05
+*CONN
+*I *373:A I *D INV_X1
+*I *372:ZN O *D NAND2_X1
+*CAP
+1 *373:A 4.60892e-05
+2 *372:ZN 4.60892e-05
+3 *373:A *372:A1 0
+4 *373:A *311:8 0
+*RES
+1 *372:ZN *373:A 14.8929 
+*END
+
+*D_NET *25 4.3001e-05
+*CONN
+*I *375:A I *D INV_X1
+*I *374:ZN O *D NAND2_X1
+*CAP
+1 *375:A 1.56873e-05
+2 *374:ZN 1.56873e-05
+3 *375:A *374:A1 7.85536e-06
+4 *375:A *422:A 1.21774e-06
+5 *375:A *90:18 2.55331e-06
+*RES
+1 *374:ZN *375:A 12.1786 
+*END
+
+*D_NET *26 7.00112e-05
+*CONN
+*I *377:A I *D INV_X1
+*I *376:ZN O *D NAND2_X1
+*CAP
+1 *377:A 3.07469e-05
+2 *376:ZN 3.07469e-05
+3 *377:A *571:A 4.68749e-06
+4 *377:A *89:6 3.19164e-06
+5 *377:A *89:13 6.38328e-07
+*RES
+1 *376:ZN *377:A 13.5357 
+*END
+
+*D_NET *27 0.000108538
+*CONN
+*I *379:A I *D INV_X1
+*I *378:ZN O *D NAND2_X1
+*CAP
+1 *379:A 5.42691e-05
+2 *378:ZN 5.42691e-05
+3 *379:A *499:A 0
+4 *379:A *499:B 0
+*RES
+1 *378:ZN *379:A 15.4286 
+*END
+
+*D_NET *28 0.000208873
+*CONN
+*I *381:A I *D INV_X1
+*I *380:ZN O *D NAND2_X1
+*CAP
+1 *381:A 7.25119e-05
+2 *380:ZN 7.25119e-05
+3 *381:A *481:A 0
+4 *381:A *481:B 4.78819e-05
+5 *381:A *86:20 0
+6 *381:A *294:35 1.59673e-05
+*RES
+1 *380:ZN *381:A 19.1786 
+*END
+
+*D_NET *30 4.8139e-05
+*CONN
+*I *384:A I *D INV_X1
+*I *383:ZN O *D NAND2_X1
+*CAP
+1 *384:A 1.7725e-05
+2 *383:ZN 1.7725e-05
+3 *384:A *466:B 6.14187e-06
+4 *384:A *295:30 6.54719e-06
+*RES
+1 *383:ZN *384:A 12.1786 
+*END
+
+*D_NET *31 5.24098e-05
+*CONN
+*I *386:A I *D INV_X1
+*I *385:ZN O *D NAND2_X1
+*CAP
+1 *386:A 1.44201e-05
+2 *385:ZN 1.44201e-05
+3 *386:A *385:A1 1.76665e-06
+4 *386:A *83:24 1.44965e-05
+5 *386:A *297:14 6.0887e-06
+6 *386:A *297:26 1.21774e-06
+*RES
+1 *385:ZN *386:A 12.1786 
+*END
+
+*D_NET *32 0.000171484
+*CONN
+*I *388:A I *D INV_X1
+*I *387:ZN O *D NAND2_X1
+*CAP
+1 *388:A 8.30626e-05
+2 *387:ZN 8.30626e-05
+3 *388:A *320:A 1.43238e-06
+4 *388:A *503:A 2.70833e-06
+5 *388:A *503:B 0
+6 *388:A *299:28 1.21774e-06
+*RES
+1 *387:ZN *388:A 19.0714 
+*END
+
+*D_NET *33 4.57519e-05
+*CONN
+*I *390:A I *D INV_X1
+*I *389:ZN O *D NAND2_X1
+*CAP
+1 *390:A 1.71436e-05
+2 *389:ZN 1.71436e-05
+3 *390:A *468:B 6.38328e-07
+4 *390:A *293:10 6.45035e-06
+5 *390:A *293:21 4.37595e-06
+*RES
+1 *389:ZN *390:A 12.1786 
+*END
+
+*D_NET *34 4.85779e-05
+*CONN
+*I *392:A I *D INV_X1
+*I *391:ZN O *D NAND2_X1
+*CAP
+1 *392:A 1.62638e-05
+2 *391:ZN 1.62638e-05
+3 *392:A *391:A1 5.10511e-06
+4 *392:A *298:18 4.68638e-06
+5 *392:A *309:49 6.25876e-06
+*RES
+1 *391:ZN *392:A 12.1786 
+*END
+
+*D_NET *35 0.000155939
+*CONN
+*I *394:A I *D INV_X1
+*I *393:ZN O *D NAND2_X1
+*CAP
+1 *394:A 3.11904e-05
+2 *393:ZN 3.11904e-05
+3 *394:A *393:A1 1.58455e-05
+4 *394:A *405:A2 7.77126e-05
+*RES
+1 *393:ZN *394:A 24.3214 
+*END
+
+*D_NET *36 0.000152507
+*CONN
+*I *396:A I *D INV_X1
+*I *395:ZN O *D NAND2_X1
+*CAP
+1 *396:A 6.76494e-05
+2 *395:ZN 6.76494e-05
+3 *396:A *395:A2 1.72084e-05
+4 *396:A *496:B 0
+5 *396:A *497:B 0
+*RES
+1 *395:ZN *396:A 27.7143 
+*END
+
+*D_NET *37 6.42879e-05
+*CONN
+*I *398:A I *D INV_X1
+*I *397:ZN O *D NAND2_X1
+*CAP
+1 *398:A 2.82542e-05
+2 *397:ZN 2.82542e-05
+3 *398:A *397:A2 7.77959e-06
+4 *398:A *490:A 0
+5 *398:A *490:B 0
+6 *398:A *292:76 0
+*RES
+1 *397:ZN *398:A 13.2857 
+*END
+
+*D_NET *38 4.56396e-05
+*CONN
+*I *400:A I *D INV_X1
+*I *399:ZN O *D NAND2_X1
+*CAP
+1 *400:A 1.83949e-05
+2 *399:ZN 1.83949e-05
+3 *400:A *84:16 0
+4 *400:A *296:53 6.45303e-06
+5 *400:A *296:59 2.39679e-06
+*RES
+1 *399:ZN *400:A 12.1786 
+*END
+
+*D_NET *39 6.71568e-05
+*CONN
+*I *402:A I *D INV_X1
+*I *401:ZN O *D NAND2_X1
+*CAP
+1 *402:A 2.7257e-05
+2 *401:ZN 2.7257e-05
+3 *402:A *483:A 4.10354e-06
+4 *402:A *483:B 3.58094e-06
+5 *402:A *292:52 4.95829e-06
+*RES
+1 *401:ZN *402:A 13.5357 
+*END
+
+*D_NET *40 4.4083e-05
+*CONN
+*I *404:A I *D INV_X1
+*I *403:ZN O *D NAND2_X1
+*CAP
+1 *404:A 1.9726e-05
+2 *403:ZN 1.9726e-05
+3 *404:A *403:A1 2.39679e-06
+4 *404:A *86:20 0
+5 *404:A *294:29 2.23415e-06
+*RES
+1 *403:ZN *404:A 12.1786 
+*END
+
+*D_NET *41 0.00012881
+*CONN
+*I *406:A I *D INV_X1
+*I *405:ZN O *D NAND2_X1
+*CAP
+1 *406:A 5.32707e-05
+2 *405:ZN 5.32707e-05
+3 *406:A *393:A2 4.68993e-06
+4 *406:A *405:A2 1.39251e-05
+5 *406:A *498:B 3.65322e-06
+6 *406:A *96:8 0
+*RES
+1 *405:ZN *406:A 16.1071 
+*END
+
+*D_NET *42 0.00013301
+*CONN
+*I *408:A I *D INV_X1
+*I *407:ZN O *D NAND2_X1
+*CAP
+1 *408:A 6.65049e-05
+2 *407:ZN 6.65049e-05
+3 *408:A *501:B 0
+*RES
+1 *407:ZN *408:A 16.5357 
+*END
+
+*D_NET *43 0.000208029
+*CONN
+*I *410:A I *D INV_X1
+*I *409:ZN O *D NAND2_X1
+*CAP
+1 *410:A 3.88484e-05
+2 *409:ZN 3.88484e-05
+3 *410:A *464:B 8.1183e-06
+4 *410:A *465:A 2.03632e-05
+5 *410:A *465:CI 7.18184e-06
+6 *410:A *297:26 9.46688e-05
+*RES
+1 *409:ZN *410:A 27.0357 
+*END
+
+*D_NET *44 9.97601e-05
+*CONN
+*I *412:A I *D INV_X1
+*I *411:ZN O *D NAND2_X1
+*CAP
+1 *412:A 3.83716e-05
+2 *411:ZN 3.83716e-05
+3 *412:A *292:38 2.30169e-05
+4 *412:A *293:21 0
+*RES
+1 *411:ZN *412:A 14.6786 
+*END
+
+*D_NET *45 4.56489e-05
+*CONN
+*I *414:A I *D INV_X1
+*I *413:ZN O *D NAND2_X1
+*CAP
+1 *414:A 1.72838e-05
+2 *413:ZN 1.72838e-05
+3 *414:A *298:18 6.45035e-06
+4 *414:A *298:29 2.39679e-06
+5 *414:A *309:49 2.23415e-06
+*RES
+1 *413:ZN *414:A 12.1786 
+*END
+
+*D_NET *46 4.69177e-05
+*CONN
+*I *416:A I *D INV_X1
+*I *415:ZN O *D NAND2_X1
+*CAP
+1 *416:A 2.06755e-05
+2 *415:ZN 2.06755e-05
+3 *416:A *415:A1 2.75346e-06
+4 *416:A *415:A2 6.82202e-07
+5 *416:A *478:B 0
+6 *416:A *297:8 0
+7 *416:A *297:10 7.29164e-07
+8 *416:A *303:12 1.40196e-06
+*RES
+1 *415:ZN *416:A 12.1786 
+*END
+
+*D_NET *47 4.4083e-05
+*CONN
+*I *418:A I *D INV_X1
+*I *417:ZN O *D NAND2_X1
+*CAP
+1 *418:A 1.9726e-05
+2 *417:ZN 1.9726e-05
+3 *418:A *417:A1 2.39679e-06
+4 *418:A *311:8 2.23415e-06
+*RES
+1 *417:ZN *418:A 12.1786 
+*END
+
+*D_NET *48 0.000184264
+*CONN
+*I *420:A I *D INV_X1
+*I *419:ZN O *D NAND2_X1
+*CAP
+1 *420:A 7.60716e-05
+2 *419:ZN 7.60716e-05
+3 *420:A *462:A 6.44217e-06
+4 *420:A *462:B 2.56784e-05
+5 *420:A *467:B 0
+6 *420:A *506:B 0
+7 *420:A *308:23 0
+*RES
+1 *419:ZN *420:A 18.25 
+*END
+
+*D_NET *49 7.00447e-05
+*CONN
+*I *422:A I *D INV_X1
+*I *421:ZN O *D NAND2_X1
+*CAP
+1 *422:A 3.33236e-05
+2 *421:ZN 3.33236e-05
+3 *422:A *457:B 6.38328e-07
+4 *422:A *457:CI 0
+5 *422:A *505:B 0
+6 *422:A *82:25 3.23723e-07
+7 *422:A *90:18 1.21774e-06
+8 *375:A *422:A 1.21774e-06
+*RES
+1 *421:ZN *422:A 13.5357 
+*END
+
+*D_NET *50 8.25579e-05
+*CONN
+*I *424:A I *D INV_X1
+*I *423:ZN O *D NAND2_X1
+*CAP
+1 *424:A 3.32878e-05
+2 *423:ZN 3.32878e-05
+3 *424:A *417:A1 1.57087e-05
+4 *424:A *466:B 2.73569e-07
+*RES
+1 *423:ZN *424:A 13.75 
+*END
+
+*D_NET *51 0.00010827
+*CONN
+*I *426:A I *D INV_X1
+*I *425:ZN O *D NAND2_X1
+*CAP
+1 *426:A 1.64871e-05
+2 *425:ZN 1.64871e-05
+3 *426:A *425:A2 1.45779e-05
+4 *426:A *91:8 5.43932e-05
+5 *426:A *308:23 6.32461e-06
+*RES
+1 *425:ZN *426:A 22.9643 
+*END
+
+*D_NET *52 4.38702e-05
+*CONN
+*I *428:A I *D INV_X1
+*I *427:ZN O *D NAND2_X1
+*CAP
+1 *428:A 1.7514e-05
+2 *427:ZN 1.7514e-05
+3 *428:A *427:A1 2.75346e-06
+4 *428:A *463:CI 6.0887e-06
+5 *428:A *309:49 0
+*RES
+1 *427:ZN *428:A 12.1786 
+*END
+
+*D_NET *53 0.00021012
+*CONN
+*I *430:A I *D INV_X1
+*I *429:ZN O *D NAND2_X1
+*CAP
+1 *430:A 8.03713e-05
+2 *429:ZN 8.03713e-05
+3 *430:A *429:A1 7.29164e-07
+4 *430:A *467:A 3.96215e-05
+5 *430:A *294:50 9.02645e-06
+*RES
+1 *429:ZN *430:A 19.1786 
+*END
+
+*D_NET *54 4.56489e-05
+*CONN
+*I *432:A I *D INV_X1
+*I *431:ZN O *D NAND2_X1
+*CAP
+1 *432:A 1.84009e-05
+2 *431:ZN 1.84009e-05
+3 *432:A *417:A1 0
+4 *432:A *473:B 0
+5 *432:A *295:24 2.39679e-06
+6 *432:A *295:30 6.45035e-06
+*RES
+1 *431:ZN *432:A 12.1786 
+*END
+
+*D_NET *55 0.000104026
+*CONN
+*I *434:A I *D INV_X1
+*I *433:ZN O *D NAND2_X1
+*CAP
+1 *434:A 3.22133e-05
+2 *433:ZN 3.22133e-05
+3 *434:A *433:A1 0
+4 *434:A *86:20 6.19568e-06
+5 *434:A *294:48 3.34038e-05
+*RES
+1 *433:ZN *434:A 14.1786 
+*END
+
+*D_NET *56 0.000180905
+*CONN
+*I *436:A I *D INV_X1
+*I *435:ZN O *D NAND2_X1
+*CAP
+1 *436:A 8.05355e-05
+2 *435:ZN 8.05355e-05
+3 *436:A *479:A 0
+4 *436:A *485:B 0
+5 *436:A *174:12 0
+6 *436:A *296:45 1.98337e-05
+*RES
+1 *435:ZN *436:A 18.75 
+*END
+
+*D_NET *57 4.7951e-05
+*CONN
+*I *438:A I *D INV_X1
+*I *437:ZN O *D NAND2_X1
+*CAP
+1 *438:A 1.98122e-05
+2 *437:ZN 1.98122e-05
+3 *438:A *437:A1 1.76665e-06
+4 *438:A *85:17 0
+5 *438:A *295:18 5.34233e-06
+6 *438:A *295:24 1.21774e-06
+*RES
+1 *437:ZN *438:A 12.1786 
+*END
+
+*D_NET *58 7.47446e-05
+*CONN
+*I *440:A I *D INV_X1
+*I *439:ZN O *D NAND2_X1
+*CAP
+1 *440:A 2.69339e-05
+2 *439:ZN 2.69339e-05
+3 *440:A *439:A2 8.43215e-07
+4 *440:A *84:14 1.6149e-05
+5 *440:A *296:45 3.88456e-06
+*RES
+1 *439:ZN *440:A 13.2857 
+*END
+
+*D_NET *59 4.62326e-05
+*CONN
+*I *442:A I *D INV_X1
+*I *441:ZN O *D NAND2_X1
+*CAP
+1 *442:A 2.04758e-05
+2 *441:ZN 2.04758e-05
+3 *442:A *489:B 2.23415e-06
+4 *442:A *293:35 2.83077e-06
+5 *442:A *293:48 2.16072e-07
+*RES
+1 *441:ZN *442:A 12.1786 
+*END
+
+*D_NET *60 5.46357e-05
+*CONN
+*I *444:A I *D INV_X1
+*I *443:ZN O *D NAND2_X1
+*CAP
+1 *444:A 2.40741e-05
+2 *443:ZN 2.40741e-05
+3 *444:A *378:A1 4.6314e-06
+4 *444:A *498:CI 0
+5 *444:A *596:A 6.38328e-07
+6 *444:A *297:65 1.21774e-06
+*RES
+1 *443:ZN *444:A 12.8571 
+*END
+
+*D_NET *61 4.63518e-05
+*CONN
+*I *446:A I *D INV_X1
+*I *445:ZN O *D NAND2_X1
+*CAP
+1 *446:A 1.7559e-05
+2 *445:ZN 1.7559e-05
+3 *446:A *319:A1 4.6837e-06
+4 *446:A *445:A1 2.39679e-06
+5 *446:A *496:B 2.83077e-06
+6 *446:A *292:76 1.3225e-06
+*RES
+1 *445:ZN *446:A 12.1786 
+*END
+
+*D_NET *62 8.90516e-05
+*CONN
+*I *448:A I *D INV_X1
+*I *447:ZN O *D NAND2_X1
+*CAP
+1 *448:A 4.10104e-05
+2 *447:ZN 4.10104e-05
+3 *448:A *84:10 7.03073e-06
+4 *448:A *85:8 0
+*RES
+1 *447:ZN *448:A 14.25 
+*END
+
+*D_NET *63 9.6084e-05
+*CONN
+*I *450:A I *D INV_X1
+*I *449:ZN O *D NAND2_X1
+*CAP
+1 *450:A 4.52315e-05
+2 *449:ZN 4.52315e-05
+3 *450:A *363:A1 3.22421e-06
+4 *450:A *409:A1 2.39679e-06
+5 *450:A *297:26 0
+*RES
+1 *449:ZN *450:A 14.8929 
+*END
+
+*D_NET *64 0.000159846
+*CONN
+*I *452:A I *D INV_X1
+*I *451:ZN O *D NAND2_X1
+*CAP
+1 *452:A 6.36763e-05
+2 *451:ZN 6.36763e-05
+3 *452:A *470:A 0
+4 *452:A *470:CI 1.39256e-05
+5 *452:A *509:B 0
+6 *452:A *309:49 0
+7 *452:A *309:57 1.85676e-05
+*RES
+1 *451:ZN *452:A 27.5714 
+*END
+
+*D_NET *65 6.45435e-05
+*CONN
+*I *454:A I *D INV_X1
+*I *453:ZN O *D NAND2_X1
+*CAP
+1 *454:A 2.6014e-05
+2 *453:ZN 2.6014e-05
+3 *454:A *453:A1 4.32151e-06
+4 *454:A *475:B 0
+5 *454:A *293:27 8.19405e-06
+*RES
+1 *453:ZN *454:A 13.1071 
+*END
+
+*D_NET *66 3.01606e-05
+*CONN
+*I *456:A I *D INV_X4
+*I *455:ZN O *D NAND2_X4
+*CAP
+1 *456:A 1.50803e-05
+2 *455:ZN 1.50803e-05
+*RES
+1 *455:ZN *456:A 11.6071 
+*END
+
+*D_NET *69 0.000218553
+*CONN
+*I *316:A I *D INV_X1
+*I *315:ZN O *D NAND2_X1
+*CAP
+1 *316:A 6.1661e-05
+2 *315:ZN 6.1661e-05
+3 *316:A *485:A 3.96215e-05
+4 *316:A *485:B 0
+5 *316:A *217:14 5.56098e-05
+6 *316:A *297:65 0
+*RES
+1 *315:ZN *316:A 18.25 
+*END
+
+*D_NET *72 0.000144745
+*CONN
+*I *320:A I *D INV_X1
+*I *319:ZN O *D NAND2_X1
+*CAP
+1 *320:A 7.04581e-05
+2 *319:ZN 7.04581e-05
+3 *320:A *387:A1 0
+4 *320:A *502:B 0
+5 *320:A *299:28 2.39679e-06
+6 *388:A *320:A 1.43238e-06
+*RES
+1 *319:ZN *320:A 17.2143 
+*END
+
+*D_NET *75 4.36601e-05
+*CONN
+*I *324:A I *D INV_X1
+*I *323:ZN O *D NAND2_X1
+*CAP
+1 *324:A 1.60548e-05
+2 *323:ZN 1.60548e-05
+3 *324:A *323:A1 2.75346e-06
+4 *324:A *337:A2 8.79703e-06
+5 *324:A *86:20 0
+*RES
+1 *323:ZN *324:A 12.1786 
+*END
+
+*D_NET *77 9.34116e-05
+*CONN
+*I *327:A I *D INV_X1
+*I *326:ZN O *D NAND2_X1
+*CAP
+1 *327:A 4.11894e-05
+2 *326:ZN 4.11894e-05
+3 *327:A *326:A1 3.19164e-07
+4 *327:A *493:B 7.16188e-07
+5 *327:A *499:B 9.99751e-06
+*RES
+1 *326:ZN *327:A 14.7143 
+*END
+
+*D_NET *79 6.9321e-05
+*CONN
+*I *330:A I *D INV_X1
+*I *329:ZN O *D NAND2_X1
+*CAP
+1 *330:A 2.25001e-05
+2 *329:ZN 2.25001e-05
+3 *330:A *405:A2 1.87369e-06
+4 *330:A *491:A 3.4829e-06
+5 *330:A *491:CI 1.62108e-05
+6 *330:A *298:42 2.75346e-06
+*RES
+1 *329:ZN *330:A 23.0357 
+*END
+
+*D_NET *29 0.000702122
+*CONN
+*P a[0] I
+*I *382:A I *D BUF_X4
+*CAP
+1 a[0] 0.000329175
+2 *382:A 0
+3 *29:15 0.000329175
+4 *29:15 *81:12 4.37715e-05
+*RES
+1 a[0] *29:15 48.6175 
+2 *29:15 *382:A 5 
+*END
+
+*D_NET *21 0.000279247
+*CONN
+*P a[1] I
+*I *367:A I *D BUF_X8
+*CAP
+1 a[1] 0.000139624
+2 *367:A 0.000139624
+*RES
+1 a[1] *367:A 33.0093 
+*END
+
+*D_NET *15 0.00063887
+*CONN
+*P a[2] I
+*I *356:A I *D BUF_X1
+*CAP
+1 a[2] 0.000258045
+2 *356:A 0.000258045
+3 *356:A product[5] 0
+4 *356:A *318:A 8.23332e-06
+5 *356:A *477:CI 7.72537e-06
+6 *356:A *510:A 7.66905e-06
+7 *356:A *93:8 9.29568e-05
+8 *356:A *309:57 0
+9 *356:A *309:59 0
+10 *355:A *356:A 6.19568e-06
+*RES
+1 a[2] *356:A 47.8804 
+*END
+
+*D_NET *12 0.000130075
+*CONN
+*P a[3] I
+*I *351:A I *D BUF_X1
+*CAP
+1 a[3] 6.42836e-05
+2 *351:A 6.42836e-05
+3 *351:A product[10] 0
+4 *351:A product[9] 0
+5 *346:A *351:A 1.50833e-06
+*RES
+1 a[3] *351:A 24.4379 
+*END
+
+*D_NET *9 0.000296567
+*CONN
+*P a[4] I
+*I *346:A I *D BUF_X1
+*CAP
+1 a[4] 0.000142584
+2 *346:A 0.000142584
+3 *346:A product[10] 9.89166e-06
+4 *346:A *351:A 1.50833e-06
+5 *346:A *500:A 0
+*RES
+1 a[4] *346:A 27.0379 
+*END
+
+*D_NET *8 0.000335851
+*CONN
+*P a[5] I
+*I *345:A I *D BUF_X1
+*CAP
+1 a[5] 0.000164909
+2 *345:A 0.000164909
+3 *345:A product[12] 6.03337e-06
+*RES
+1 a[5] *345:A 29.3593 
+*END
+
+*D_NET *2 0.000368629
+*CONN
+*P a[6] I
+*I *334:A I *D BUF_X1
+*CAP
+1 a[6] 0.000183713
+2 *334:A 0.000183713
+3 *334:A *331:A 1.20208e-06
+*RES
+1 a[6] *334:A 35.9179 
+*END
+
+*D_NET *80 0.000353684
+*CONN
+*P a[7] I
+*I *331:A I *D BUF_X1
+*CAP
+1 a[7] 0.000167968
+2 *331:A 0.000167968
+3 *331:A *87:8 1.65458e-05
+4 *334:A *331:A 1.20208e-06
+*RES
+1 a[7] *331:A 35.3107 
+*END
+
+*D_NET *78 0.000443184
+*CONN
+*P b[0] I
+*I *328:A I *D BUF_X32
+*CAP
+1 b[0] 0.000221592
+2 *328:A 0.000221592
+*RES
+1 b[0] *328:A 42.4021 
+*END
+
+*D_NET *76 0.000383968
+*CONN
+*P b[1] I
+*I *325:A I *D BUF_X8
+*CAP
+1 b[1] 0.000191984
+2 *325:A 0.000191984
+*RES
+1 b[1] *325:A 39.0093 
+*END
+
+*D_NET *74 0.000215676
+*CONN
+*P b[2] I
+*I *322:A I *D BUF_X1
+*CAP
+1 b[2] 0.000107838
+2 *322:A 0.000107838
+*RES
+1 b[2] *322:A 28.4893 
+*END
+
+*D_NET *73 0.000457797
+*CONN
+*P b[3] I
+*I *321:A I *D BUF_X1
+*CAP
+1 b[3] 0.000228898
+2 *321:A 0.000228898
+*RES
+1 b[3] *321:A 28.4607 
+*END
+
+*D_NET *71 0.000456507
+*CONN
+*P b[4] I
+*I *318:A I *D BUF_X1
+*CAP
+1 b[4] 0.000224137
+2 *318:A 0.000224137
+3 *318:A product[4] 0
+4 *356:A *318:A 8.23332e-06
+*RES
+1 b[4] *318:A 27.5175 
+*END
+
+*D_NET *70 0.000610247
+*CONN
+*P b[5] I
+*I *317:A I *D BUF_X1
+*CAP
+1 b[5] 0.000275001
+2 *317:A 0.000275001
+3 *317:A product[5] 0
+4 *317:A product[6] 0
+5 *317:A *484:A 0
+6 *317:A *484:B 1.02849e-05
+7 *317:A *511:B 1.15841e-05
+8 *317:A *309:80 3.83757e-05
+*RES
+1 b[5] *317:A 49.2732 
+*END
+
+*D_NET *68 0.000289177
+*CONN
+*P b[6] I
+*I *314:A I *D BUF_X1
+*CAP
+1 b[6] 0.000144589
+2 *314:A 0.000144589
+3 *314:A product[7] 0
+4 *314:A *498:A 0
+*RES
+1 b[6] *314:A 27.0021 
+*END
+
+*D_NET *67 0.000306561
+*CONN
+*P b[7] I
+*I *313:A I *D BUF_X1
+*CAP
+1 b[7] 0.000148335
+2 *313:A 0.000148335
+3 *313:A product[8] 9.89166e-06
+4 *313:A product[9] 0
+*RES
+1 b[7] *313:A 27.5379 
+*END
+
+*D_NET *97 0.000130891
+*CONN
+*I *505:A I *D HA_X1
+*I *366:ZN O *D INV_X2
+*CAP
+1 *505:A 5.88549e-05
+2 *366:ZN 5.88549e-05
+3 *505:A *457:CI 1.31814e-05
+4 *505:A *309:12 0
+5 *82:10 *505:A 0
+*RES
+1 *366:ZN *505:A 27.0357 
+*END
+
+*D_NET *98 0.00014378
+*CONN
+*I *505:B I *D HA_X1
+*I *456:ZN O *D INV_X4
+*CAP
+1 *505:B 4.95782e-05
+2 *456:ZN 4.95782e-05
+3 *505:B *457:CI 4.46237e-05
+4 *422:A *505:B 0
+5 *89:13 *505:B 0
+*RES
+1 *456:ZN *505:B 26.0357 
+*END
+
+*D_NET *99 0.00010645
+*CONN
+*I *457:A I *D FA_X1
+*I *422:ZN O *D INV_X1
+*CAP
+1 *457:A 2.45595e-05
+2 *422:ZN 2.45595e-05
+3 *457:A *457:B 2.80727e-05
+4 *374:A1 *457:A 0
+5 *594:A *457:A 1.18589e-06
+6 *90:18 *457:A 2.80727e-05
+*RES
+1 *422:ZN *457:A 13.75 
+*END
+
+*D_NET *100 9.09884e-05
+*CONN
+*I *457:B I *D FA_X1
+*I *375:ZN O *D INV_X1
+*CAP
+1 *457:B 2.9381e-05
+2 *375:ZN 2.9381e-05
+3 *374:A1 *457:B 3.51536e-06
+4 *422:A *457:B 6.38328e-07
+5 *457:A *457:B 2.80727e-05
+*RES
+1 *375:ZN *457:B 13.6786 
+*END
+
+*D_NET *101 0.000324152
+*CONN
+*I *457:CI I *D FA_X1
+*I *505:CO O *D HA_X1
+*CAP
+1 *457:CI 0.00012946
+2 *505:CO 0.00012946
+3 *374:A1 *457:CI 0
+4 *422:A *457:CI 0
+5 *455:A1 *457:CI 7.4277e-06
+6 *505:A *457:CI 1.31814e-05
+7 *505:B *457:CI 4.46237e-05
+8 *89:13 *457:CI 0
+*RES
+1 *505:CO *457:CI 34.7857 
+*END
+
+*D_NET *102 0.000149283
+*CONN
+*I *458:A I *D FA_X1
+*I *364:ZN O *D INV_X1
+*CAP
+1 *458:A 7.08977e-05
+2 *364:ZN 7.08977e-05
+3 *374:A1 *458:A 3.65322e-06
+4 *83:24 *458:A 3.83453e-06
+*RES
+1 *364:ZN *458:A 17.5714 
+*END
+
+*D_NET *103 0.000188728
+*CONN
+*I *458:B I *D FA_X1
+*I *373:ZN O *D INV_X1
+*CAP
+1 *458:B 9.4364e-05
+2 *373:ZN 9.4364e-05
+3 *458:B *459:B 0
+4 *458:B *459:CI 0
+*RES
+1 *373:ZN *458:B 30.4286 
+*END
+
+*D_NET *104 0.000167892
+*CONN
+*I *458:CI I *D FA_X1
+*I *457:CO O *D FA_X1
+*CAP
+1 *458:CI 8.39462e-05
+2 *457:CO 8.39462e-05
+3 *374:A1 *458:CI 0
+*RES
+1 *457:CO *458:CI 18.1071 
+*END
+
+*D_NET *105 0.000149509
+*CONN
+*I *459:A I *D FA_X1
+*I *362:ZN O *D INV_X1
+*CAP
+1 *459:A 5.58909e-05
+2 *362:ZN 5.58909e-05
+3 *459:A *363:A2 0
+4 *459:A *459:B 7.05798e-06
+5 *459:A *459:CI 1.42425e-05
+6 *459:A *464:B 0
+7 *459:A *128:12 1.06727e-05
+8 *372:A1 *459:A 5.75407e-06
+*RES
+1 *362:ZN *459:A 26.7143 
+*END
+
+*D_NET *106 0.000324283
+*CONN
+*I *459:B I *D FA_X1
+*I *418:ZN O *D INV_X1
+*CAP
+1 *459:B 0.000128762
+2 *418:ZN 0.000128762
+3 *459:B *363:A2 0
+4 *459:B *372:A2 0
+5 *459:B *459:CI 3.93745e-05
+6 *459:B *460:A 7.66675e-07
+7 *459:B *460:CI 6.56924e-06
+8 *459:B *128:12 6.2777e-06
+9 *459:B *311:10 0
+10 *372:A1 *459:B 0
+11 *417:A1 *459:B 6.71316e-06
+12 *458:B *459:B 0
+13 *459:A *459:B 7.05798e-06
+*RES
+1 *418:ZN *459:B 34.9286 
+*END
+
+*D_NET *107 0.000162954
+*CONN
+*I *459:CI I *D FA_X1
+*I *458:CO O *D FA_X1
+*CAP
+1 *459:CI 5.3777e-05
+2 *458:CO 5.3777e-05
+3 *459:CI *128:12 1.78252e-06
+4 *372:A1 *459:CI 0
+5 *458:B *459:CI 0
+6 *459:A *459:CI 1.42425e-05
+7 *459:B *459:CI 3.93745e-05
+*RES
+1 *458:CO *459:CI 26.4286 
+*END
+
+*D_NET *108 0.000155695
+*CONN
+*I *460:A I *D FA_X1
+*I *424:ZN O *D INV_X1
+*CAP
+1 *460:A 4.88427e-05
+2 *424:ZN 4.88427e-05
+3 *460:A *460:B 3.30047e-06
+4 *460:A *460:CI 1.55645e-05
+5 *460:A *311:10 0
+6 *417:A1 *460:A 3.83783e-05
+7 *459:B *460:A 7.66675e-07
+*RES
+1 *424:ZN *460:A 26.0357 
+*END
+
+*D_NET *109 0.000175004
+*CONN
+*I *460:B I *D FA_X1
+*I *371:ZN O *D INV_X1
+*CAP
+1 *460:B 8.32962e-05
+2 *371:ZN 8.32962e-05
+3 *417:A1 *460:B 5.11118e-06
+4 *460:A *460:B 3.30047e-06
+*RES
+1 *371:ZN *460:B 18.8214 
+*END
+
+*D_NET *110 0.000196383
+*CONN
+*I *460:CI I *D FA_X1
+*I *459:CO O *D FA_X1
+*CAP
+1 *460:CI 7.82338e-05
+2 *459:CO 7.82338e-05
+3 *460:CI *128:12 1.77822e-05
+4 *459:B *460:CI 6.56924e-06
+5 *460:A *460:CI 1.55645e-05
+6 *91:19 *460:CI 0
+*RES
+1 *459:CO *460:CI 29.0714 
+*END
+
+*D_NET *111 0.000211602
+*CONN
+*I *461:A I *D FA_X1
+*I *360:ZN O *D INV_X1
+*CAP
+1 *461:A 5.77211e-05
+2 *360:ZN 5.77211e-05
+3 *461:A *461:B 3.81253e-05
+4 *461:A *461:CI 5.10397e-05
+5 *461:A *462:CI 6.99525e-06
+6 *461:A *311:16 0
+*RES
+1 *360:ZN *461:A 29.75 
+*END
+
+*D_NET *112 0.000283961
+*CONN
+*I *461:B I *D FA_X1
+*I *369:ZN O *D INV_X1
+*CAP
+1 *461:B 0.000118013
+2 *369:ZN 0.000118013
+3 *461:B *311:16 5.16528e-06
+4 *461:B *311:18 4.64381e-06
+5 *370:A1 *461:B 0
+6 *461:A *461:B 3.81253e-05
+*RES
+1 *369:ZN *461:B 33.5714 
+*END
+
+*D_NET *113 0.000189093
+*CONN
+*I *461:CI I *D FA_X1
+*I *460:CO O *D FA_X1
+*CAP
+1 *461:CI 6.90264e-05
+2 *460:CO 6.90264e-05
+3 *461:A *461:CI 5.10397e-05
+4 *91:19 *461:CI 0
+*RES
+1 *460:CO *461:CI 29.0714 
+*END
+
+*D_NET *114 0.000191856
+*CONN
+*I *462:A I *D FA_X1
+*I *358:ZN O *D INV_X1
+*CAP
+1 *462:A 7.21436e-05
+2 *358:ZN 7.21436e-05
+3 *462:A *462:CI 4.11266e-05
+4 *462:A *308:23 0
+5 *368:A1 *462:A 0
+6 *419:A1 *462:A 0
+7 *420:A *462:A 6.44217e-06
+*RES
+1 *358:ZN *462:A 28.9286 
+*END
+
+*D_NET *115 6.63765e-05
+*CONN
+*I *462:B I *D FA_X1
+*I *420:ZN O *D INV_X1
+*CAP
+1 *462:B 2.0349e-05
+2 *420:ZN 2.0349e-05
+3 *462:B *467:B 0
+4 *420:A *462:B 2.56784e-05
+*RES
+1 *420:ZN *462:B 12.5 
+*END
+
+*D_NET *116 0.000287812
+*CONN
+*I *462:CI I *D FA_X1
+*I *461:CO O *D FA_X1
+*CAP
+1 *462:CI 0.000119845
+2 *461:CO 0.000119845
+3 *368:A1 *462:CI 0
+4 *419:A1 *462:CI 0
+5 *461:A *462:CI 6.99525e-06
+6 *462:A *462:CI 4.11266e-05
+7 *91:19 *462:CI 0
+*RES
+1 *461:CO *462:CI 34.5 
+*END
+
+*D_NET *117 7.20083e-05
+*CONN
+*I *506:A I *D HA_X1
+*I *426:ZN O *D INV_X1
+*CAP
+1 *506:A 2.49168e-05
+2 *426:ZN 2.49168e-05
+3 *506:A *506:B 7.98113e-06
+4 *506:A *307:10 0
+5 *506:A *308:42 1.41936e-05
+*RES
+1 *426:ZN *506:A 13.2857 
+*END
+
+*D_NET *118 0.000198275
+*CONN
+*I *506:B I *D HA_X1
+*I *462:CO O *D FA_X1
+*CAP
+1 *506:B 7.41374e-05
+2 *462:CO 7.41374e-05
+3 *506:B *468:B 1.86288e-06
+4 *506:B *307:10 9.86452e-06
+5 *506:B *308:23 2.25658e-05
+6 *506:B *308:42 0
+7 *420:A *506:B 0
+8 *506:A *506:B 7.98113e-06
+9 *603:A *506:B 7.72537e-06
+*RES
+1 *462:CO *506:B 18.9286 
+*END
+
+*D_NET *119 0.000116425
+*CONN
+*I *507:A I *D HA_X1
+*I *392:ZN O *D INV_X1
+*CAP
+1 *507:A 4.85486e-05
+2 *392:ZN 4.85486e-05
+3 *507:A *427:A1 6.88146e-06
+4 *507:A *309:26 5.8848e-06
+5 *507:A *309:49 6.56185e-06
+*RES
+1 *392:ZN *507:A 15.3571 
+*END
+
+*D_NET *120 0.000391993
+*CONN
+*I *507:B I *D HA_X1
+*I *457:S O *D FA_X1
+*CAP
+1 *507:B 0.000163397
+2 *457:S 0.000163397
+3 *507:B *463:B 5.47462e-05
+4 *507:B *579:A 1.04526e-05
+5 *507:B *298:18 0
+6 *374:A1 *507:B 0
+7 *83:24 *507:B 0
+*RES
+1 *457:S *507:B 37.6429 
+*END
+
+*D_NET *121 0.000186843
+*CONN
+*I *463:A I *D FA_X1
+*I *428:ZN O *D INV_X1
+*CAP
+1 *463:A 7.93837e-05
+2 *428:ZN 7.93837e-05
+3 *463:A *463:B 2.80752e-05
+4 *463:A *463:CI 0
+5 *463:A *283:14 0
+*RES
+1 *428:ZN *463:A 28.0714 
+*END
+
+*D_NET *122 0.000644365
+*CONN
+*I *463:B I *D FA_X1
+*I *458:S O *D FA_X1
+*CAP
+1 *463:B 0.000256569
+2 *458:S 0.000256569
+3 *463:B *463:CI 1.24611e-05
+4 *463:B *579:A 2.22714e-05
+5 *463:B *283:14 1.36724e-05
+6 *427:A2 *463:B 0
+7 *463:A *463:B 2.80752e-05
+8 *507:B *463:B 5.47462e-05
+*RES
+1 *458:S *463:B 49.0357 
+*END
+
+*D_NET *123 0.000200901
+*CONN
+*I *463:CI I *D FA_X1
+*I *507:CO O *D HA_X1
+*CAP
+1 *463:CI 8.56233e-05
+2 *507:CO 8.56233e-05
+3 *463:CI *427:A1 7.16193e-06
+4 *463:CI *283:14 3.94211e-06
+5 *463:CI *309:49 0
+6 *428:A *463:CI 6.0887e-06
+7 *463:A *463:CI 0
+8 *463:B *463:CI 1.24611e-05
+*RES
+1 *507:CO *463:CI 19.7143 
+*END
+
+*D_NET *124 0.000225311
+*CONN
+*I *464:A I *D FA_X1
+*I *410:ZN O *D INV_X1
+*CAP
+1 *464:A 8.07261e-05
+2 *410:ZN 8.07261e-05
+3 *464:A *464:B 3.35179e-05
+4 *464:A *464:CI 2.77244e-05
+5 *464:A *465:CI 2.61627e-06
+6 *91:19 *464:A 0
+*RES
+1 *410:ZN *464:A 29.75 
+*END
+
+*D_NET *125 0.000625495
+*CONN
+*I *464:B I *D FA_X1
+*I *459:S O *D FA_X1
+*CAP
+1 *464:B 0.000242331
+2 *459:S 0.000242331
+3 *464:B *363:A2 4.05884e-05
+4 *464:B *409:A2 2.08098e-06
+5 *464:B *464:CI 3.82833e-06
+6 *464:B *465:CI 0
+7 *464:B *297:26 2.22337e-05
+8 *464:B *298:18 1.13406e-05
+9 *362:A *464:B 0
+10 *372:A1 *464:B 0
+11 *410:A *464:B 8.1183e-06
+12 *459:A *464:B 0
+13 *464:A *464:B 3.35179e-05
+14 *91:19 *464:B 1.91256e-05
+*RES
+1 *459:S *464:B 49.25 
+*END
+
+*D_NET *126 0.000228273
+*CONN
+*I *464:CI I *D FA_X1
+*I *463:CO O *D FA_X1
+*CAP
+1 *464:CI 7.48797e-05
+2 *463:CO 7.48797e-05
+3 *464:CI *298:18 7.87454e-06
+4 *464:CI *309:49 3.90865e-05
+5 *464:A *464:CI 2.77244e-05
+6 *464:B *464:CI 3.82833e-06
+*RES
+1 *463:CO *464:CI 28.4643 
+*END
+
+*D_NET *127 0.000278431
+*CONN
+*I *465:A I *D FA_X1
+*I *450:ZN O *D INV_X1
+*CAP
+1 *465:A 4.6162e-05
+2 *450:ZN 4.6162e-05
+3 *465:A *465:CI 9.3625e-05
+4 *465:A *128:12 2.7349e-05
+5 *465:A *297:26 6.40668e-06
+6 *410:A *465:A 2.03632e-05
+7 *83:24 *465:A 3.83628e-05
+*RES
+1 *450:ZN *465:A 28.75 
+*END
+
+*D_NET *128 0.000734883
+*CONN
+*I *465:B I *D FA_X1
+*I *460:S O *D FA_X1
+*CAP
+1 *465:B 0
+2 *460:S 0.00029957
+3 *128:12 0.00029957
+4 *128:12 *363:A1 0
+5 *128:12 *297:26 4.79525e-05
+6 *459:A *128:12 1.06727e-05
+7 *459:B *128:12 6.2777e-06
+8 *459:CI *128:12 1.78252e-06
+9 *460:CI *128:12 1.77822e-05
+10 *465:A *128:12 2.7349e-05
+11 *83:24 *128:12 2.39261e-05
+12 *91:19 *128:12 0
+*RES
+1 *460:S *128:12 48.1786 
+2 *128:12 *465:B 5 
+*END
+
+*D_NET *129 0.000312172
+*CONN
+*I *465:CI I *D FA_X1
+*I *464:CO O *D FA_X1
+*CAP
+1 *465:CI 0.000100827
+2 *464:CO 0.000100827
+3 *465:CI *297:26 0
+4 *410:A *465:CI 7.18184e-06
+5 *464:A *465:CI 2.61627e-06
+6 *464:B *465:CI 0
+7 *465:A *465:CI 9.3625e-05
+8 *83:24 *465:CI 7.09501e-06
+*RES
+1 *464:CO *465:CI 31.3929 
+*END
+
+*D_NET *130 0.000174084
+*CONN
+*I *466:A I *D FA_X1
+*I *384:ZN O *D INV_X1
+*CAP
+1 *466:A 6.95069e-05
+2 *384:ZN 6.95069e-05
+3 *466:A *466:B 2.56759e-05
+4 *466:A *295:30 7.62806e-06
+5 *417:A1 *466:A 1.76665e-06
+*RES
+1 *384:ZN *466:A 18.0714 
+*END
+
+*D_NET *131 0.000372472
+*CONN
+*I *466:B I *D FA_X1
+*I *461:S O *D FA_X1
+*CAP
+1 *466:B 0.000166646
+2 *461:S 0.000166646
+3 *466:B *423:A2 6.48216e-07
+4 *466:B *295:30 3.53945e-06
+5 *466:B *307:45 2.90112e-06
+6 *370:A1 *466:B 0
+7 *384:A *466:B 6.14187e-06
+8 *417:A1 *466:B 0
+9 *424:A *466:B 2.73569e-07
+10 *466:A *466:B 2.56759e-05
+*RES
+1 *461:S *466:B 27.5714 
+*END
+
+*D_NET *132 0.000432658
+*CONN
+*I *466:CI I *D FA_X1
+*I *465:CO O *D FA_X1
+*CAP
+1 *466:CI 0.00020721
+2 *465:CO 0.00020721
+3 *466:CI *449:A1 0
+4 *466:CI *472:B 1.82377e-05
+5 *466:CI *307:60 0
+*RES
+1 *465:CO *466:CI 41.9643 
+*END
+
+*D_NET *133 0.000187203
+*CONN
+*I *467:A I *D FA_X1
+*I *430:ZN O *D INV_X1
+*CAP
+1 *467:A 5.65575e-05
+2 *430:ZN 5.65575e-05
+3 *467:A *467:CI 1.04526e-05
+4 *467:A *157:10 8.1183e-06
+5 *467:A *294:50 1.5896e-05
+6 *430:A *467:A 3.96215e-05
+7 *92:17 *467:A 0
+*RES
+1 *430:ZN *467:A 27.3929 
+*END
+
+*D_NET *134 0.000574488
+*CONN
+*I *467:B I *D FA_X1
+*I *462:S O *D FA_X1
+*CAP
+1 *467:B 0.000218914
+2 *462:S 0.000218914
+3 *467:B *359:A1 2.02052e-05
+4 *467:B *467:CI 1.96044e-05
+5 *467:B *294:50 1.8107e-05
+6 *467:B *308:42 1.8578e-05
+7 *467:B *308:55 8.41155e-06
+8 *360:A *467:B 0
+9 *420:A *467:B 0
+10 *462:B *467:B 0
+11 *86:20 *467:B 5.17536e-05
+12 *91:19 *467:B 0
+*RES
+1 *462:S *467:B 46.3572 
+*END
+
+*D_NET *135 0.000425335
+*CONN
+*I *467:CI I *D FA_X1
+*I *466:CO O *D FA_X1
+*CAP
+1 *467:CI 9.3529e-05
+2 *466:CO 9.3529e-05
+3 *467:CI *474:B 2.52965e-06
+4 *467:CI *157:10 0.000184592
+5 *467:CI *294:50 2.01368e-05
+6 *467:CI *295:30 9.62051e-07
+7 *467:A *467:CI 1.04526e-05
+8 *467:B *467:CI 1.96044e-05
+*RES
+1 *466:CO *467:CI 33.8929 
+*END
+
+*D_NET *136 0.000221238
+*CONN
+*I *468:A I *D FA_X1
+*I *390:ZN O *D INV_X1
+*CAP
+1 *468:A 9.27721e-05
+2 *390:ZN 9.27721e-05
+3 *468:A *468:CI 0
+4 *468:A *469:B 6.44574e-06
+5 *468:A *307:12 1.46216e-05
+6 *468:A *307:30 1.46266e-05
+*RES
+1 *390:ZN *468:A 30.2857 
+*END
+
+*D_NET *137 0.00029767
+*CONN
+*I *468:B I *D FA_X1
+*I *506:S O *D HA_X1
+*CAP
+1 *468:B 0.000115445
+2 *506:S 0.000115445
+3 *468:B *469:B 1.35468e-05
+4 *468:B *293:10 0
+5 *468:B *293:21 1.16447e-05
+6 *468:B *307:10 3.90865e-05
+7 *390:A *468:B 6.38328e-07
+8 *506:B *468:B 1.86288e-06
+*RES
+1 *506:S *468:B 23.6429 
+*END
+
+*D_NET *138 0.000217287
+*CONN
+*I *468:CI I *D FA_X1
+*I *467:CO O *D FA_X1
+*CAP
+1 *468:CI 8.49553e-05
+2 *467:CO 8.49553e-05
+3 *468:CI *469:A 3.97538e-05
+4 *468:CI *157:10 7.62294e-06
+5 *468:A *468:CI 0
+*RES
+1 *467:CO *468:CI 30.4286 
+*END
+
+*D_NET *139 0.0002735
+*CONN
+*I *469:A I *D FA_X1
+*I *412:ZN O *D INV_X1
+*CAP
+1 *469:A 9.8606e-05
+2 *412:ZN 9.8606e-05
+3 *469:A *469:B 2.80752e-05
+4 *469:A *293:21 0
+5 *468:CI *469:A 3.97538e-05
+6 *92:17 *469:A 8.45891e-06
+*RES
+1 *412:ZN *469:A 32.1429 
+*END
+
+*D_NET *140 0.000286794
+*CONN
+*I *469:B I *D FA_X1
+*I *506:CO O *D HA_X1
+*CAP
+1 *469:B 0.000112634
+2 *506:CO 0.000112634
+3 *469:B *293:21 0
+4 *469:B *307:10 1.34578e-05
+5 *468:A *469:B 6.44574e-06
+6 *468:B *469:B 1.35468e-05
+7 *469:A *469:B 2.80752e-05
+*RES
+1 *506:CO *469:B 22.75 
+*END
+
+*D_NET *141 8.62919e-05
+*CONN
+*I *469:CI I *D FA_X1
+*I *468:CO O *D FA_X1
+*CAP
+1 *469:CI 3.80325e-05
+2 *468:CO 3.80325e-05
+3 *469:CI *292:38 5.74951e-06
+4 *469:CI *293:21 4.47741e-06
+*RES
+1 *468:CO *469:CI 14.1786 
+*END
+
+*D_NET *142 8.34788e-05
+*CONN
+*I *508:A I *D HA_X1
+*I *452:ZN O *D INV_X1
+*CAP
+1 *508:A 3.84585e-05
+2 *452:ZN 3.84585e-05
+3 *508:A *509:B 6.56185e-06
+*RES
+1 *452:ZN *508:A 14.3214 
+*END
+
+*D_NET *143 0.000279042
+*CONN
+*I *508:B I *D HA_X1
+*I *463:S O *D FA_X1
+*CAP
+1 *508:B 0.000138104
+2 *463:S 0.000138104
+3 *508:B *509:B 2.83434e-06
+*RES
+1 *463:S *508:B 23.6786 
+*END
+
+*D_NET *144 0.000147471
+*CONN
+*I *470:A I *D FA_X1
+*I *414:ZN O *D INV_X1
+*CAP
+1 *470:A 6.23848e-05
+2 *414:ZN 6.23848e-05
+3 *470:A *298:18 0
+4 *470:A *309:49 2.2701e-05
+5 *452:A *470:A 0
+*RES
+1 *414:ZN *470:A 16.9643 
+*END
+
+*D_NET *145 0.000237787
+*CONN
+*I *470:B I *D FA_X1
+*I *464:S O *D FA_X1
+*CAP
+1 *470:B 7.45522e-05
+2 *464:S 7.45522e-05
+3 *470:B *298:18 4.43412e-05
+4 *470:B *309:49 4.43412e-05
+*RES
+1 *464:S *470:B 20.9286 
+*END
+
+*D_NET *146 0.000438506
+*CONN
+*I *470:CI I *D FA_X1
+*I *508:CO O *D HA_X1
+*CAP
+1 *470:CI 0.000140658
+2 *508:CO 0.000140658
+3 *470:CI *509:B 2.68094e-05
+4 *470:CI *580:A 0.000107887
+5 *470:CI *309:49 8.56789e-06
+6 *452:A *470:CI 1.39256e-05
+7 *92:17 *470:CI 0
+*RES
+1 *508:CO *470:CI 38.5714 
+*END
+
+*D_NET *147 0.000339359
+*CONN
+*I *471:A I *D FA_X1
+*I *386:ZN O *D INV_X1
+*CAP
+1 *471:A 6.85217e-05
+2 *386:ZN 6.85217e-05
+3 *471:A *478:B 0
+4 *471:A *171:10 2.46049e-05
+5 *83:24 *471:A 3.34038e-05
+6 *92:17 *471:A 0.000144307
+*RES
+1 *386:ZN *471:A 30.9643 
+*END
+
+*D_NET *148 0.000222024
+*CONN
+*I *471:B I *D FA_X1
+*I *465:S O *D FA_X1
+*CAP
+1 *471:B 0.000109095
+2 *465:S 0.000109095
+3 *471:B *471:CI 3.83453e-06
+4 *471:B *298:18 0
+5 *83:24 *471:B 0
+*RES
+1 *465:S *471:B 21.1429 
+*END
+
+*D_NET *149 6.60547e-05
+*CONN
+*I *471:CI I *D FA_X1
+*I *470:CO O *D FA_X1
+*CAP
+1 *471:CI 3.11101e-05
+2 *470:CO 3.11101e-05
+3 *471:CI *298:18 0
+4 *471:B *471:CI 3.83453e-06
+5 *83:24 *471:CI 0
+*RES
+1 *470:CO *471:CI 13.1071 
+*END
+
+*D_NET *150 0.000139763
+*CONN
+*I *472:A I *D FA_X1
+*I *400:ZN O *D INV_X1
+*CAP
+1 *472:A 5.28242e-05
+2 *400:ZN 5.28242e-05
+3 *472:A *296:59 0
+4 *84:16 *472:A 3.41146e-05
+*RES
+1 *400:ZN *472:A 16.2143 
+*END
+
+*D_NET *151 0.000280235
+*CONN
+*I *472:B I *D FA_X1
+*I *466:S O *D FA_X1
+*CAP
+1 *472:B 0.000114495
+2 *466:S 0.000114495
+3 *472:B *296:59 0
+4 *466:CI *472:B 1.82377e-05
+5 *84:16 *472:B 3.3007e-05
+*RES
+1 *466:S *472:B 33.4286 
+*END
+
+*D_NET *152 0.000723276
+*CONN
+*I *472:CI I *D FA_X1
+*I *471:CO O *D FA_X1
+*CAP
+1 *472:CI 0.000140051
+2 *471:CO 0.000140051
+3 *92:17 *472:CI 0.000443174
+*RES
+1 *471:CO *472:CI 43.3214 
+*END
+
+*D_NET *153 0.000195083
+*CONN
+*I *473:A I *D FA_X1
+*I *432:ZN O *D INV_X1
+*CAP
+1 *473:A 6.64157e-05
+2 *432:ZN 6.64157e-05
+3 *473:A *473:B 0
+4 *473:A *473:CI 1.40196e-05
+5 *473:A *295:24 0
+6 *417:A1 *473:A 4.82322e-05
+*RES
+1 *432:ZN *473:A 18.5714 
+*END
+
+*D_NET *154 0.000525686
+*CONN
+*I *473:B I *D FA_X1
+*I *467:S O *D FA_X1
+*CAP
+1 *473:B 0.000170211
+2 *467:S 0.000170211
+3 *473:B *473:CI 5.01543e-08
+4 *473:B *295:24 5.69211e-05
+5 *432:A *473:B 0
+6 *473:A *473:B 0
+7 *85:17 *473:B 0
+8 *86:20 *473:B 4.99246e-05
+9 *92:17 *473:B 7.83673e-05
+*RES
+1 *467:S *473:B 42.5357 
+*END
+
+*D_NET *155 8.4981e-05
+*CONN
+*I *473:CI I *D FA_X1
+*I *472:CO O *D FA_X1
+*CAP
+1 *473:CI 3.5271e-05
+2 *472:CO 3.5271e-05
+3 *473:A *473:CI 1.40196e-05
+4 *473:B *473:CI 5.01543e-08
+5 *85:17 *473:CI 3.69318e-07
+*RES
+1 *472:CO *473:CI 13.8929 
+*END
+
+*D_NET *156 0.000200577
+*CONN
+*I *474:A I *D FA_X1
+*I *434:ZN O *D INV_X1
+*CAP
+1 *474:A 9.47256e-05
+2 *434:ZN 9.47256e-05
+3 *474:A *475:CI 1.11258e-05
+4 *474:A *305:40 0
+*RES
+1 *434:ZN *474:A 30.4286 
+*END
+
+*D_NET *157 0.00089007
+*CONN
+*I *474:B I *D FA_X1
+*I *468:S O *D FA_X1
+*CAP
+1 *474:B 0.000133117
+2 *468:S 0.000158182
+3 *157:10 0.000291299
+4 *474:B *431:A2 5.98709e-05
+5 *474:B *474:CI 1.15841e-05
+6 *474:B *295:24 4.05064e-06
+7 *474:B *295:30 2.91039e-05
+8 *157:10 *307:30 0
+9 *157:10 *307:45 0
+10 *467:A *157:10 8.1183e-06
+11 *467:CI *474:B 2.52965e-06
+12 *467:CI *157:10 0.000184592
+13 *468:CI *157:10 7.62294e-06
+*RES
+1 *468:S *157:10 35.6072 
+2 *157:10 *474:B 21.25 
+*END
+
+*D_NET *158 6.69056e-05
+*CONN
+*I *474:CI I *D FA_X1
+*I *473:CO O *D FA_X1
+*CAP
+1 *474:CI 2.76608e-05
+2 *473:CO 2.76608e-05
+3 *474:CI *295:24 0
+4 *474:B *474:CI 1.15841e-05
+*RES
+1 *473:CO *474:CI 13.1071 
+*END
+
+*D_NET *159 0.000200213
+*CONN
+*I *475:A I *D FA_X1
+*I *454:ZN O *D INV_X1
+*CAP
+1 *475:A 7.603e-05
+2 *454:ZN 7.603e-05
+3 *475:A *475:B 0
+4 *475:A *475:CI 4.11266e-05
+5 *475:A *293:27 7.02617e-06
+*RES
+1 *454:ZN *475:A 29.4286 
+*END
+
+*D_NET *160 0.000196285
+*CONN
+*I *475:B I *D FA_X1
+*I *469:S O *D FA_X1
+*CAP
+1 *475:B 9.81426e-05
+2 *469:S 9.81426e-05
+3 *475:B *453:A1 0
+4 *475:B *293:21 0
+5 *454:A *475:B 0
+6 *475:A *475:B 0
+*RES
+1 *469:S *475:B 19.6071 
+*END
+
+*D_NET *161 0.000373359
+*CONN
+*I *475:CI I *D FA_X1
+*I *474:CO O *D FA_X1
+*CAP
+1 *475:CI 0.000160136
+2 *474:CO 0.000160136
+3 *475:CI *482:B 8.33759e-07
+4 *475:CI *305:31 0
+5 *475:CI *305:40 0
+6 *474:A *475:CI 1.11258e-05
+7 *475:A *475:CI 4.11266e-05
+*RES
+1 *474:CO *475:CI 38.5714 
+*END
+
+*D_NET *162 7.99228e-05
+*CONN
+*I *476:A I *D FA_X1
+*I *353:ZN O *D INV_X1
+*CAP
+1 *476:A 3.34601e-05
+2 *353:ZN 3.34601e-05
+3 *476:A *476:B 5.00979e-06
+4 *476:A *292:52 2.23871e-06
+5 *476:A *293:27 5.75407e-06
+*RES
+1 *353:ZN *476:A 13.75 
+*END
+
+*D_NET *163 0.000263604
+*CONN
+*I *476:B I *D FA_X1
+*I *469:CO O *D FA_X1
+*CAP
+1 *476:B 7.57411e-05
+2 *469:CO 7.57411e-05
+3 *476:B *352:A2 7.72792e-06
+4 *476:B *292:38 2.60404e-05
+5 *476:B *292:52 3.30471e-05
+6 *476:B *293:27 0
+7 *476:B *305:8 3.53463e-05
+8 *353:A *476:B 4.94978e-06
+9 *476:A *476:B 5.00979e-06
+*RES
+1 *469:CO *476:B 20.2857 
+*END
+
+*D_NET *164 0.000178428
+*CONN
+*I *476:CI I *D FA_X1
+*I *475:CO O *D FA_X1
+*CAP
+1 *476:CI 8.69693e-05
+2 *475:CO 8.69693e-05
+3 *476:CI *482:B 3.09682e-06
+4 *476:CI *292:52 1.39294e-06
+5 *476:CI *305:16 0
+*RES
+1 *475:CO *476:CI 29.0714 
+*END
+
+*D_NET *165 0.000104432
+*CONN
+*I *509:A I *D HA_X1
+*I *355:ZN O *D INV_X1
+*CAP
+1 *509:A 4.17507e-05
+2 *355:ZN 4.17507e-05
+3 *509:A *477:CI 9.62051e-07
+4 *509:A *509:B 7.72792e-06
+5 *509:A *309:57 1.22401e-05
+6 *355:A *509:A 0
+*RES
+1 *355:ZN *509:A 14.6786 
+*END
+
+*D_NET *166 0.000611644
+*CONN
+*I *509:B I *D HA_X1
+*I *470:S O *D FA_X1
+*CAP
+1 *509:B 0.000226958
+2 *470:S 0.000226958
+3 *509:B *309:57 0.000113795
+4 *452:A *509:B 0
+5 *470:CI *509:B 2.68094e-05
+6 *508:A *509:B 6.56185e-06
+7 *508:B *509:B 2.83434e-06
+8 *509:A *509:B 7.72792e-06
+*RES
+1 *470:S *509:B 47.5 
+*END
+
+*D_NET *167 0.000173357
+*CONN
+*I *477:A I *D FA_X1
+*I *350:ZN O *D INV_X1
+*CAP
+1 *477:A 6.0607e-05
+2 *350:ZN 6.0607e-05
+3 *477:A *477:B 1.32323e-05
+4 *477:A *309:57 3.89107e-05
+*RES
+1 *350:ZN *477:A 17.3929 
+*END
+
+*D_NET *168 0.000560348
+*CONN
+*I *477:B I *D FA_X1
+*I *471:S O *D FA_X1
+*CAP
+1 *477:B 0.00022138
+2 *471:S 0.00022138
+3 *477:B *309:57 8.41061e-05
+4 *451:A2 *477:B 1.63935e-05
+5 *477:A *477:B 1.32323e-05
+6 *92:17 *477:B 3.85496e-06
+*RES
+1 *471:S *477:B 46.7143 
+*END
+
+*D_NET *169 0.000337341
+*CONN
+*I *477:CI I *D FA_X1
+*I *509:CO O *D HA_X1
+*CAP
+1 *477:CI 0.000141195
+2 *509:CO 0.000141195
+3 *477:CI *349:A1 0
+4 *477:CI *510:A 2.0507e-05
+5 *477:CI *309:57 0
+6 *356:A *477:CI 7.72537e-06
+7 *509:A *477:CI 9.62051e-07
+8 *83:12 *477:CI 2.57557e-05
+9 *93:8 *477:CI 0
+10 *93:10 *477:CI 0
+*RES
+1 *509:CO *477:CI 36.0357 
+*END
+
+*D_NET *170 0.00017823
+*CONN
+*I *478:A I *D FA_X1
+*I *416:ZN O *D INV_X1
+*CAP
+1 *478:A 8.38255e-05
+2 *416:ZN 8.38255e-05
+3 *478:A *478:B 6.56185e-06
+4 *478:A *478:CI 4.0167e-06
+5 *478:A *297:59 0
+6 *599:A *478:A 0
+*RES
+1 *416:ZN *478:A 18.75 
+*END
+
+*D_NET *171 0.000829555
+*CONN
+*I *478:B I *D FA_X1
+*I *472:S O *D FA_X1
+*CAP
+1 *478:B 0.000193575
+2 *472:S 0.0001517
+3 *171:10 0.000345274
+4 *478:B *415:A1 0
+5 *478:B *297:8 0
+6 *478:B *298:29 0
+7 *478:B *303:12 0
+8 *171:10 *385:A2 0
+9 *171:10 *174:12 3.73208e-05
+10 *416:A *478:B 0
+11 *471:A *478:B 0
+12 *471:A *171:10 2.46049e-05
+13 *478:A *478:B 6.56185e-06
+14 *83:12 *478:B 0
+15 *83:24 *478:B 0
+16 *92:17 *171:10 7.05185e-05
+*RES
+1 *472:S *171:10 36.9643 
+2 *171:10 *478:B 23.6786 
+*END
+
+*D_NET *172 0.000351197
+*CONN
+*I *478:CI I *D FA_X1
+*I *477:CO O *D FA_X1
+*CAP
+1 *478:CI 0.000142414
+2 *477:CO 0.000142414
+3 *478:CI *297:59 4.87096e-06
+4 *478:CI *298:29 2.38139e-06
+5 *478:CI *303:12 5.50991e-05
+6 *478:A *478:CI 4.0167e-06
+7 *599:A *478:CI 0
+8 *83:12 *478:CI 0
+*RES
+1 *477:CO *478:CI 35.8929 
+*END
+
+*D_NET *173 0.000136967
+*CONN
+*I *479:A I *D FA_X1
+*I *436:ZN O *D INV_X1
+*CAP
+1 *479:A 6.51268e-05
+2 *436:ZN 6.51268e-05
+3 *479:A *485:B 6.71316e-06
+4 *479:A *297:59 0
+5 *436:A *479:A 0
+*RES
+1 *436:ZN *479:A 16.8929 
+*END
+
+*D_NET *174 0.000639414
+*CONN
+*I *479:B I *D FA_X1
+*I *473:S O *D FA_X1
+*CAP
+1 *479:B 0
+2 *473:S 0.000267045
+3 *174:12 0.000267045
+4 *174:12 *385:A2 6.38747e-05
+5 *174:12 *296:45 0
+6 *174:12 *297:14 0
+7 *174:12 *297:26 0
+8 *174:12 *297:59 0
+9 *174:12 *305:51 4.12911e-06
+10 *436:A *174:12 0
+11 *171:10 *174:12 3.73208e-05
+*RES
+1 *473:S *174:12 46.6072 
+2 *174:12 *479:B 5 
+*END
+
+*D_NET *175 0.000241118
+*CONN
+*I *479:CI I *D FA_X1
+*I *478:CO O *D FA_X1
+*CAP
+1 *479:CI 0.000120559
+2 *478:CO 0.000120559
+3 *479:CI *485:B 0
+4 *479:CI *303:23 0
+5 *479:CI *303:25 0
+*RES
+1 *478:CO *479:CI 32.4643 
+*END
+
+*D_NET *176 9.74708e-05
+*CONN
+*I *480:A I *D FA_X1
+*I *438:ZN O *D INV_X1
+*CAP
+1 *480:A 4.26827e-05
+2 *438:ZN 4.26827e-05
+3 *480:A *295:18 4.47741e-06
+4 *85:17 *480:A 7.62806e-06
+*RES
+1 *438:ZN *480:A 14.6786 
+*END
+
+*D_NET *177 0.00018373
+*CONN
+*I *480:B I *D FA_X1
+*I *474:S O *D FA_X1
+*CAP
+1 *480:B 7.35599e-05
+2 *474:S 7.35599e-05
+3 *480:B *437:A2 7.72537e-06
+4 *480:B *295:18 1.36478e-05
+5 *480:B *295:24 1.52374e-05
+*RES
+1 *474:S *480:B 18.4286 
+*END
+
+*D_NET *178 0.000328973
+*CONN
+*I *480:CI I *D FA_X1
+*I *479:CO O *D FA_X1
+*CAP
+1 *480:CI 0.000164486
+2 *479:CO 0.000164486
+3 *480:CI *303:25 0
+4 *480:CI *303:31 0
+*RES
+1 *479:CO *480:CI 36.5357 
+*END
+
+*D_NET *179 0.000146318
+*CONN
+*I *481:A I *D FA_X1
+*I *381:ZN O *D INV_X1
+*CAP
+1 *481:A 6.71819e-05
+2 *381:ZN 6.71819e-05
+3 *481:A *481:B 0
+4 *481:A *481:CI 4.34907e-06
+5 *481:A *487:B 1.21774e-06
+6 *381:A *481:A 0
+7 *86:20 *481:A 6.38784e-06
+*RES
+1 *381:ZN *481:A 17.3929 
+*END
+
+*D_NET *180 0.000394305
+*CONN
+*I *481:B I *D FA_X1
+*I *475:S O *D FA_X1
+*CAP
+1 *481:B 0.000167329
+2 *475:S 0.000167329
+3 *481:B *380:A2 6.48216e-07
+4 *481:B *481:CI 3.99019e-06
+5 *481:B *487:B 0
+6 *481:B *294:35 0
+7 *481:B *294:48 0
+8 *481:B *303:31 7.12794e-06
+9 *381:A *481:B 4.78819e-05
+10 *481:A *481:B 0
+11 *86:20 *481:B 0
+*RES
+1 *475:S *481:B 28.1429 
+*END
+
+*D_NET *181 0.0004087
+*CONN
+*I *481:CI I *D FA_X1
+*I *480:CO O *D FA_X1
+*CAP
+1 *481:CI 0.000120592
+2 *480:CO 0.000120592
+3 *481:CI *487:B 0.000159176
+4 *481:CI *294:48 0
+5 *481:CI *295:18 0
+6 *481:A *481:CI 4.34907e-06
+7 *481:B *481:CI 3.99019e-06
+8 *86:20 *481:CI 0
+*RES
+1 *480:CO *481:CI 35.25 
+*END
+
+*D_NET *182 0.000196656
+*CONN
+*I *482:A I *D FA_X1
+*I *348:ZN O *D INV_X1
+*CAP
+1 *482:A 8.03972e-05
+2 *348:ZN 8.03972e-05
+3 *482:A *482:B 2.53218e-05
+4 *482:A *482:CI 5.01336e-06
+5 *482:A *489:B 0
+6 *482:A *292:59 0
+7 *482:A *293:35 5.52692e-06
+*RES
+1 *348:ZN *482:A 28.75 
+*END
+
+*D_NET *183 0.00046205
+*CONN
+*I *482:B I *D FA_X1
+*I *476:S O *D FA_X1
+*CAP
+1 *482:B 0.000176423
+2 *476:S 0.000176423
+3 *482:B *292:59 0
+4 *482:B *293:27 3.32909e-05
+5 *482:B *293:35 4.11317e-05
+6 *348:A *482:B 5.52959e-06
+7 *475:CI *482:B 8.33759e-07
+8 *476:CI *482:B 3.09682e-06
+9 *482:A *482:B 2.53218e-05
+*RES
+1 *476:S *482:B 40.4643 
+*END
+
+*D_NET *184 0.000242322
+*CONN
+*I *482:CI I *D FA_X1
+*I *481:CO O *D FA_X1
+*CAP
+1 *482:CI 0.00011364
+2 *481:CO 0.00011364
+3 *482:CI *488:B 0
+4 *482:CI *292:59 0
+5 *482:CI *293:35 1.00295e-05
+6 *482:A *482:CI 5.01336e-06
+*RES
+1 *481:CO *482:CI 31.8214 
+*END
+
+*D_NET *185 0.000128853
+*CONN
+*I *483:A I *D FA_X1
+*I *402:ZN O *D INV_X1
+*CAP
+1 *483:A 4.22435e-05
+2 *402:ZN 4.22435e-05
+3 *483:A *483:B 0
+4 *483:A *483:CI 1.3518e-06
+5 *483:A *292:59 3.89107e-05
+6 *402:A *483:A 4.10354e-06
+*RES
+1 *402:ZN *483:A 15.3571 
+*END
+
+*D_NET *186 0.000397294
+*CONN
+*I *483:B I *D FA_X1
+*I *476:CO O *D FA_X1
+*CAP
+1 *483:B 0.000196857
+2 *476:CO 0.000196857
+3 *483:B *292:52 0
+4 *483:B *292:59 0
+5 *402:A *483:B 3.58094e-06
+6 *483:A *483:B 0
+*RES
+1 *476:CO *483:B 29.7857 
+*END
+
+*D_NET *187 8.79683e-05
+*CONN
+*I *483:CI I *D FA_X1
+*I *482:CO O *D FA_X1
+*CAP
+1 *483:CI 4.33083e-05
+2 *482:CO 4.33083e-05
+3 *483:CI *401:A2 0
+4 *483:CI *489:B 0
+5 *483:A *483:CI 1.3518e-06
+*RES
+1 *482:CO *483:CI 24.0357 
+*END
+
+*D_NET *188 5.88072e-05
+*CONN
+*I *510:B I *D HA_X1
+*I *344:ZN O *D INV_X1
+*CAP
+1 *510:B 2.07941e-05
+2 *344:ZN 2.07941e-05
+3 *510:B *484:B 0
+4 *510:B *582:A 1.72191e-05
+*RES
+1 *344:ZN *510:B 22.9643 
+*END
+
+*D_NET *189 0.000517722
+*CONN
+*I *510:A I *D HA_X1
+*I *477:S O *D FA_X1
+*CAP
+1 *510:A 0.000204185
+2 *477:S 0.000204185
+3 *510:A *581:A 0
+4 *510:A *309:59 0
+5 *344:A *510:A 0
+6 *356:A *510:A 7.66905e-06
+7 *477:CI *510:A 2.0507e-05
+8 *83:12 *510:A 8.11762e-05
+*RES
+1 *477:S *510:A 42.8572 
+*END
+
+*D_NET *190 0.000133879
+*CONN
+*I *484:A I *D FA_X1
+*I *340:ZN O *D INV_X1
+*CAP
+1 *484:A 6.69394e-05
+2 *340:ZN 6.69394e-05
+3 *484:A *511:B 0
+4 *484:A *309:80 0
+5 *317:A *484:A 0
+6 *340:A *484:A 0
+*RES
+1 *340:ZN *484:A 16.7143 
+*END
+
+*D_NET *191 0.000364788
+*CONN
+*I *484:CI I *D FA_X1
+*I *478:S O *D FA_X1
+*CAP
+1 *484:CI 0.000170278
+2 *478:S 0.000170278
+3 *484:CI *491:B 6.20352e-06
+4 *484:CI *597:A 1.80284e-05
+5 *484:CI *298:33 0
+6 *484:CI *298:42 0
+*RES
+1 *478:S *484:CI 27.4643 
+*END
+
+*D_NET *192 0.000375649
+*CONN
+*I *484:B I *D FA_X1
+*I *510:CO O *D HA_X1
+*CAP
+1 *484:B 0.000182682
+2 *510:CO 0.000182682
+3 *484:B *302:8 0
+4 *317:A *484:B 1.02849e-05
+5 *510:B *484:B 0
+*RES
+1 *510:CO *484:B 39.4286 
+*END
+
+*D_NET *193 0.000215091
+*CONN
+*I *485:A I *D FA_X1
+*I *316:ZN O *D INV_X1
+*CAP
+1 *485:A 5.21299e-05
+2 *316:ZN 5.21299e-05
+3 *485:A *485:B 2.23871e-06
+4 *485:A *485:CI 6.89712e-05
+5 *316:A *485:A 3.96215e-05
+*RES
+1 *316:ZN *485:A 27.3929 
+*END
+
+*D_NET *194 0.000434728
+*CONN
+*I *485:B I *D FA_X1
+*I *479:S O *D FA_X1
+*CAP
+1 *485:B 0.00020035
+2 *479:S 0.00020035
+3 *485:B *297:59 2.50761e-05
+4 *316:A *485:B 0
+5 *436:A *485:B 0
+6 *479:A *485:B 6.71316e-06
+7 *479:CI *485:B 0
+8 *485:A *485:B 2.23871e-06
+*RES
+1 *479:S *485:B 40.8572 
+*END
+
+*D_NET *195 0.000496427
+*CONN
+*I *485:CI I *D FA_X1
+*I *484:CO O *D FA_X1
+*CAP
+1 *485:CI 0.000128005
+2 *484:CO 0.000128005
+3 *485:CI *491:B 0.000117603
+4 *485:CI *217:14 4.60662e-05
+5 *485:CI *297:65 7.77781e-06
+6 *485:CI *301:8 0
+7 *485:CI *301:14 0
+8 *485:A *485:CI 6.89712e-05
+*RES
+1 *484:CO *485:CI 36.9286 
+*END
+
+*D_NET *196 0.000158506
+*CONN
+*I *486:A I *D FA_X1
+*I *440:ZN O *D INV_X1
+*CAP
+1 *486:A 4.40507e-05
+2 *440:ZN 4.40507e-05
+3 *486:A *486:CI 6.76399e-05
+4 *486:A *217:14 1.21774e-06
+5 *84:14 *486:A 1.54649e-06
+6 *85:17 *486:A 0
+*RES
+1 *440:ZN *486:A 25.3929 
+*END
+
+*D_NET *197 0.000371131
+*CONN
+*I *486:B I *D FA_X1
+*I *480:S O *D FA_X1
+*CAP
+1 *486:B 0.000108948
+2 *480:S 0.000108948
+3 *486:B *493:CI 0
+4 *486:B *295:18 0
+5 *85:17 *486:B 0.000153235
+*RES
+1 *480:S *486:B 24.5 
+*END
+
+*D_NET *198 0.000589283
+*CONN
+*I *486:CI I *D FA_X1
+*I *485:CO O *D FA_X1
+*CAP
+1 *486:CI 0.000118808
+2 *485:CO 0.000118808
+3 *486:CI *217:14 4.98296e-05
+4 *486:CI *301:22 0.000234197
+5 *486:A *486:CI 6.76399e-05
+*RES
+1 *485:CO *486:CI 39.25 
+*END
+
+*D_NET *199 0.0001776
+*CONN
+*I *487:A I *D FA_X1
+*I *338:ZN O *D INV_X1
+*CAP
+1 *487:A 6.32142e-05
+2 *338:ZN 6.32142e-05
+3 *487:A *487:B 3.23723e-07
+4 *487:A *487:CI 1.46651e-05
+5 *487:A *488:B 0
+6 *487:A *301:22 3.61829e-05
+*RES
+1 *338:ZN *487:A 27.3929 
+*END
+
+*D_NET *200 0.000589832
+*CONN
+*I *487:B I *D FA_X1
+*I *481:S O *D FA_X1
+*CAP
+1 *487:B 0.000184294
+2 *481:S 0.000184294
+3 *487:B *295:18 4.85573e-05
+4 *487:B *301:22 7.19036e-06
+5 *481:A *487:B 1.21774e-06
+6 *481:B *487:B 0
+7 *481:CI *487:B 0.000159176
+8 *487:A *487:B 3.23723e-07
+9 *86:20 *487:B 4.77786e-06
+*RES
+1 *481:S *487:B 43.6072 
+*END
+
+*D_NET *201 0.000229228
+*CONN
+*I *487:CI I *D FA_X1
+*I *486:CO O *D FA_X1
+*CAP
+1 *487:CI 7.34616e-05
+2 *486:CO 7.34616e-05
+3 *487:CI *301:22 6.76399e-05
+4 *487:CI *301:30 0
+5 *487:A *487:CI 1.46651e-05
+*RES
+1 *486:CO *487:CI 29.0714 
+*END
+
+*D_NET *202 0.000207122
+*CONN
+*I *488:A I *D FA_X1
+*I *336:ZN O *D INV_X1
+*CAP
+1 *488:A 6.83092e-05
+2 *336:ZN 6.83092e-05
+3 *488:A *489:CI 0
+4 *488:A *301:30 7.05034e-05
+*RES
+1 *336:ZN *488:A 29.75 
+*END
+
+*D_NET *203 0.000461432
+*CONN
+*I *488:B I *D FA_X1
+*I *482:S O *D FA_X1
+*CAP
+1 *488:B 0.000200625
+2 *482:S 0.000200625
+3 *488:B *488:CI 5.56073e-05
+4 *488:B *489:B 2.77917e-07
+5 *488:B *301:22 0
+6 *482:CI *488:B 0
+7 *487:A *488:B 0
+8 *86:20 *488:B 4.29718e-06
+*RES
+1 *482:S *488:B 42.25 
+*END
+
+*D_NET *204 0.00014665
+*CONN
+*I *488:CI I *D FA_X1
+*I *487:CO O *D FA_X1
+*CAP
+1 *488:CI 3.3144e-05
+2 *487:CO 3.3144e-05
+3 *488:CI *337:A2 0
+4 *488:B *488:CI 5.56073e-05
+5 *86:20 *488:CI 2.47548e-05
+*RES
+1 *487:CO *488:CI 15.6071 
+*END
+
+*D_NET *205 0.000147889
+*CONN
+*I *489:A I *D FA_X1
+*I *442:ZN O *D INV_X1
+*CAP
+1 *489:A 5.28549e-05
+2 *442:ZN 5.28549e-05
+3 *489:A *489:B 6.44217e-06
+4 *489:A *489:CI 2.99872e-05
+5 *489:A *293:48 5.74951e-06
+6 *489:A *301:32 0
+*RES
+1 *442:ZN *489:A 26.2143 
+*END
+
+*D_NET *206 0.000566533
+*CONN
+*I *489:B I *D FA_X1
+*I *483:S O *D FA_X1
+*CAP
+1 *489:B 0.000241599
+2 *483:S 0.000241599
+3 *489:B *397:A1 0
+4 *489:B *489:CI 3.79441e-06
+5 *489:B *495:B 3.01642e-06
+6 *489:B *292:59 5.06354e-05
+7 *489:B *293:35 0
+8 *489:B *293:48 0
+9 *489:B *294:29 7.98822e-06
+10 *489:B *294:35 8.94571e-06
+11 *489:B *301:32 0
+12 *442:A *489:B 2.23415e-06
+13 *482:A *489:B 0
+14 *483:CI *489:B 0
+15 *488:B *489:B 2.77917e-07
+16 *489:A *489:B 6.44217e-06
+*RES
+1 *483:S *489:B 47.1072 
+*END
+
+*D_NET *207 0.000254971
+*CONN
+*I *489:CI I *D FA_X1
+*I *488:CO O *D FA_X1
+*CAP
+1 *489:CI 0.000110595
+2 *488:CO 0.000110595
+3 *489:CI *341:A2 0
+4 *489:CI *293:48 0
+5 *489:CI *294:10 0
+6 *489:CI *294:29 0
+7 *489:CI *300:22 0
+8 *488:A *489:CI 0
+9 *489:A *489:CI 2.99872e-05
+10 *489:B *489:CI 3.79441e-06
+11 *86:20 *489:CI 0
+*RES
+1 *488:CO *489:CI 31.1786 
+*END
+
+*D_NET *208 0.000138649
+*CONN
+*I *490:A I *D FA_X1
+*I *398:ZN O *D INV_X1
+*CAP
+1 *490:A 6.70858e-05
+2 *398:ZN 6.70858e-05
+3 *490:A *490:B 0
+4 *490:A *292:76 4.47741e-06
+5 *398:A *490:A 0
+*RES
+1 *398:ZN *490:A 16.8929 
+*END
+
+*D_NET *209 0.000358935
+*CONN
+*I *490:B I *D FA_X1
+*I *483:CO O *D FA_X1
+*CAP
+1 *490:B 0.000176702
+2 *483:CO 0.000176702
+3 *490:B *397:A2 0
+4 *490:B *497:B 5.52959e-06
+5 *490:B *292:59 0
+6 *490:B *292:76 0
+7 *398:A *490:B 0
+8 *490:A *490:B 0
+*RES
+1 *483:CO *490:B 37.4643 
+*END
+
+*D_NET *210 0.000419641
+*CONN
+*I *490:CI I *D FA_X1
+*I *489:CO O *D FA_X1
+*CAP
+1 *490:CI 0.000145298
+2 *489:CO 0.000145298
+3 *490:CI *397:A1 0
+4 *490:CI *496:B 3.24354e-05
+5 *490:CI *497:B 9.66089e-05
+*RES
+1 *489:CO *490:CI 38.2857 
+*END
+
+*D_NET *211 8.52182e-05
+*CONN
+*I *511:A I *D HA_X1
+*I *333:ZN O *D INV_X1
+*CAP
+1 *511:A 3.69306e-05
+2 *333:ZN 3.69306e-05
+3 *511:A *511:B 1.13571e-05
+*RES
+1 *333:ZN *511:A 14.3214 
+*END
+
+*D_NET *212 0.000247687
+*CONN
+*I *511:B I *D HA_X1
+*I *484:S O *D FA_X1
+*CAP
+1 *511:B 0.000105554
+2 *484:S 0.000105554
+3 *511:B *309:80 1.3638e-05
+4 *317:A *511:B 1.15841e-05
+5 *340:A *511:B 0
+6 *484:A *511:B 0
+7 *511:A *511:B 1.13571e-05
+*RES
+1 *484:S *511:B 22.1429 
+*END
+
+*D_NET *213 0.000138212
+*CONN
+*I *491:A I *D FA_X1
+*I *330:ZN O *D INV_X1
+*CAP
+1 *491:A 5.15744e-05
+2 *330:ZN 5.15744e-05
+3 *491:A *491:CI 1.27711e-05
+4 *491:A *512:A 3.65322e-06
+5 *330:A *491:A 3.4829e-06
+6 *596:A *491:A 1.51555e-05
+*RES
+1 *330:ZN *491:A 26.75 
+*END
+
+*D_NET *214 0.000563955
+*CONN
+*I *491:B I *D FA_X1
+*I *485:S O *D FA_X1
+*CAP
+1 *491:B 0.000220074
+2 *485:S 0.000220074
+3 *491:B *298:42 0
+4 *491:B *301:8 0
+5 *484:CI *491:B 6.20352e-06
+6 *485:CI *491:B 0.000117603
+*RES
+1 *485:S *491:B 44.2143 
+*END
+
+*D_NET *215 0.000626845
+*CONN
+*I *491:CI I *D FA_X1
+*I *511:CO O *D HA_X1
+*CAP
+1 *491:CI 0.000267901
+2 *511:CO 0.000267901
+3 *491:CI *583:A 6.1525e-06
+4 *491:CI *309:80 0
+5 *330:A *491:CI 1.62108e-05
+6 *332:A1 *491:CI 5.59081e-05
+7 *491:A *491:CI 1.27711e-05
+8 *596:A *491:CI 0
+*RES
+1 *511:CO *491:CI 49.9286 
+*END
+
+*D_NET *216 0.000110491
+*CONN
+*I *492:A I *D FA_X1
+*I *444:ZN O *D INV_X1
+*CAP
+1 *492:A 5.37979e-05
+2 *444:ZN 5.37979e-05
+3 *492:A *498:CI 2.89521e-06
+4 *492:A *297:65 0
+*RES
+1 *444:ZN *492:A 15.5357 
+*END
+
+*D_NET *217 0.00075165
+*CONN
+*I *492:B I *D FA_X1
+*I *486:S O *D FA_X1
+*CAP
+1 *492:B 0
+2 *486:S 0.000255555
+3 *217:14 0.000255555
+4 *217:14 *297:65 0
+5 *217:14 *301:14 0
+6 *217:14 *301:22 8.00908e-05
+7 *316:A *217:14 5.56098e-05
+8 *485:CI *217:14 4.60662e-05
+9 *486:A *217:14 1.21774e-06
+10 *486:CI *217:14 4.98296e-05
+11 *84:14 *217:14 7.72537e-06
+12 *85:17 *217:14 0
+*RES
+1 *486:S *217:14 45.6786 
+2 *217:14 *492:B 5 
+*END
+
+*D_NET *218 0.000189478
+*CONN
+*I *492:CI I *D FA_X1
+*I *491:CO O *D FA_X1
+*CAP
+1 *492:CI 9.4739e-05
+2 *491:CO 9.4739e-05
+*RES
+1 *491:CO *492:CI 30.4286 
+*END
+
+*D_NET *219 0.000142682
+*CONN
+*I *493:A I *D FA_X1
+*I *327:ZN O *D INV_X1
+*CAP
+1 *493:A 3.14855e-05
+2 *327:ZN 3.14855e-05
+3 *493:A *326:A2 4.16143e-05
+4 *493:A *447:A2 1.66988e-05
+5 *493:A *493:B 1.25215e-05
+6 *493:A *499:B 1.68643e-06
+7 *493:A *296:8 7.19036e-06
+*RES
+1 *327:ZN *493:A 24.2143 
+*END
+
+*D_NET *220 0.000556265
+*CONN
+*I *493:CI I *D FA_X1
+*I *487:S O *D FA_X1
+*CAP
+1 *493:CI 0.000250956
+2 *487:S 0.000250956
+3 *493:CI *500:B 8.52419e-06
+4 *493:CI *295:18 4.58291e-05
+5 *486:B *493:CI 0
+6 *85:15 *493:CI 0
+7 *85:17 *493:CI 0
+*RES
+1 *487:S *493:CI 37.6786 
+*END
+
+*D_NET *221 0.000310598
+*CONN
+*I *493:B I *D FA_X1
+*I *492:CO O *D FA_X1
+*CAP
+1 *493:B 8.25398e-05
+2 *492:CO 8.25398e-05
+3 *493:B *326:A1 4.97191e-06
+4 *493:B *326:A2 6.22498e-05
+5 *493:B *447:A2 2.89018e-05
+6 *493:B *296:8 0
+7 *493:B *300:18 2.31008e-05
+8 *327:A *493:B 7.16188e-07
+9 *493:A *493:B 1.25215e-05
+10 *84:10 *493:B 1.30565e-05
+*RES
+1 *492:CO *493:B 31.3571 
+*END
+
+*D_NET *222 0.000187157
+*CONN
+*I *494:A I *D FA_X1
+*I *324:ZN O *D INV_X1
+*CAP
+1 *494:A 5.00081e-05
+2 *324:ZN 5.00081e-05
+3 *494:A *494:B 4.79202e-06
+4 *494:A *295:64 6.8329e-05
+5 *494:A *295:66 1.40196e-05
+*RES
+1 *324:ZN *494:A 26.8929 
+*END
+
+*D_NET *223 0.000430657
+*CONN
+*I *494:B I *D FA_X1
+*I *488:S O *D FA_X1
+*CAP
+1 *494:B 0.000181723
+2 *488:S 0.000181723
+3 *494:B *337:A2 1.40433e-05
+4 *494:B *407:A2 0
+5 *494:B *295:12 2.25089e-06
+6 *494:B *295:18 4.61245e-05
+7 *494:B *295:66 0
+8 *338:A *494:B 0
+9 *494:A *494:B 4.79202e-06
+10 *86:20 *494:B 0
+*RES
+1 *488:S *494:B 40.1786 
+*END
+
+*D_NET *224 0.000264429
+*CONN
+*I *494:CI I *D FA_X1
+*I *493:CO O *D FA_X1
+*CAP
+1 *494:CI 0.000106033
+2 *493:CO 0.000106033
+3 *494:CI *407:A2 1.17157e-05
+4 *494:CI *295:12 1.76415e-05
+5 *494:CI *295:64 2.30064e-05
+6 *86:20 *494:CI 0
+*RES
+1 *493:CO *494:CI 33.0357 
+*END
+
+*D_NET *225 9.93328e-05
+*CONN
+*I *495:A I *D FA_X1
+*I *404:ZN O *D INV_X1
+*CAP
+1 *495:A 4.79759e-05
+2 *404:ZN 4.79759e-05
+3 *495:A *495:B 6.38328e-07
+4 *495:A *501:B 2.74272e-06
+5 *495:A *294:10 0
+*RES
+1 *404:ZN *495:A 15.1071 
+*END
+
+*D_NET *226 0.000338405
+*CONN
+*I *495:B I *D FA_X1
+*I *489:S O *D FA_X1
+*CAP
+1 *495:B 0.000108869
+2 *489:S 0.000108869
+3 *495:B *341:A2 5.66077e-05
+4 *495:B *403:A2 0
+5 *495:B *501:B 0
+6 *495:B *293:48 0
+7 *495:B *294:29 6.04034e-05
+8 *489:B *495:B 3.01642e-06
+9 *495:A *495:B 6.38328e-07
+*RES
+1 *489:S *495:B 23.8571 
+*END
+
+*D_NET *227 0.000262977
+*CONN
+*I *495:CI I *D FA_X1
+*I *494:CO O *D FA_X1
+*CAP
+1 *495:CI 0.000131488
+2 *494:CO 0.000131488
+*RES
+1 *494:CO *495:CI 33.1429 
+*END
+
+*D_NET *228 0.000123967
+*CONN
+*I *496:A I *D FA_X1
+*I *446:ZN O *D INV_X1
+*CAP
+1 *496:A 4.24401e-05
+2 *446:ZN 4.24401e-05
+3 *496:A *319:A1 1.01027e-05
+4 *496:A *496:B 1.34578e-05
+5 *496:A *496:CI 1.55267e-05
+*RES
+1 *446:ZN *496:A 25.5357 
+*END
+
+*D_NET *229 0.000363805
+*CONN
+*I *496:B I *D FA_X1
+*I *490:S O *D FA_X1
+*CAP
+1 *496:B 0.000154209
+2 *490:S 0.000154209
+3 *496:B *319:A1 2.11458e-06
+4 *496:B *395:A2 0
+5 *496:B *502:B 3.26648e-06
+6 *496:B *292:76 1.28122e-06
+7 *496:B *293:48 0
+8 *396:A *496:B 0
+9 *446:A *496:B 2.83077e-06
+10 *490:CI *496:B 3.24354e-05
+11 *496:A *496:B 1.34578e-05
+*RES
+1 *490:S *496:B 37.4643 
+*END
+
+*D_NET *230 0.000273663
+*CONN
+*I *496:CI I *D FA_X1
+*I *495:CO O *D FA_X1
+*CAP
+1 *496:CI 0.000129068
+2 *495:CO 0.000129068
+3 *496:A *496:CI 1.55267e-05
+*RES
+1 *495:CO *496:CI 33.8214 
+*END
+
+*D_NET *231 0.000121968
+*CONN
+*I *497:A I *D FA_X1
+*I *396:ZN O *D INV_X1
+*CAP
+1 *497:A 4.64916e-05
+2 *396:ZN 4.64916e-05
+3 *497:A *497:B 1.34578e-05
+4 *497:A *497:CI 1.55267e-05
+5 *497:A *504:B 0
+*RES
+1 *396:ZN *497:A 25.5357 
+*END
+
+*D_NET *232 0.000455367
+*CONN
+*I *497:B I *D FA_X1
+*I *490:CO O *D FA_X1
+*CAP
+1 *497:B 0.000166277
+2 *490:CO 0.000166277
+3 *497:B *387:A2 0
+4 *497:B *395:A1 0
+5 *497:B *395:A2 0
+6 *497:B *503:B 7.21602e-06
+7 *396:A *497:B 0
+8 *490:B *497:B 5.52959e-06
+9 *490:CI *497:B 9.66089e-05
+10 *497:A *497:B 1.34578e-05
+*RES
+1 *490:CO *497:B 39.0357 
+*END
+
+*D_NET *233 0.000177331
+*CONN
+*I *497:CI I *D FA_X1
+*I *496:CO O *D FA_X1
+*CAP
+1 *497:CI 8.09022e-05
+2 *496:CO 8.09022e-05
+3 *497:A *497:CI 1.55267e-05
+*RES
+1 *496:CO *497:CI 29.0714 
+*END
+
+*D_NET *234 0.000112239
+*CONN
+*I *512:B I *D HA_X1
+*I *394:ZN O *D INV_X1
+*CAP
+1 *512:B 4.94385e-05
+2 *394:ZN 4.94385e-05
+3 *512:B *393:A2 0
+4 *512:B *512:A 1.26461e-05
+5 *512:B *584:A 7.16188e-07
+6 *95:6 *512:B 0
+*RES
+1 *394:ZN *512:B 15.1786 
+*END
+
+*D_NET *235 0.000473932
+*CONN
+*I *512:A I *D HA_X1
+*I *491:S O *D FA_X1
+*CAP
+1 *512:A 0.000192273
+2 *491:S 0.000192273
+3 *512:A *405:A2 6.43591e-05
+4 *491:A *512:A 3.65322e-06
+5 *512:B *512:A 1.26461e-05
+6 *95:6 *512:A 8.7281e-06
+*RES
+1 *491:S *512:A 32.4643 
+*END
+
+*D_NET *236 0.000105059
+*CONN
+*I *498:B I *D FA_X1
+*I *406:ZN O *D INV_X1
+*CAP
+1 *498:B 4.81964e-05
+2 *406:ZN 4.81964e-05
+3 *498:B *405:A2 0
+4 *406:A *498:B 3.65322e-06
+5 *96:8 *498:B 5.01331e-06
+*RES
+1 *406:ZN *498:B 15.6429 
+*END
+
+*D_NET *237 0.000413714
+*CONN
+*I *498:CI I *D FA_X1
+*I *492:S O *D FA_X1
+*CAP
+1 *498:CI 0.000179817
+2 *492:S 0.000179817
+3 *498:CI *378:A1 0
+4 *498:CI *297:65 0
+5 *444:A *498:CI 0
+6 *492:A *498:CI 2.89521e-06
+7 *596:A *498:CI 2.83434e-06
+8 *96:8 *498:CI 4.83512e-05
+*RES
+1 *492:S *498:CI 29.0357 
+*END
+
+*D_NET *238 0.000315522
+*CONN
+*I *498:A I *D FA_X1
+*I *512:CO O *D HA_X1
+*CAP
+1 *498:A 0.000153123
+2 *512:CO 0.000153123
+3 *498:A *393:A2 9.27659e-06
+4 *498:A *405:A2 0
+5 *498:A *299:12 0
+6 *314:A *498:A 0
+7 *96:12 *498:A 0
+*RES
+1 *512:CO *498:A 35.1786 
+*END
+
+*D_NET *239 7.85158e-05
+*CONN
+*I *499:A I *D FA_X1
+*I *379:ZN O *D INV_X1
+*CAP
+1 *499:A 3.35794e-05
+2 *379:ZN 3.35794e-05
+3 *499:A *586:A 1.13571e-05
+4 *379:A *499:A 0
+*RES
+1 *379:ZN *499:A 13.9643 
+*END
+
+*D_NET *240 0.000340463
+*CONN
+*I *499:B I *D FA_X1
+*I *493:S O *D FA_X1
+*CAP
+1 *499:B 0.000156853
+2 *493:S 0.000156853
+3 *499:B *296:8 1.25189e-05
+4 *327:A *499:B 9.99751e-06
+5 *379:A *499:B 0
+6 *493:A *499:B 1.68643e-06
+7 *84:10 *499:B 2.55331e-06
+*RES
+1 *493:S *499:B 26.1786 
+*END
+
+*D_NET *241 0.000196561
+*CONN
+*I *499:CI I *D FA_X1
+*I *498:CO O *D FA_X1
+*CAP
+1 *499:CI 9.82806e-05
+2 *498:CO 9.82806e-05
+3 *499:CI *299:12 0
+4 *499:CI *299:14 0
+*RES
+1 *498:CO *499:CI 30.4286 
+*END
+
+*D_NET *242 0.000150205
+*CONN
+*I *500:A I *D FA_X1
+*I *448:ZN O *D INV_X1
+*CAP
+1 *500:A 4.95828e-05
+2 *448:ZN 4.95828e-05
+3 *500:A *500:CI 5.10397e-05
+4 *346:A *500:A 0
+*RES
+1 *448:ZN *500:A 27.0357 
+*END
+
+*D_NET *243 0.000374056
+*CONN
+*I *500:B I *D FA_X1
+*I *494:S O *D FA_X1
+*CAP
+1 *500:B 0.000159981
+2 *494:S 0.000159981
+3 *500:B *295:12 3.23363e-05
+4 *500:B *295:18 1.32323e-05
+5 *493:CI *500:B 8.52419e-06
+6 *85:8 *500:B 0
+7 *85:17 *500:B 0
+*RES
+1 *494:S *500:B 26.8571 
+*END
+
+*D_NET *244 0.000292735
+*CONN
+*I *500:CI I *D FA_X1
+*I *499:CO O *D FA_X1
+*CAP
+1 *500:CI 0.000120848
+2 *499:CO 0.000120848
+3 *500:CI *299:14 0
+4 *500:CI *299:16 0
+5 *500:A *500:CI 5.10397e-05
+*RES
+1 *499:CO *500:CI 34.5 
+*END
+
+*D_NET *245 9.80722e-05
+*CONN
+*I *501:A I *D FA_X1
+*I *408:ZN O *D INV_X1
+*CAP
+1 *501:A 3.83537e-05
+2 *408:ZN 3.83537e-05
+3 *501:A *501:CI 1.92163e-05
+4 *86:12 *501:A 2.14856e-06
+*RES
+1 *408:ZN *501:A 25.0714 
+*END
+
+*D_NET *246 0.000402736
+*CONN
+*I *501:B I *D FA_X1
+*I *495:S O *D FA_X1
+*CAP
+1 *501:B 0.00012942
+2 *495:S 0.00012942
+3 *501:B *294:10 9.78065e-05
+4 *408:A *501:B 0
+5 *495:A *501:B 2.74272e-06
+6 *495:B *501:B 0
+7 *86:12 *501:B 4.33476e-05
+8 *86:20 *501:B 0
+*RES
+1 *495:S *501:B 26.1786 
+*END
+
+*D_NET *247 0.000268687
+*CONN
+*I *501:CI I *D FA_X1
+*I *500:CO O *D FA_X1
+*CAP
+1 *501:CI 0.000124735
+2 *500:CO 0.000124735
+3 *501:CI *299:16 0
+4 *501:CI *299:22 0
+5 *501:A *501:CI 1.92163e-05
+6 *86:12 *501:CI 0
+*RES
+1 *500:CO *501:CI 33.8214 
+*END
+
+*D_NET *248 8.99348e-05
+*CONN
+*I *502:A I *D FA_X1
+*I *342:ZN O *D INV_X1
+*CAP
+1 *502:A 2.91807e-05
+2 *342:ZN 2.91807e-05
+3 *502:A *502:CI 3.15734e-05
+*RES
+1 *342:ZN *502:A 24.3214 
+*END
+
+*D_NET *249 0.000308487
+*CONN
+*I *502:B I *D FA_X1
+*I *496:S O *D FA_X1
+*CAP
+1 *502:B 0.00015261
+2 *496:S 0.00015261
+3 *502:B *319:A1 0
+4 *502:B *299:28 0
+5 *320:A *502:B 0
+6 *342:A *502:B 0
+7 *496:B *502:B 3.26648e-06
+*RES
+1 *496:S *502:B 25 
+*END
+
+*D_NET *250 0.000229229
+*CONN
+*I *502:CI I *D FA_X1
+*I *501:CO O *D FA_X1
+*CAP
+1 *502:CI 9.88279e-05
+2 *501:CO 9.88279e-05
+3 *502:CI *299:28 0
+4 *502:A *502:CI 3.15734e-05
+*RES
+1 *501:CO *502:CI 31.7857 
+*END
+
+*D_NET *251 8.53579e-05
+*CONN
+*I *503:A I *D FA_X1
+*I *388:ZN O *D INV_X1
+*CAP
+1 *503:A 3.77286e-05
+2 *388:ZN 3.77286e-05
+3 *503:A *503:B 7.19234e-06
+4 *503:A *503:CI 0
+5 *388:A *503:A 2.70833e-06
+*RES
+1 *388:ZN *503:A 14.1786 
+*END
+
+*D_NET *252 0.000492469
+*CONN
+*I *503:B I *D FA_X1
+*I *497:S O *D FA_X1
+*CAP
+1 *503:B 0.00023903
+2 *497:S 0.00023903
+3 *503:B *387:A2 0
+4 *503:B *503:CI 0
+5 *503:B *575:A 0
+6 *503:B *299:28 0
+7 *388:A *503:B 0
+8 *497:B *503:B 7.21602e-06
+9 *503:A *503:B 7.19234e-06
+*RES
+1 *497:S *503:B 34.2857 
+*END
+
+*D_NET *253 0.000293527
+*CONN
+*I *503:CI I *D FA_X1
+*I *502:CO O *D FA_X1
+*CAP
+1 *503:CI 0.000146764
+2 *502:CO 0.000146764
+3 *503:CI *504:A 0
+4 *503:A *503:CI 0
+5 *503:B *503:CI 0
+*RES
+1 *502:CO *503:CI 35.3571 
+*END
+
+*D_NET *254 0.000308123
+*CONN
+*I *504:A I *D FA_X1
+*I *320:ZN O *D INV_X1
+*CAP
+1 *504:A 0.000143844
+2 *320:ZN 0.000143844
+3 *504:A product[14] 5.11191e-06
+4 *504:A *504:CI 1.53236e-05
+5 *503:CI *504:A 0
+*RES
+1 *320:ZN *504:A 36.6072 
+*END
+
+*D_NET *255 0.000350114
+*CONN
+*I *504:B I *D FA_X1
+*I *497:CO O *D FA_X1
+*CAP
+1 *504:B 0.000175057
+2 *497:CO 0.000175057
+3 *497:A *504:B 0
+*RES
+1 *497:CO *504:B 27.7857 
+*END
+
+*D_NET *256 0.000196617
+*CONN
+*I *504:CI I *D FA_X1
+*I *503:CO O *D FA_X1
+*CAP
+1 *504:CI 8.97972e-05
+2 *503:CO 8.97972e-05
+3 *504:CI product[14] 1.69873e-06
+4 *504:A *504:CI 1.53236e-05
+*RES
+1 *503:CO *504:CI 29.5714 
+*END
+
+*D_NET *81 0.000305344
+*CONN
+*I *605:A I *D BUF_X1
+*I *365:A1 I *D NAND2_X4
+*I *382:Z O *D BUF_X4
+*CAP
+1 *605:A 0
+2 *365:A1 7.01866e-05
+3 *382:Z 5.09461e-05
+4 *81:12 0.000121133
+5 *365:A1 *594:A 0
+6 *365:A1 *309:26 7.29164e-07
+7 *81:12 *427:A1 1.8578e-05
+8 *29:15 *81:12 4.37715e-05
+*RES
+1 *382:Z *81:12 22.1071 
+2 *81:12 *365:A1 12.0357 
+3 *81:12 *605:A 5 
+*END
+
+*D_NET *90 0.00170391
+*CONN
+*I *604:A I *D BUF_X1
+*I *421:A2 I *D NAND2_X1
+*I *365:A2 I *D NAND2_X4
+*I *325:Z O *D BUF_X8
+*CAP
+1 *604:A 0
+2 *421:A2 0
+3 *365:A2 3.1081e-05
+4 *325:Z 0.000195538
+5 *90:18 5.9417e-05
+6 *90:14 0.000551593
+7 *90:12 0.000527308
+8 *90:8 0.000199588
+9 *90:14 *308:12 4.88118e-06
+10 *90:18 *457:A 2.80727e-05
+11 *374:A1 *90:18 0
+12 *374:A2 *90:14 0
+13 *375:A *90:18 2.55331e-06
+14 *422:A *90:18 1.21774e-06
+15 *455:A1 *365:A2 3.02351e-05
+16 *455:A1 *90:14 0
+17 *594:A *90:18 1.69265e-05
+18 *607:A *90:14 0
+19 *82:10 *365:A2 5.46551e-05
+20 *82:25 *90:18 8.43215e-07
+*RES
+1 *325:Z *90:8 24.6786 
+2 *90:8 *90:12 5.75 
+3 *90:12 *90:14 57.9286 
+4 *90:14 *90:18 9.25 
+5 *90:18 *365:A2 19.3214 
+6 *90:18 *421:A2 5 
+7 *90:8 *604:A 5 
+*END
+
+*D_NET *91 0.0023015
+*CONN
+*I *391:A2 I *D NAND2_X1
+*I *427:A2 I *D NAND2_X1
+*I *603:A I *D BUF_X1
+*I *322:Z O *D BUF_X1
+*CAP
+1 *391:A2 0
+2 *427:A2 5.60026e-05
+3 *603:A 6.62747e-06
+4 *322:Z 0.000317065
+5 *91:23 9.56142e-05
+6 *91:19 0.000693225
+7 *91:8 0.000977305
+8 *427:A2 *463:B 0
+9 *603:A *506:B 7.72537e-06
+10 *91:8 *425:A2 2.37916e-06
+11 *91:8 *308:23 8.41155e-06
+12 *91:8 *308:42 0
+13 *91:19 *363:A2 0
+14 *91:19 *460:CI 0
+15 *91:19 *461:CI 0
+16 *91:19 *462:CI 0
+17 *91:19 *464:A 0
+18 *91:19 *464:B 1.91256e-05
+19 *91:19 *467:B 0
+20 *91:19 *128:12 0
+21 *91:19 *308:42 0
+22 *91:19 *308:55 0
+23 *91:19 *308:66 0
+24 *91:23 *298:18 6.36235e-05
+25 *426:A *91:8 5.43932e-05
+*RES
+1 *322:Z *91:8 45.5357 
+2 *91:8 *603:A 10.75 
+3 *91:8 *91:19 68.7857 
+4 *91:19 *91:23 10.25 
+5 *91:23 *427:A2 20 
+6 *91:23 *391:A2 5 
+*END
+
+*D_NET *92 0.00224259
+*CONN
+*I *451:A2 I *D NAND2_X1
+*I *413:A2 I *D NAND2_X1
+*I *601:A I *D BUF_X1
+*I *321:Z O *D BUF_X1
+*CAP
+1 *451:A2 3.4517e-05
+2 *413:A2 0
+3 *601:A 0
+4 *321:Z 0.000132458
+5 *92:17 0.000604104
+6 *92:8 0.000702046
+7 *451:A2 *477:B 1.63935e-05
+8 *451:A2 *309:49 4.38877e-06
+9 *92:17 *467:A 0
+10 *92:17 *469:A 8.45891e-06
+11 *92:17 *470:CI 0
+12 *92:17 *471:A 0.000144307
+13 *92:17 *472:CI 0.000443174
+14 *92:17 *473:B 7.83673e-05
+15 *92:17 *477:B 3.85496e-06
+16 *92:17 *171:10 7.05185e-05
+*RES
+1 *321:Z *92:8 25.1786 
+2 *92:8 *601:A 10 
+3 *92:8 *92:17 76.25 
+4 *92:17 *413:A2 10 
+5 *92:17 *451:A2 14.3214 
+*END
+
+*D_NET *93 0.000642536
+*CONN
+*I *354:A2 I *D NAND2_X1
+*I *349:A2 I *D NAND2_X1
+*I *599:A I *D BUF_X1
+*I *318:Z O *D BUF_X1
+*CAP
+1 *354:A2 4.74245e-06
+2 *349:A2 7.24483e-06
+3 *599:A 5.81389e-05
+4 *318:Z 7.88538e-05
+5 *93:10 0.000121046
+6 *93:8 0.000139259
+7 *349:A2 *298:33 6.48216e-07
+8 *354:A2 *309:57 2.75346e-06
+9 *354:A2 *309:59 4.97191e-06
+10 *599:A *349:A1 4.26902e-05
+11 *599:A *478:A 0
+12 *599:A *478:CI 0
+13 *599:A *298:29 5.6401e-05
+14 *599:A *298:33 0
+15 *599:A *303:12 6.87239e-06
+16 *93:8 *477:CI 0
+17 *93:10 *349:A1 2.57414e-05
+18 *93:10 *477:CI 0
+19 *350:A *349:A2 2.16072e-07
+20 *350:A *354:A2 0
+21 *356:A *93:8 9.29568e-05
+*RES
+1 *318:Z *93:8 19.0714 
+2 *93:8 *93:10 6.35715 
+3 *93:10 *599:A 17.7857 
+4 *93:10 *349:A2 10.75 
+5 *93:8 *354:A2 10.75 
+*END
+
+*D_NET *94 0.000229929
+*CONN
+*I *343:A1 I *D NAND2_X1
+*I *598:A I *D BUF_X2
+*I *317:Z O *D BUF_X1
+*CAP
+1 *343:A1 0
+2 *598:A 6.18897e-05
+3 *317:Z 2.87588e-05
+4 *94:6 9.06485e-05
+5 *598:A *302:8 7.14654e-06
+6 *94:6 *309:80 3.90891e-05
+7 *344:A *94:6 2.39679e-06
+*RES
+1 *317:Z *94:6 8.75 
+2 *94:6 *598:A 21.3571 
+3 *94:6 *343:A1 5 
+*END
+
+*D_NET *95 0.00108351
+*CONN
+*I *332:A1 I *D NAND2_X1
+*I *329:A1 I *D NAND2_X1
+*I *596:A I *D BUF_X1
+*I *314:Z O *D BUF_X1
+*CAP
+1 *332:A1 1.92164e-05
+2 *329:A1 0
+3 *596:A 0.000179681
+4 *314:Z 0.000146562
+5 *95:23 6.01845e-05
+6 *95:6 0.000367211
+7 *332:A1 *491:CI 5.59081e-05
+8 *596:A *491:A 1.51555e-05
+9 *596:A *491:CI 0
+10 *596:A *498:CI 2.83434e-06
+11 *596:A *297:65 0
+12 *596:A *300:8 3.07768e-05
+13 *95:6 *393:A2 3.16848e-05
+14 *95:6 *405:A2 0.000124984
+15 *95:6 *512:A 8.7281e-06
+16 *95:6 *512:B 0
+17 *95:6 *584:A 0
+18 *95:23 *393:A2 1.99237e-05
+19 *95:23 *405:A2 1.91747e-05
+20 *95:23 *309:80 8.43215e-07
+21 *444:A *596:A 6.38328e-07
+*RES
+1 *314:Z *95:6 24.25 
+2 *95:6 *596:A 34.8214 
+3 *95:6 *95:23 5.67857 
+4 *95:23 *329:A1 5 
+5 *95:23 *332:A1 17.9643 
+*END
+
+*D_NET *96 0.000493713
+*CONN
+*I *595:A I *D BUF_X1
+*I *393:A1 I *D NAND2_X1
+*I *405:A1 I *D NAND2_X1
+*I *313:Z O *D BUF_X1
+*CAP
+1 *595:A 0
+2 *393:A1 3.39916e-05
+3 *405:A1 0
+4 *313:Z 8.51882e-05
+5 *96:12 7.37862e-05
+6 *96:8 0.000124983
+7 *393:A1 *393:A2 8.43215e-07
+8 *393:A1 *405:A2 1.7578e-05
+9 *96:8 *498:B 5.01331e-06
+10 *96:8 *498:CI 4.83512e-05
+11 *96:8 *585:A 1.91954e-06
+12 *96:12 *405:A2 5.59765e-05
+13 *96:12 *498:A 0
+14 *96:12 *299:12 3.02372e-05
+15 *394:A *393:A1 1.58455e-05
+16 *406:A *96:8 0
+*RES
+1 *313:Z *96:8 14.8571 
+2 *96:8 *96:12 10.6786 
+3 *96:12 *405:A1 10 
+4 *96:12 *393:A1 14.0357 
+5 *96:8 *595:A 5 
+*END
+
+*D_NET *257 8.12448e-05
+*CONN
+*I *571:A I *D BUF_X1
+*I *377:ZN O *D INV_X1
+*CAP
+1 *571:A 3.68615e-05
+2 *377:ZN 3.68615e-05
+3 *571:A *578:A 2.83434e-06
+4 *377:A *571:A 4.68749e-06
+5 *89:13 *571:A 0
+*RES
+1 *377:ZN *571:A 14.2143 
+*END
+
+*D_NET *258 0.000215471
+*CONN
+*I *572:A I *D BUF_X1
+*I *500:S O *D FA_X1
+*CAP
+1 *572:A 0.000106288
+2 *500:S 0.000106288
+3 *85:8 *572:A 2.89521e-06
+*RES
+1 *500:S *572:A 20.7857 
+*END
+
+*D_NET *259 0.000168803
+*CONN
+*I *573:A I *D BUF_X1
+*I *501:S O *D FA_X1
+*CAP
+1 *573:A 8.44016e-05
+2 *501:S 8.44016e-05
+3 *86:12 *573:A 0
+*RES
+1 *501:S *573:A 18.25 
+*END
+
+*D_NET *82 0.000965637
+*CONN
+*I *594:A I *D BUF_X1
+*I *421:A1 I *D NAND2_X1
+*I *455:A1 I *D NAND2_X4
+*I *367:Z O *D BUF_X8
+*CAP
+1 *594:A 4.05821e-05
+2 *421:A1 0
+3 *455:A1 0.000100581
+4 *367:Z 0.000188525
+5 *82:25 4.82916e-05
+6 *82:10 0.000296815
+7 *455:A1 *365:A2 3.02351e-05
+8 *455:A1 *374:A2 0.000133405
+9 *455:A1 *457:CI 7.4277e-06
+10 *455:A1 *89:13 3.09143e-06
+11 *455:A1 *90:14 0
+12 *594:A *457:A 1.18589e-06
+13 *594:A *90:18 1.69265e-05
+14 *82:10 *365:A2 5.46551e-05
+15 *82:10 *505:A 0
+16 *82:10 *309:12 4.2749e-05
+17 *82:25 *90:18 8.43215e-07
+18 *365:A1 *594:A 0
+19 *366:A *82:10 0
+20 *422:A *82:25 3.23723e-07
+*RES
+1 *367:Z *82:10 30.7857 
+2 *82:10 *455:A1 23.8929 
+3 *82:10 *82:25 5.75 
+4 *82:25 *421:A1 5 
+5 *82:25 *594:A 9.75 
+*END
+
+*D_NET *260 0.000167735
+*CONN
+*I *574:A I *D BUF_X1
+*I *502:S O *D FA_X1
+*CAP
+1 *574:A 8.38675e-05
+2 *502:S 8.38675e-05
+*RES
+1 *502:S *574:A 18.25 
+*END
+
+*D_NET *261 0.000119725
+*CONN
+*I *575:A I *D BUF_X1
+*I *503:S O *D FA_X1
+*CAP
+1 *575:A 5.98626e-05
+2 *503:S 5.98626e-05
+3 *503:B *575:A 0
+*RES
+1 *503:S *575:A 16.0357 
+*END
+
+*D_NET *262 1.74261e-05
+*CONN
+*I *576:A I *D BUF_X1
+*I *504:S O *D FA_X1
+*CAP
+1 *576:A 8.71307e-06
+2 *504:S 8.71307e-06
+*RES
+1 *504:S *576:A 10.9286 
+*END
+
+*D_NET *263 9.75403e-05
+*CONN
+*I *577:A I *D BUF_X1
+*I *504:CO O *D FA_X1
+*CAP
+1 *577:A 4.87702e-05
+2 *504:CO 4.87702e-05
+*RES
+1 *504:CO *577:A 14.8571 
+*END
+
+*D_NET *264 0.000109255
+*CONN
+*I *578:A I *D BUF_X1
+*I *505:S O *D HA_X1
+*CAP
+1 *578:A 5.32102e-05
+2 *505:S 5.32102e-05
+3 *571:A *578:A 2.83434e-06
+*RES
+1 *505:S *578:A 15.3571 
+*END
+
+*D_NET *265 0.000189743
+*CONN
+*I *579:A I *D BUF_X1
+*I *507:S O *D HA_X1
+*CAP
+1 *579:A 6.50099e-05
+2 *507:S 6.50099e-05
+3 *579:A *298:18 1.37673e-05
+4 *579:A *309:26 1.32323e-05
+5 *463:B *579:A 2.22714e-05
+6 *507:B *579:A 1.04526e-05
+*RES
+1 *507:S *579:A 28.2857 
+*END
+
+*D_NET *266 0.000300951
+*CONN
+*I *580:A I *D BUF_X1
+*I *508:S O *D HA_X1
+*CAP
+1 *580:A 9.65321e-05
+2 *508:S 9.65321e-05
+3 *470:CI *580:A 0.000107887
+*RES
+1 *508:S *580:A 32.3571 
+*END
+
+*D_NET *267 0.00018522
+*CONN
+*I *581:A I *D BUF_X1
+*I *509:S O *D HA_X1
+*CAP
+1 *581:A 9.261e-05
+2 *509:S 9.261e-05
+3 *510:A *581:A 0
+4 *83:12 *581:A 0
+*RES
+1 *509:S *581:A 29.0714 
+*END
+
+*D_NET *268 0.000136582
+*CONN
+*I *582:A I *D BUF_X1
+*I *510:S O *D HA_X1
+*CAP
+1 *582:A 5.96813e-05
+2 *510:S 5.96813e-05
+3 *510:B *582:A 1.72191e-05
+*RES
+1 *510:S *582:A 27.0357 
+*END
+
+*D_NET *269 0.000234731
+*CONN
+*I *583:A I *D BUF_X1
+*I *511:S O *D HA_X1
+*CAP
+1 *583:A 0.000108969
+2 *511:S 0.000108969
+3 *583:A *309:80 1.06404e-05
+4 *491:CI *583:A 6.1525e-06
+*RES
+1 *511:S *583:A 32.3571 
+*END
+
+*D_NET *83 0.00196207
+*CONN
+*I *593:A I *D BUF_X1
+*I *374:A1 I *D NAND2_X1
+*I *356:Z O *D BUF_X1
+*CAP
+1 *593:A 0
+2 *374:A1 0.00016215
+3 *356:Z 0.000278651
+4 *83:24 0.000533075
+5 *83:12 0.000649576
+6 *374:A1 *457:A 0
+7 *374:A1 *457:B 3.51536e-06
+8 *374:A1 *457:CI 0
+9 *374:A1 *458:A 3.65322e-06
+10 *374:A1 *458:CI 0
+11 *374:A1 *507:B 0
+12 *374:A1 *90:18 0
+13 *83:12 *477:CI 2.57557e-05
+14 *83:12 *478:B 0
+15 *83:12 *478:CI 0
+16 *83:12 *510:A 8.11762e-05
+17 *83:12 *581:A 0
+18 *83:12 *297:8 1.70588e-05
+19 *83:12 *297:14 7.90853e-06
+20 *83:24 *458:A 3.83453e-06
+21 *83:24 *465:A 3.83628e-05
+22 *83:24 *465:CI 7.09501e-06
+23 *83:24 *471:A 3.34038e-05
+24 *83:24 *471:B 0
+25 *83:24 *471:CI 0
+26 *83:24 *478:B 0
+27 *83:24 *507:B 0
+28 *83:24 *128:12 2.39261e-05
+29 *83:24 *297:14 7.90853e-06
+30 *83:24 *297:26 6.26672e-05
+31 *375:A *374:A1 7.85536e-06
+32 *386:A *83:24 1.44965e-05
+*RES
+1 *356:Z *83:12 46.1429 
+2 *83:12 *83:24 43.2143 
+3 *83:24 *374:A1 21.6786 
+4 *83:12 *593:A 5 
+*END
+
+*D_NET *270 0.000314923
+*CONN
+*I *584:A I *D BUF_X1
+*I *512:S O *D HA_X1
+*CAP
+1 *584:A 0.000153769
+2 *512:S 0.000153769
+3 *584:A product[7] 6.6701e-06
+4 *512:B *584:A 7.16188e-07
+5 *95:6 *584:A 0
+*RES
+1 *512:S *584:A 34.9286 
+*END
+
+*D_NET *271 0.000223365
+*CONN
+*I *585:A I *D BUF_X1
+*I *498:S O *D FA_X1
+*CAP
+1 *585:A 0.000110723
+2 *498:S 0.000110723
+3 *96:8 *585:A 1.91954e-06
+*RES
+1 *498:S *585:A 21.2143 
+*END
+
+*D_NET *272 0.000202015
+*CONN
+*I *586:A I *D BUF_X1
+*I *499:S O *D FA_X1
+*CAP
+1 *586:A 9.53291e-05
+2 *499:S 9.53291e-05
+3 *499:A *586:A 1.13571e-05
+*RES
+1 *499:S *586:A 19.8571 
+*END
+
+*D_NET *84 0.00237734
+*CONN
+*I *592:A I *D BUF_X1
+*I *372:A1 I *D NAND2_X1
+*I *351:Z O *D BUF_X1
+*CAP
+1 *592:A 0
+2 *372:A1 0.000147049
+3 *351:Z 0.000338563
+4 *84:16 0.00064047
+5 *84:14 0.000610229
+6 *84:10 0.000455371
+7 *372:A1 *417:A1 0
+8 *372:A1 *459:A 5.75407e-06
+9 *372:A1 *459:B 0
+10 *372:A1 *459:CI 0
+11 *372:A1 *464:B 0
+12 *84:10 *447:A2 0
+13 *84:10 *493:B 1.30565e-05
+14 *84:10 *499:B 2.55331e-06
+15 *84:10 *85:8 0
+16 *84:10 *85:17 0
+17 *84:10 *296:8 2.12661e-05
+18 *84:14 *439:A2 6.48216e-07
+19 *84:14 *486:A 1.54649e-06
+20 *84:14 *85:17 0
+21 *84:14 *217:14 7.72537e-06
+22 *84:14 *296:8 6.0887e-06
+23 *84:14 *296:32 1.77191e-05
+24 *84:14 *301:14 0
+25 *84:16 *361:A2 2.52965e-06
+26 *84:16 *472:A 3.41146e-05
+27 *84:16 *472:B 3.3007e-05
+28 *84:16 *85:17 0
+29 *84:16 *296:45 0
+30 *84:16 *296:53 0
+31 *84:16 *296:59 0
+32 *84:16 *301:14 8.62472e-06
+33 *362:A *372:A1 7.32112e-06
+34 *362:A *84:16 5.21889e-07
+35 *373:A *372:A1 0
+36 *400:A *84:16 0
+37 *440:A *84:14 1.6149e-05
+38 *448:A *84:10 7.03073e-06
+*RES
+1 *351:Z *84:10 40.1072 
+2 *84:10 *84:14 13.3571 
+3 *84:14 *84:16 50.6072 
+4 *84:16 *372:A1 19.8214 
+5 *84:10 *592:A 5 
+*END
+
+*D_NET *85 0.00238635
+*CONN
+*I *417:A1 I *D NAND2_X1
+*I *591:A I *D BUF_X1
+*I *346:Z O *D BUF_X1
+*CAP
+1 *417:A1 0.000345063
+2 *591:A 0
+3 *346:Z 0.000149959
+4 *85:17 0.000836196
+5 *85:15 0.000512581
+6 *85:8 0.000171406
+7 *417:A1 *423:A2 6.48216e-07
+8 *417:A1 *459:B 6.71316e-06
+9 *417:A1 *460:A 3.83783e-05
+10 *417:A1 *460:B 5.11118e-06
+11 *417:A1 *466:A 1.76665e-06
+12 *417:A1 *466:B 0
+13 *417:A1 *473:A 4.82322e-05
+14 *417:A1 *295:24 0
+15 *417:A1 *295:30 0
+16 *417:A1 *296:59 1.98064e-05
+17 *85:8 *447:A2 0
+18 *85:8 *500:B 0
+19 *85:8 *572:A 2.89521e-06
+20 *85:15 *493:CI 0
+21 *85:17 *447:A2 2.13261e-05
+22 *85:17 *473:B 0
+23 *85:17 *473:CI 3.69318e-07
+24 *85:17 *480:A 7.62806e-06
+25 *85:17 *486:A 0
+26 *85:17 *486:B 0.000153235
+27 *85:17 *493:CI 0
+28 *85:17 *500:B 0
+29 *85:17 *217:14 0
+30 *85:17 *295:18 0
+31 *85:17 *295:24 0
+32 *85:17 *296:53 4.57462e-05
+33 *85:17 *296:59 1.18232e-06
+34 *372:A1 *417:A1 0
+35 *418:A *417:A1 2.39679e-06
+36 *424:A *417:A1 1.57087e-05
+37 *432:A *417:A1 0
+38 *438:A *85:17 0
+39 *448:A *85:8 0
+40 *84:10 *85:8 0
+41 *84:10 *85:17 0
+42 *84:14 *85:17 0
+43 *84:16 *85:17 0
+*RES
+1 *346:Z *85:8 19.6786 
+2 *85:8 *591:A 5 
+3 *85:8 *85:15 2.28572 
+4 *85:15 *85:17 55.25 
+5 *85:17 *417:A1 43.5357 
+*END
+
+*D_NET *311 0.0011833
+*CONN
+*I *372:A2 I *D NAND2_X1
+*I *417:A2 I *D NAND2_X1
+*I *370:A2 I *D NAND2_X1
+*I *368:A2 I *D NAND2_X1
+*I *419:A2 I *D NAND2_X1
+*I *607:Z O *D BUF_X1
+*CAP
+1 *372:A2 2.22409e-05
+2 *417:A2 0
+3 *370:A2 6.84078e-06
+4 *368:A2 8.10175e-06
+5 *419:A2 5.82141e-05
+6 *607:Z 0.000135382
+7 *311:18 0.000131991
+8 *311:16 0.00018107
+9 *311:10 0.000161213
+10 *311:8 0.000210283
+11 *368:A1 *368:A2 2.52965e-06
+12 *368:A1 *370:A2 0
+13 *368:A1 *419:A2 8.66617e-05
+14 *368:A1 *311:18 2.96955e-05
+15 *369:A *370:A2 0
+16 *370:A1 *370:A2 3.09143e-06
+17 *371:A *311:16 0.000133944
+18 *373:A *311:8 0
+19 *418:A *311:8 2.23415e-06
+20 *459:B *372:A2 0
+21 *459:B *311:10 0
+22 *460:A *311:10 0
+23 *461:A *311:16 0
+24 *461:B *311:16 5.16528e-06
+25 *461:B *311:18 4.64381e-06
+*RES
+1 *607:Z *311:8 23.25 
+2 *311:8 *311:10 5 
+3 *311:10 *311:16 14.8214 
+4 *311:16 *311:18 7.71429 
+5 *311:18 *419:A2 18.4643 
+6 *311:18 *368:A2 10.75 
+7 *311:16 *370:A2 10.75 
+8 *311:10 *417:A2 10 
+9 *311:8 *372:A2 12.2857 
+*END
+
+*D_NET *312 5.5469e-05
+*CONN
+*I *376:A2 I *D NAND2_X1
+*I *608:Z O *D BUF_X1
+*CAP
+1 *376:A2 2.77345e-05
+2 *608:Z 2.77345e-05
+*RES
+1 *608:Z *376:A2 22.9643 
+*END
+
+*D_NET *292 0.00252626
+*CONN
+*I *352:A1 I *D NAND2_X1
+*I *319:A1 I *D NAND2_X1
+*I *395:A1 I *D NAND2_X1
+*I *397:A2 I *D NAND2_X1
+*I *401:A1 I *D NAND2_X1
+*I *411:A1 I *D NAND2_X1
+*I *425:A1 I *D NAND2_X1
+*I *588:Z O *D BUF_X1
+*CAP
+1 *352:A1 0
+2 *319:A1 0.0001638
+3 *395:A1 3.67248e-05
+4 *397:A2 2.74592e-05
+5 *401:A1 0
+6 *411:A1 0
+7 *425:A1 0
+8 *588:Z 9.56421e-05
+9 *292:76 0.000297348
+10 *292:59 0.000240314
+11 *292:52 0.000336297
+12 *292:38 0.000398805
+13 *292:19 0.000270449
+14 *292:8 0.000187551
+15 *319:A1 *387:A2 5.37164e-05
+16 *319:A1 *445:A1 7.19036e-06
+17 *319:A1 *299:28 1.21774e-06
+18 *395:A1 *387:A2 2.75346e-06
+19 *395:A1 *395:A2 8.43215e-07
+20 *292:8 *425:A2 5.52959e-06
+21 *292:8 *293:10 8.62576e-05
+22 *292:19 *293:10 6.85417e-05
+23 *292:38 *293:10 8.43215e-07
+24 *292:38 *293:21 2.61827e-06
+25 *292:38 *305:8 9.4266e-06
+26 *292:38 *305:16 0
+27 *292:52 *293:27 0
+28 *292:52 *303:43 4.78746e-06
+29 *292:52 *305:16 4.92863e-06
+30 *292:59 *293:35 0
+31 *292:76 *293:35 0
+32 *292:76 *293:48 0
+33 *348:A *292:59 0
+34 *353:A *292:38 5.46179e-06
+35 *398:A *397:A2 7.77959e-06
+36 *398:A *292:76 0
+37 *402:A *292:52 4.95829e-06
+38 *412:A *292:38 2.30169e-05
+39 *446:A *319:A1 4.6837e-06
+40 *446:A *292:76 1.3225e-06
+41 *469:CI *292:38 5.74951e-06
+42 *476:A *292:52 2.23871e-06
+43 *476:B *292:38 2.60404e-05
+44 *476:B *292:52 3.30471e-05
+45 *476:CI *292:52 1.39294e-06
+46 *482:A *292:59 0
+47 *482:B *292:59 0
+48 *482:CI *292:59 0
+49 *483:A *292:59 3.89107e-05
+50 *483:B *292:52 0
+51 *483:B *292:59 0
+52 *489:B *292:59 5.06354e-05
+53 *490:A *292:76 4.47741e-06
+54 *490:B *397:A2 0
+55 *490:B *292:59 0
+56 *490:B *292:76 0
+57 *496:A *319:A1 1.01027e-05
+58 *496:B *319:A1 2.11458e-06
+59 *496:B *292:76 1.28122e-06
+60 *497:B *395:A1 0
+61 *502:B *319:A1 0
+*RES
+1 *588:Z *292:8 16.8929 
+2 *292:8 *425:A1 5 
+3 *292:8 *292:19 11.4286 
+4 *292:19 *411:A1 5 
+5 *292:19 *292:38 21.3214 
+6 *292:38 *292:52 33.2857 
+7 *292:52 *401:A1 5 
+8 *292:52 *292:59 13.75 
+9 *292:59 *397:A2 8.78572 
+10 *292:59 *292:76 10.1786 
+11 *292:76 *395:A1 8.85714 
+12 *292:76 *319:A1 24.6072 
+13 *292:38 *352:A1 5 
+*END
+
+*D_NET *293 0.00277538
+*CONN
+*I *357:A1 I *D NAND2_X1
+*I *453:A1 I *D NAND2_X1
+*I *347:A1 I *D NAND2_X1
+*I *387:A2 I *D NAND2_X1
+*I *445:A2 I *D NAND2_X1
+*I *441:A2 I *D NAND2_X1
+*I *389:A1 I *D NAND2_X1
+*I *589:Z O *D BUF_X1
+*CAP
+1 *357:A1 5.76289e-05
+2 *453:A1 9.90593e-06
+3 *347:A1 0
+4 *387:A2 0.000163103
+5 *445:A2 0
+6 *441:A2 0
+7 *389:A1 0
+8 *589:Z 0
+9 *293:48 0.000320152
+10 *293:35 0.00032901
+11 *293:27 0.000354345
+12 *293:21 0.000362306
+13 *293:10 0.000313325
+14 *293:4 0.000200937
+15 *357:A1 *308:12 8.43215e-07
+16 *357:A1 *308:23 9.08971e-06
+17 *387:A2 *395:A2 4.32144e-07
+18 *387:A2 *299:28 7.16188e-07
+19 *293:10 *307:10 0
+20 *293:10 *308:23 0
+21 *293:10 *308:42 7.07065e-05
+22 *293:21 *305:16 7.72792e-06
+23 *293:21 *305:31 2.75346e-06
+24 *293:27 *303:43 2.50761e-05
+25 *293:27 *305:31 4.97191e-06
+26 *293:48 *395:A2 2.89018e-05
+27 *293:48 *300:22 0.000127439
+28 *319:A1 *387:A2 5.37164e-05
+29 *348:A *293:27 2.39679e-06
+30 *353:A *293:27 0
+31 *358:A *357:A1 2.16072e-07
+32 *390:A *293:10 6.45035e-06
+33 *390:A *293:21 4.37595e-06
+34 *395:A1 *387:A2 2.75346e-06
+35 *412:A *293:21 0
+36 *419:A1 *357:A1 1.76415e-05
+37 *442:A *293:35 2.83077e-06
+38 *442:A *293:48 2.16072e-07
+39 *454:A *453:A1 4.32151e-06
+40 *454:A *293:27 8.19405e-06
+41 *468:B *293:10 0
+42 *468:B *293:21 1.16447e-05
+43 *469:A *293:21 0
+44 *469:B *293:21 0
+45 *469:CI *293:21 4.47741e-06
+46 *475:A *293:27 7.02617e-06
+47 *475:B *453:A1 0
+48 *475:B *293:21 0
+49 *476:A *293:27 5.75407e-06
+50 *476:B *293:27 0
+51 *482:A *293:35 5.52692e-06
+52 *482:B *293:27 3.32909e-05
+53 *482:B *293:35 4.11317e-05
+54 *482:CI *293:35 1.00295e-05
+55 *489:A *293:48 5.74951e-06
+56 *489:B *293:35 0
+57 *489:B *293:48 0
+58 *489:CI *293:48 0
+59 *495:B *293:48 0
+60 *496:B *293:48 0
+61 *497:B *387:A2 0
+62 *503:B *387:A2 0
+63 *292:8 *293:10 8.62576e-05
+64 *292:19 *293:10 6.85417e-05
+65 *292:38 *293:10 8.43215e-07
+66 *292:38 *293:21 2.61827e-06
+67 *292:52 *293:27 0
+68 *292:59 *293:35 0
+69 *292:76 *293:35 0
+70 *292:76 *293:48 0
+*RES
+1 *589:Z *293:4 5 
+2 *293:4 *293:10 20.1072 
+3 *293:10 *389:A1 5 
+4 *293:10 *293:21 18.2857 
+5 *293:21 *293:27 21.4286 
+6 *293:27 *293:35 27.7143 
+7 *293:35 *441:A2 5 
+8 *293:35 *293:48 28.6429 
+9 *293:48 *445:A2 5 
+10 *293:48 *387:A2 22.6071 
+11 *293:27 *347:A1 5 
+12 *293:21 *453:A1 6.42857 
+13 *293:4 *357:A1 21.5714 
+*END
+
+*D_NET *294 0.00265687
+*CONN
+*I *403:A2 I *D NAND2_X1
+*I *335:A2 I *D NAND2_X1
+*I *433:A1 I *D NAND2_X1
+*I *359:A1 I *D NAND2_X1
+*I *429:A1 I *D NAND2_X1
+*I *380:A1 I *D NAND2_X1
+*I *341:A2 I *D NAND2_X1
+*I *590:Z O *D BUF_X1
+*CAP
+1 *403:A2 8.71307e-06
+2 *335:A2 0
+3 *433:A1 8.71307e-06
+4 *359:A1 5.04181e-05
+5 *429:A1 1.9929e-05
+6 *380:A1 0
+7 *341:A2 0.000168523
+8 *590:Z 0.000149554
+9 *294:50 0.000202312
+10 *294:48 0.000316774
+11 *294:35 0.000393797
+12 *294:29 0.000301614
+13 *294:27 9.26255e-05
+14 *294:10 0.000318077
+15 *341:A2 *341:A1 1.21774e-06
+16 *341:A2 *300:22 2.89018e-05
+17 *294:10 *300:20 8.93129e-05
+18 *294:10 *300:22 4.26218e-05
+19 *294:29 *403:A1 2.16072e-07
+20 *294:35 *380:A2 8.43215e-07
+21 *294:35 *303:31 0
+22 *294:35 *303:43 3.02351e-05
+23 *294:48 *303:31 0
+24 *336:A *294:29 2.16072e-07
+25 *336:A *294:35 2.83077e-06
+26 *381:A *294:35 1.59673e-05
+27 *404:A *294:29 2.23415e-06
+28 *430:A *429:A1 7.29164e-07
+29 *430:A *294:50 9.02645e-06
+30 *434:A *433:A1 0
+31 *434:A *294:48 3.34038e-05
+32 *467:A *294:50 1.5896e-05
+33 *467:B *359:A1 2.02052e-05
+34 *467:B *294:50 1.8107e-05
+35 *467:CI *294:50 2.01368e-05
+36 *481:B *294:35 0
+37 *481:B *294:48 0
+38 *481:CI *294:48 0
+39 *489:B *294:29 7.98822e-06
+40 *489:B *294:35 8.94571e-06
+41 *489:CI *341:A2 0
+42 *489:CI *294:10 0
+43 *489:CI *294:29 0
+44 *495:A *294:10 0
+45 *495:B *341:A2 5.66077e-05
+46 *495:B *403:A2 0
+47 *495:B *294:29 6.04034e-05
+48 *501:B *294:10 9.78065e-05
+49 *86:20 *294:10 2.39601e-05
+50 *86:20 *294:48 2.10831e-05
+51 *86:20 *294:50 1.69294e-05
+*RES
+1 *590:Z *294:10 30.7857 
+2 *294:10 *341:A2 28.5357 
+3 *294:10 *294:27 5 
+4 *294:27 *294:29 10.25 
+5 *294:29 *294:35 28.2143 
+6 *294:35 *380:A1 10 
+7 *294:35 *294:48 24.0714 
+8 *294:48 *294:50 15.75 
+9 *294:50 *429:A1 7.28572 
+10 *294:50 *359:A1 10.6786 
+11 *294:48 *433:A1 5.92857 
+12 *294:29 *335:A2 5 
+13 *294:27 *403:A2 5.92857 
+*END
+
+*D_NET *295 0.00289776
+*CONN
+*I *407:A2 I *D NAND2_X1
+*I *337:A2 I *D NAND2_X1
+*I *323:A1 I *D NAND2_X1
+*I *437:A1 I *D NAND2_X1
+*I *431:A1 I *D NAND2_X1
+*I *383:A1 I *D NAND2_X1
+*I *423:A1 I *D NAND2_X1
+*I *591:Z O *D BUF_X1
+*CAP
+1 *407:A2 0.000119368
+2 *337:A2 0.000118575
+3 *323:A1 8.89991e-06
+4 *437:A1 8.15016e-06
+5 *431:A1 0
+6 *383:A1 0
+7 *423:A1 1.93979e-05
+8 *591:Z 7.07749e-05
+9 *295:66 0.000168599
+10 *295:64 0.000195223
+11 *295:30 0.00015762
+12 *295:24 0.000284346
+13 *295:18 0.000492227
+14 *295:12 0.000443458
+15 *323:A1 *323:A2 3.09143e-06
+16 *337:A2 *337:A1 8.43215e-07
+17 *423:A1 *307:60 0.000106376
+18 *423:A1 *308:55 8.14241e-05
+19 *423:A1 *308:66 3.02372e-05
+20 *295:18 *337:A1 1.40196e-06
+21 *295:18 *437:A2 4.97191e-06
+22 *295:18 *301:22 6.91187e-06
+23 *295:24 *431:A2 2.34865e-05
+24 *295:24 *437:A2 2.75346e-06
+25 *295:30 *431:A2 2.39679e-06
+26 *295:30 *307:45 1.7111e-05
+27 *295:30 *307:60 7.19036e-06
+28 *324:A *323:A1 2.75346e-06
+29 *324:A *337:A2 8.79703e-06
+30 *384:A *295:30 6.54719e-06
+31 *417:A1 *295:24 0
+32 *417:A1 *295:30 0
+33 *432:A *295:24 2.39679e-06
+34 *432:A *295:30 6.45035e-06
+35 *438:A *437:A1 1.76665e-06
+36 *438:A *295:18 5.34233e-06
+37 *438:A *295:24 1.21774e-06
+38 *466:A *295:30 7.62806e-06
+39 *466:B *295:30 3.53945e-06
+40 *467:CI *295:30 9.62051e-07
+41 *473:A *295:24 0
+42 *473:B *295:24 5.69211e-05
+43 *474:B *295:24 4.05064e-06
+44 *474:B *295:30 2.91039e-05
+45 *474:CI *295:24 0
+46 *480:A *295:18 4.47741e-06
+47 *480:B *295:18 1.36478e-05
+48 *480:B *295:24 1.52374e-05
+49 *481:CI *295:18 0
+50 *486:B *295:18 0
+51 *487:B *295:18 4.85573e-05
+52 *488:CI *337:A2 0
+53 *493:CI *295:18 4.58291e-05
+54 *494:A *295:64 6.8329e-05
+55 *494:A *295:66 1.40196e-05
+56 *494:B *337:A2 1.40433e-05
+57 *494:B *407:A2 0
+58 *494:B *295:12 2.25089e-06
+59 *494:B *295:18 4.61245e-05
+60 *494:B *295:66 0
+61 *494:CI *407:A2 1.17157e-05
+62 *494:CI *295:12 1.76415e-05
+63 *494:CI *295:64 2.30064e-05
+64 *500:B *295:12 3.23363e-05
+65 *500:B *295:18 1.32323e-05
+66 *85:17 *295:18 0
+67 *85:17 *295:24 0
+68 *86:20 *323:A1 0
+69 *86:20 *407:A2 1.50053e-05
+70 *86:20 *295:66 0
+*RES
+1 *591:Z *295:12 24.6071 
+2 *295:12 *295:18 42.7857 
+3 *295:18 *295:24 18.2857 
+4 *295:24 *295:30 16.6071 
+5 *295:30 *423:A1 20.6786 
+6 *295:30 *383:A1 5 
+7 *295:24 *431:A1 5 
+8 *295:18 *437:A1 5.92857 
+9 *295:12 *295:64 15.6786 
+10 *295:64 *295:66 4.75 
+11 *295:66 *323:A1 6.25 
+12 *295:66 *337:A2 18.5357 
+13 *295:64 *407:A2 28.4643 
+*END
+
+*D_NET *296 0.00295506
+*CONN
+*I *435:A1 I *D NAND2_X1
+*I *399:A1 I *D NAND2_X1
+*I *449:A1 I *D NAND2_X1
+*I *361:A1 I *D NAND2_X1
+*I *439:A2 I *D NAND2_X1
+*I *326:A2 I *D NAND2_X1
+*I *447:A2 I *D NAND2_X1
+*I *592:Z O *D BUF_X1
+*CAP
+1 *435:A1 1.70305e-05
+2 *399:A1 0
+3 *449:A1 1.77853e-05
+4 *361:A1 0
+5 *439:A2 8.65099e-06
+6 *326:A2 1.75913e-05
+7 *447:A2 0.000143788
+8 *592:Z 0
+9 *296:59 0.000241245
+10 *296:53 0.000371914
+11 *296:45 0.000388621
+12 *296:32 0.000313439
+13 *296:8 0.000258552
+14 *296:4 0.000178825
+15 *435:A1 *303:23 2.57414e-05
+16 *435:A1 *303:25 1.66988e-05
+17 *449:A1 *363:A2 3.51596e-05
+18 *449:A1 *409:A2 3.02372e-05
+19 *449:A1 *307:60 5.62244e-05
+20 *296:8 *300:18 0
+21 *296:45 *435:A2 7.19036e-06
+22 *296:45 *297:65 0
+23 *296:45 *301:14 2.18916e-05
+24 *296:53 *303:25 0.000171847
+25 *296:59 *363:A2 3.02372e-05
+26 *296:59 *307:60 0.00014561
+27 *296:59 *308:66 0.000120408
+28 *400:A *296:53 6.45303e-06
+29 *400:A *296:59 2.39679e-06
+30 *417:A1 *296:59 1.98064e-05
+31 *436:A *296:45 1.98337e-05
+32 *440:A *439:A2 8.43215e-07
+33 *440:A *296:45 3.88456e-06
+34 *466:CI *449:A1 0
+35 *472:A *296:59 0
+36 *472:B *296:59 0
+37 *493:A *326:A2 4.16143e-05
+38 *493:A *447:A2 1.66988e-05
+39 *493:A *296:8 7.19036e-06
+40 *493:B *326:A2 6.22498e-05
+41 *493:B *447:A2 2.89018e-05
+42 *493:B *296:8 0
+43 *499:B *296:8 1.25189e-05
+44 *84:10 *447:A2 0
+45 *84:10 *296:8 2.12661e-05
+46 *84:14 *439:A2 6.48216e-07
+47 *84:14 *296:8 6.0887e-06
+48 *84:14 *296:32 1.77191e-05
+49 *84:16 *296:45 0
+50 *84:16 *296:53 0
+51 *84:16 *296:59 0
+52 *85:8 *447:A2 0
+53 *85:17 *447:A2 2.13261e-05
+54 *85:17 *296:53 4.57462e-05
+55 *85:17 *296:59 1.18232e-06
+56 *174:12 *296:45 0
+*RES
+1 *592:Z *296:4 5 
+2 *296:4 *296:8 16.25 
+3 *296:8 *447:A2 25.9286 
+4 *296:8 *326:A2 13.6429 
+5 *296:4 *296:32 9.17858 
+6 *296:32 *439:A2 6 
+7 *296:32 *296:45 29.2143 
+8 *296:45 *296:53 25.25 
+9 *296:53 *296:59 32.9643 
+10 *296:59 *361:A1 10 
+11 *296:59 *449:A1 14.3214 
+12 *296:53 *399:A1 5 
+13 *296:45 *435:A1 12.2857 
+*END
+
+*D_NET *86 0.0024847
+*CONN
+*I *590:A I *D BUF_X1
+*I *370:A1 I *D NAND2_X1
+*I *345:Z O *D BUF_X1
+*CAP
+1 *590:A 0
+2 *370:A1 0.000179418
+3 *345:Z 9.81562e-05
+4 *86:20 0.000936488
+5 *86:18 0.000787372
+6 *86:12 0.000128457
+7 *370:A1 *370:A2 3.09143e-06
+8 *370:A1 *461:B 0
+9 *370:A1 *466:B 0
+10 *86:12 *341:A1 0
+11 *86:12 *501:A 2.14856e-06
+12 *86:12 *501:B 4.33476e-05
+13 *86:12 *501:CI 0
+14 *86:12 *573:A 0
+15 *86:18 *299:22 8.08825e-05
+16 *86:20 *323:A1 0
+17 *86:20 *323:A2 0
+18 *86:20 *407:A2 1.50053e-05
+19 *86:20 *467:B 5.17536e-05
+20 *86:20 *473:B 4.99246e-05
+21 *86:20 *481:A 6.38784e-06
+22 *86:20 *481:B 0
+23 *86:20 *481:CI 0
+24 *86:20 *487:B 4.77786e-06
+25 *86:20 *488:B 4.29718e-06
+26 *86:20 *488:CI 2.47548e-05
+27 *86:20 *489:CI 0
+28 *86:20 *494:B 0
+29 *86:20 *494:CI 0
+30 *86:20 *501:B 0
+31 *86:20 *294:10 2.39601e-05
+32 *86:20 *294:48 2.10831e-05
+33 *86:20 *294:50 1.69294e-05
+34 *86:20 *295:66 0
+35 *324:A *86:20 0
+36 *342:A *86:12 0
+37 *360:A *370:A1 0
+38 *360:A *86:20 2.73569e-07
+39 *381:A *86:20 0
+40 *404:A *86:20 0
+41 *434:A *86:20 6.19568e-06
+*RES
+1 *345:Z *86:12 25.5357 
+2 *86:12 *86:18 14.3214 
+3 *86:18 *86:20 82.1072 
+4 *86:20 *370:A1 22.5357 
+5 *86:12 *590:A 5 
+*END
+
+*D_NET *297 0.00261975
+*CONN
+*I *415:A1 I *D NAND2_X1
+*I *315:A1 I *D NAND2_X1
+*I *443:A1 I *D NAND2_X1
+*I *378:A1 I *D NAND2_X1
+*I *385:A1 I *D NAND2_X1
+*I *409:A1 I *D NAND2_X1
+*I *363:A1 I *D NAND2_X1
+*I *593:Z O *D BUF_X1
+*CAP
+1 *415:A1 5.87737e-06
+2 *315:A1 0
+3 *443:A1 0
+4 *378:A1 0.000108068
+5 *385:A1 8.15016e-06
+6 *409:A1 4.00354e-06
+7 *363:A1 9.98951e-05
+8 *593:Z 2.93194e-05
+9 *297:65 0.000398342
+10 *297:59 0.000439645
+11 *297:26 0.000311328
+12 *297:14 0.000304953
+13 *297:10 0.000258674
+14 *297:8 5.51258e-05
+15 *363:A1 *363:A2 8.86498e-05
+16 *363:A1 *409:A2 8.43215e-07
+17 *378:A1 *443:A2 2.75346e-06
+18 *409:A1 *409:A2 2.25089e-06
+19 *415:A1 *415:A2 1.21774e-06
+20 *297:59 *415:A2 7.72537e-06
+21 *297:59 *301:8 3.02351e-05
+22 *297:59 *303:12 2.56784e-05
+23 *297:65 *443:A2 6.74733e-06
+24 *297:65 *300:18 0
+25 *297:65 *301:8 2.57414e-05
+26 *297:65 *301:14 6.86795e-05
+27 *316:A *297:65 0
+28 *364:A *363:A1 7.29357e-06
+29 *386:A *385:A1 1.76665e-06
+30 *386:A *297:14 6.0887e-06
+31 *386:A *297:26 1.21774e-06
+32 *410:A *297:26 9.46688e-05
+33 *416:A *415:A1 2.75346e-06
+34 *416:A *297:8 0
+35 *416:A *297:10 7.29164e-07
+36 *444:A *378:A1 4.6314e-06
+37 *444:A *297:65 1.21774e-06
+38 *450:A *363:A1 3.22421e-06
+39 *450:A *409:A1 2.39679e-06
+40 *450:A *297:26 0
+41 *464:B *297:26 2.22337e-05
+42 *465:A *297:26 6.40668e-06
+43 *465:CI *297:26 0
+44 *478:A *297:59 0
+45 *478:B *415:A1 0
+46 *478:B *297:8 0
+47 *478:CI *297:59 4.87096e-06
+48 *479:A *297:59 0
+49 *485:B *297:59 2.50761e-05
+50 *485:CI *297:65 7.77781e-06
+51 *492:A *297:65 0
+52 *498:CI *378:A1 0
+53 *498:CI *297:65 0
+54 *596:A *297:65 0
+55 *83:12 *297:8 1.70588e-05
+56 *83:12 *297:14 7.90853e-06
+57 *83:24 *297:14 7.90853e-06
+58 *83:24 *297:26 6.26672e-05
+59 *128:12 *363:A1 0
+60 *128:12 *297:26 4.79525e-05
+61 *174:12 *297:14 0
+62 *174:12 *297:26 0
+63 *174:12 *297:59 0
+64 *217:14 *297:65 0
+65 *296:45 *297:65 0
+*RES
+1 *593:Z *297:8 8.67857 
+2 *297:8 *297:10 2.28572 
+3 *297:10 *297:14 10.1786 
+4 *297:14 *297:26 36.9286 
+5 *297:26 *363:A1 17.5357 
+6 *297:26 *409:A1 5.75 
+7 *297:14 *385:A1 5.92857 
+8 *297:10 *297:59 22.3571 
+9 *297:59 *297:65 35.75 
+10 *297:65 *378:A1 16.1786 
+11 *297:65 *443:A1 5 
+12 *297:59 *315:A1 10 
+13 *297:8 *415:A1 6.25 
+*END
+
+*D_NET *298 0.00353503
+*CONN
+*I *427:A1 I *D NAND2_X1
+*I *349:A1 I *D NAND2_X1
+*I *405:A2 I *D NAND2_X1
+*I *329:A2 I *D NAND2_X1
+*I *339:A2 I *D NAND2_X1
+*I *413:A1 I *D NAND2_X1
+*I *594:Z O *D BUF_X1
+*CAP
+1 *427:A1 0.000183701
+2 *349:A1 2.31289e-05
+3 *405:A2 0.000211754
+4 *329:A2 0
+5 *339:A2 0
+6 *413:A1 0
+7 *594:Z 5.03956e-05
+8 *298:42 0.00039901
+9 *298:33 0.000290649
+10 *298:29 0.000352372
+11 *298:18 0.000556416
+12 *298:8 0.000564662
+13 *405:A2 *393:A2 3.27308e-05
+14 *427:A1 *309:26 0
+15 *427:A1 *309:49 2.23415e-06
+16 *298:18 *391:A1 1.32323e-05
+17 *298:18 *309:26 4.73134e-05
+18 *298:18 *309:49 1.46907e-05
+19 *298:33 *339:A1 1.21774e-06
+20 *298:42 *339:A1 7.9624e-06
+21 *298:42 *309:80 0
+22 *330:A *405:A2 1.87369e-06
+23 *330:A *298:42 2.75346e-06
+24 *340:A *298:42 8.75034e-05
+25 *349:A2 *298:33 6.48216e-07
+26 *350:A *298:29 0
+27 *392:A *298:18 4.68638e-06
+28 *393:A1 *405:A2 1.7578e-05
+29 *394:A *405:A2 7.77126e-05
+30 *406:A *405:A2 1.39251e-05
+31 *414:A *298:18 6.45035e-06
+32 *414:A *298:29 2.39679e-06
+33 *428:A *427:A1 2.75346e-06
+34 *463:CI *427:A1 7.16193e-06
+35 *464:B *298:18 1.13406e-05
+36 *464:CI *298:18 7.87454e-06
+37 *470:A *298:18 0
+38 *470:B *298:18 4.43412e-05
+39 *471:B *298:18 0
+40 *471:CI *298:18 0
+41 *477:CI *349:A1 0
+42 *478:B *298:29 0
+43 *478:CI *298:29 2.38139e-06
+44 *484:CI *298:33 0
+45 *484:CI *298:42 0
+46 *491:B *298:42 0
+47 *498:A *405:A2 0
+48 *498:B *405:A2 0
+49 *507:A *427:A1 6.88146e-06
+50 *507:B *298:18 0
+51 *512:A *405:A2 6.43591e-05
+52 *579:A *298:18 1.37673e-05
+53 *599:A *349:A1 4.26902e-05
+54 *599:A *298:29 5.6401e-05
+55 *599:A *298:33 0
+56 *81:12 *427:A1 1.8578e-05
+57 *91:23 *298:18 6.36235e-05
+58 *93:10 *349:A1 2.57414e-05
+59 *95:6 *405:A2 0.000124984
+60 *95:23 *405:A2 1.91747e-05
+61 *96:12 *405:A2 5.59765e-05
+*RES
+1 *594:Z *298:8 14.3214 
+2 *298:8 *298:18 45.3572 
+3 *298:18 *413:A1 5 
+4 *298:18 *298:29 28.2143 
+5 *298:29 *298:33 15.25 
+6 *298:33 *339:A2 5 
+7 *298:33 *298:42 21.1786 
+8 *298:42 *329:A2 5 
+9 *298:42 *405:A2 46.0714 
+10 *298:29 *349:A1 13.6429 
+11 *298:8 *427:A1 29.4286 
+*END
+
+*D_NET *299 0.00143783
+*CONN
+*I *378:A2 I *D NAND2_X1
+*I *447:A1 I *D NAND2_X1
+*I *407:A1 I *D NAND2_X1
+*I *341:A1 I *D NAND2_X1
+*I *319:A2 I *D NAND2_X1
+*I *387:A1 I *D NAND2_X1
+*I *595:Z O *D BUF_X1
+*CAP
+1 *378:A2 0
+2 *447:A1 0
+3 *407:A1 0
+4 *341:A1 6.95247e-06
+5 *319:A2 0
+6 *387:A1 8.71307e-06
+7 *595:Z 0.000100779
+8 *299:28 0.000155527
+9 *299:22 0.000285344
+10 *299:16 0.00028595
+11 *299:14 0.000263938
+12 *299:12 0.000210344
+13 *319:A1 *299:28 1.21774e-06
+14 *320:A *387:A1 0
+15 *320:A *299:28 2.39679e-06
+16 *341:A2 *341:A1 1.21774e-06
+17 *342:A *341:A1 2.39679e-06
+18 *387:A2 *299:28 7.16188e-07
+19 *388:A *299:28 1.21774e-06
+20 *498:A *299:12 0
+21 *499:CI *299:12 0
+22 *499:CI *299:14 0
+23 *500:CI *299:14 0
+24 *500:CI *299:16 0
+25 *501:CI *299:16 0
+26 *501:CI *299:22 0
+27 *502:B *299:28 0
+28 *502:CI *299:28 0
+29 *503:B *299:28 0
+30 *86:12 *341:A1 0
+31 *86:18 *299:22 8.08825e-05
+32 *96:12 *299:12 3.02372e-05
+*RES
+1 *595:Z *299:12 21.4286 
+2 *299:12 *299:14 11.7857 
+3 *299:14 *299:16 16.5357 
+4 *299:16 *299:22 15.5 
+5 *299:22 *299:28 20.25 
+6 *299:28 *387:A1 5.92857 
+7 *299:28 *319:A2 5 
+8 *299:22 *341:A1 10.75 
+9 *299:16 *407:A1 10 
+10 *299:14 *447:A1 10 
+11 *299:12 *378:A2 10 
+*END
+
+*D_NET *300 0.00175771
+*CONN
+*I *443:A2 I *D NAND2_X1
+*I *326:A1 I *D NAND2_X1
+*I *323:A2 I *D NAND2_X1
+*I *403:A1 I *D NAND2_X1
+*I *445:A1 I *D NAND2_X1
+*I *395:A2 I *D NAND2_X1
+*I *596:Z O *D BUF_X1
+*CAP
+1 *443:A2 7.25001e-06
+2 *326:A1 2.18762e-05
+3 *323:A2 6.84078e-06
+4 *403:A1 8.40651e-06
+5 *445:A1 6.50469e-06
+6 *395:A2 3.74474e-05
+7 *596:Z 5.89392e-05
+8 *300:22 0.000167592
+9 *300:20 0.000225903
+10 *300:18 0.000377909
+11 *300:12 0.000326159
+12 *300:8 9.3261e-05
+13 *319:A1 *445:A1 7.19036e-06
+14 *323:A1 *323:A2 3.09143e-06
+15 *327:A *326:A1 3.19164e-07
+16 *341:A2 *300:22 2.89018e-05
+17 *378:A1 *443:A2 2.75346e-06
+18 *387:A2 *395:A2 4.32144e-07
+19 *395:A1 *395:A2 8.43215e-07
+20 *396:A *395:A2 1.72084e-05
+21 *404:A *403:A1 2.39679e-06
+22 *446:A *445:A1 2.39679e-06
+23 *489:CI *300:22 0
+24 *493:B *326:A1 4.97191e-06
+25 *493:B *300:18 2.31008e-05
+26 *496:B *395:A2 0
+27 *497:B *395:A2 0
+28 *596:A *300:8 3.07768e-05
+29 *86:20 *323:A2 0
+30 *293:48 *395:A2 2.89018e-05
+31 *293:48 *300:22 0.000127439
+32 *294:10 *300:20 8.93129e-05
+33 *294:10 *300:22 4.26218e-05
+34 *294:29 *403:A1 2.16072e-07
+35 *296:8 *300:18 0
+36 *297:65 *443:A2 6.74733e-06
+37 *297:65 *300:18 0
+*RES
+1 *596:Z *300:8 17.0357 
+2 *300:8 *300:12 7.96429 
+3 *300:12 *300:18 34.7857 
+4 *300:18 *300:20 11.7857 
+5 *300:20 *300:22 16.5357 
+6 *300:22 *395:A2 14.3929 
+7 *300:22 *445:A1 10.75 
+8 *300:20 *403:A1 10.75 
+9 *300:18 *323:A2 10.75 
+10 *300:12 *326:A1 7.67857 
+11 *300:8 *443:A2 11.75 
+*END
+
+*D_NET *301 0.00220887
+*CONN
+*I *315:A2 I *D NAND2_X1
+*I *439:A1 I *D NAND2_X1
+*I *337:A1 I *D NAND2_X1
+*I *335:A1 I *D NAND2_X1
+*I *441:A1 I *D NAND2_X1
+*I *397:A1 I *D NAND2_X1
+*I *597:Z O *D BUF_X1
+*CAP
+1 *315:A2 9.17379e-06
+2 *439:A1 0
+3 *337:A1 5.9058e-06
+4 *335:A1 0
+5 *441:A1 0
+6 *397:A1 8.7025e-05
+7 *597:Z 0.00014124
+8 *301:32 0.000161647
+9 *301:30 0.000219059
+10 *301:22 0.000296798
+11 *301:14 0.000284852
+12 *301:8 0.00028881
+13 *301:8 *597:A 1.04526e-05
+14 *337:A2 *337:A1 8.43215e-07
+15 *338:A *301:30 4.37715e-05
+16 *485:CI *301:8 0
+17 *485:CI *301:14 0
+18 *486:CI *301:22 0.000234197
+19 *487:A *301:22 3.61829e-05
+20 *487:B *301:22 7.19036e-06
+21 *487:CI *301:22 6.76399e-05
+22 *487:CI *301:30 0
+23 *488:A *301:30 7.05034e-05
+24 *488:B *301:22 0
+25 *489:A *301:32 0
+26 *489:B *397:A1 0
+27 *489:B *301:32 0
+28 *490:CI *397:A1 0
+29 *491:B *301:8 0
+30 *84:14 *301:14 0
+31 *84:16 *301:14 8.62472e-06
+32 *217:14 *301:14 0
+33 *217:14 *301:22 8.00908e-05
+34 *295:18 *337:A1 1.40196e-06
+35 *295:18 *301:22 6.91187e-06
+36 *296:45 *301:14 2.18916e-05
+37 *297:59 *301:8 3.02351e-05
+38 *297:65 *301:8 2.57414e-05
+39 *297:65 *301:14 6.86795e-05
+*RES
+1 *597:Z *301:8 25.1786 
+2 *301:8 *301:14 21.3571 
+3 *301:14 *301:22 32.1429 
+4 *301:22 *301:30 23.2143 
+5 *301:30 *301:32 7.71429 
+6 *301:32 *397:A1 19.0714 
+7 *301:32 *441:A1 10 
+8 *301:30 *335:A1 10 
+9 *301:22 *337:A1 5.75 
+10 *301:14 *439:A1 5 
+11 *301:8 *315:A2 10.75 
+*END
+
+*D_NET *302 0.000290474
+*CONN
+*I *339:A1 I *D NAND2_X1
+*I *597:A I *D BUF_X1
+*I *598:Z O *D BUF_X2
+*CAP
+1 *339:A1 1.49676e-05
+2 *597:A 7.0482e-05
+3 *598:Z 3.73836e-05
+4 *302:8 0.000122833
+5 *484:B *302:8 0
+6 *484:CI *597:A 1.80284e-05
+7 *598:A *302:8 7.14654e-06
+8 *298:33 *339:A1 1.21774e-06
+9 *298:42 *339:A1 7.9624e-06
+10 *301:8 *597:A 1.04526e-05
+*RES
+1 *598:Z *302:8 14.3214 
+2 *302:8 *597:A 17.4286 
+3 *302:8 *339:A1 11.75 
+*END
+
+*D_NET *303 0.0020873
+*CONN
+*I *435:A2 I *D NAND2_X1
+*I *437:A2 I *D NAND2_X1
+*I *380:A2 I *D NAND2_X1
+*I *347:A2 I *D NAND2_X1
+*I *401:A2 I *D NAND2_X1
+*I *415:A2 I *D NAND2_X1
+*I *599:Z O *D BUF_X1
+*CAP
+1 *435:A2 7.17197e-06
+2 *437:A2 4.08115e-06
+3 *380:A2 8.51644e-06
+4 *347:A2 0
+5 *401:A2 4.3372e-05
+6 *415:A2 5.28658e-06
+7 *599:Z 0.000116932
+8 *303:43 0.000217643
+9 *303:31 0.000416961
+10 *303:25 0.000373041
+11 *303:23 0.000254857
+12 *303:12 0.000235117
+13 *415:A1 *415:A2 1.21774e-06
+14 *416:A *415:A2 6.82202e-07
+15 *416:A *303:12 1.40196e-06
+16 *435:A1 *303:23 2.57414e-05
+17 *435:A1 *303:25 1.66988e-05
+18 *478:B *303:12 0
+19 *478:CI *303:12 5.50991e-05
+20 *479:CI *303:23 0
+21 *479:CI *303:25 0
+22 *480:B *437:A2 7.72537e-06
+23 *480:CI *303:25 0
+24 *480:CI *303:31 0
+25 *481:B *380:A2 6.48216e-07
+26 *481:B *303:31 7.12794e-06
+27 *483:CI *401:A2 0
+28 *599:A *303:12 6.87239e-06
+29 *292:52 *303:43 4.78746e-06
+30 *293:27 *303:43 2.50761e-05
+31 *294:35 *380:A2 8.43215e-07
+32 *294:35 *303:31 0
+33 *294:35 *303:43 3.02351e-05
+34 *294:48 *303:31 0
+35 *295:18 *437:A2 4.97191e-06
+36 *295:24 *437:A2 2.75346e-06
+37 *296:45 *435:A2 7.19036e-06
+38 *296:53 *303:25 0.000171847
+39 *297:59 *415:A2 7.72537e-06
+40 *297:59 *303:12 2.56784e-05
+*RES
+1 *599:Z *303:12 28.8571 
+2 *303:12 *415:A2 5.75 
+3 *303:12 *303:23 17.4643 
+4 *303:23 *303:25 16.5357 
+5 *303:25 *303:31 29.3572 
+6 *303:31 *303:43 29.8929 
+7 *303:43 *401:A2 19.3214 
+8 *303:43 *347:A2 5 
+9 *303:31 *380:A2 5.75 
+10 *303:25 *437:A2 10.75 
+11 *303:23 *435:A2 10.75 
+*END
+
+*D_NET *305 0.00160404
+*CONN
+*I *352:A2 I *D NAND2_X1
+*I *385:A2 I *D NAND2_X1
+*I *399:A2 I *D NAND2_X1
+*I *431:A2 I *D NAND2_X1
+*I *433:A2 I *D NAND2_X1
+*I *453:A2 I *D NAND2_X1
+*I *601:Z O *D BUF_X1
+*CAP
+1 *352:A2 6.08825e-06
+2 *385:A2 0.000166178
+3 *399:A2 0
+4 *431:A2 3.50886e-05
+5 *433:A2 0
+6 *453:A2 0
+7 *601:Z 4.01633e-05
+8 *305:51 0.000258588
+9 *305:40 0.000253977
+10 *305:31 0.000296029
+11 *305:16 0.000221337
+12 *305:8 9.8037e-05
+13 *353:A *305:16 6.38328e-07
+14 *353:A *305:31 1.27666e-06
+15 *474:A *305:40 0
+16 *474:B *431:A2 5.98709e-05
+17 *475:CI *305:31 0
+18 *475:CI *305:40 0
+19 *476:B *352:A2 7.72792e-06
+20 *476:B *305:8 3.53463e-05
+21 *476:CI *305:16 0
+22 *171:10 *385:A2 0
+23 *174:12 *385:A2 6.38747e-05
+24 *174:12 *305:51 4.12911e-06
+25 *292:38 *305:8 9.4266e-06
+26 *292:38 *305:16 0
+27 *292:52 *305:16 4.92863e-06
+28 *293:21 *305:16 7.72792e-06
+29 *293:21 *305:31 2.75346e-06
+30 *293:27 *305:31 4.97191e-06
+31 *295:24 *431:A2 2.34865e-05
+32 *295:30 *431:A2 2.39679e-06
+*RES
+1 *601:Z *305:8 10.1786 
+2 *305:8 *305:16 15.75 
+3 *305:16 *453:A2 5 
+4 *305:16 *305:31 23.2857 
+5 *305:31 *433:A2 10 
+6 *305:31 *305:40 13.1429 
+7 *305:40 *431:A2 15.75 
+8 *305:40 *305:51 9.07143 
+9 *305:51 *399:A2 10 
+10 *305:51 *385:A2 30.6072 
+11 *305:8 *352:A2 5.75 
+*END
+
+*D_NET *307 0.00178387
+*CONN
+*I *449:A2 I *D NAND2_X1
+*I *409:A2 I *D NAND2_X1
+*I *383:A2 I *D NAND2_X1
+*I *429:A2 I *D NAND2_X1
+*I *389:A2 I *D NAND2_X1
+*I *411:A2 I *D NAND2_X1
+*I *603:Z O *D BUF_X1
+*CAP
+1 *449:A2 0
+2 *409:A2 2.91426e-05
+3 *383:A2 0
+4 *429:A2 0
+5 *389:A2 0
+6 *411:A2 2.33039e-05
+7 *603:Z 7.51111e-05
+8 *307:60 0.000178982
+9 *307:45 0.000342361
+10 *307:30 0.000279147
+11 *307:12 8.45279e-05
+12 *307:10 0.000222961
+13 *409:A2 *363:A2 4.32298e-05
+14 *307:10 *308:42 0
+15 *307:12 *308:42 0
+16 *307:30 *308:42 0
+17 *307:45 *308:42 0
+18 *307:45 *308:55 0
+19 *307:60 *308:55 1.99274e-05
+20 *307:60 *308:66 2.26949e-05
+21 *363:A1 *409:A2 8.43215e-07
+22 *409:A1 *409:A2 2.25089e-06
+23 *423:A1 *307:60 0.000106376
+24 *449:A1 *409:A2 3.02372e-05
+25 *449:A1 *307:60 5.62244e-05
+26 *464:B *409:A2 2.08098e-06
+27 *466:B *307:45 2.90112e-06
+28 *466:CI *307:60 0
+29 *468:A *307:12 1.46216e-05
+30 *468:A *307:30 1.46266e-05
+31 *468:B *307:10 3.90865e-05
+32 *469:B *307:10 1.34578e-05
+33 *506:A *307:10 0
+34 *506:B *307:10 9.86452e-06
+35 *157:10 *307:30 0
+36 *157:10 *307:45 0
+37 *293:10 *307:10 0
+38 *295:30 *307:45 1.7111e-05
+39 *295:30 *307:60 7.19036e-06
+40 *296:59 *307:60 0.00014561
+*RES
+1 *603:Z *307:10 19.1786 
+2 *307:10 *307:12 6.35715 
+3 *307:12 *411:A2 12.2857 
+4 *307:12 *389:A2 10 
+5 *307:10 *307:30 10.4286 
+6 *307:30 *429:A2 10 
+7 *307:30 *307:45 25.8572 
+8 *307:45 *383:A2 5 
+9 *307:45 *307:60 32.1072 
+10 *307:60 *409:A2 19.4643 
+11 *307:60 *449:A2 5 
+*END
+
+*D_NET *308 0.00242088
+*CONN
+*I *363:A2 I *D NAND2_X1
+*I *361:A2 I *D NAND2_X1
+*I *423:A2 I *D NAND2_X1
+*I *359:A2 I *D NAND2_X1
+*I *425:A2 I *D NAND2_X1
+*I *357:A2 I *D NAND2_X1
+*I *604:Z O *D BUF_X1
+*CAP
+1 *363:A2 0.000105958
+2 *361:A2 8.10175e-06
+3 *423:A2 8.57379e-06
+4 *359:A2 0
+5 *425:A2 3.96292e-05
+6 *357:A2 0
+7 *604:Z 0.000142255
+8 *308:66 0.000187878
+9 *308:55 0.000245591
+10 *308:42 0.000369096
+11 *308:23 0.000357094
+12 *308:12 0.000253824
+13 *357:A1 *308:12 8.43215e-07
+14 *357:A1 *308:23 9.08971e-06
+15 *358:A *308:12 0
+16 *363:A1 *363:A2 8.86498e-05
+17 *409:A2 *363:A2 4.32298e-05
+18 *417:A1 *423:A2 6.48216e-07
+19 *420:A *308:23 0
+20 *423:A1 *308:55 8.14241e-05
+21 *423:A1 *308:66 3.02372e-05
+22 *426:A *425:A2 1.45779e-05
+23 *426:A *308:23 6.32461e-06
+24 *449:A1 *363:A2 3.51596e-05
+25 *459:A *363:A2 0
+26 *459:B *363:A2 0
+27 *462:A *308:23 0
+28 *464:B *363:A2 4.05884e-05
+29 *466:B *423:A2 6.48216e-07
+30 *467:B *308:42 1.8578e-05
+31 *467:B *308:55 8.41155e-06
+32 *506:A *308:42 1.41936e-05
+33 *506:B *308:23 2.25658e-05
+34 *506:B *308:42 0
+35 *84:16 *361:A2 2.52965e-06
+36 *90:14 *308:12 4.88118e-06
+37 *91:8 *425:A2 2.37916e-06
+38 *91:8 *308:23 8.41155e-06
+39 *91:8 *308:42 0
+40 *91:19 *363:A2 0
+41 *91:19 *308:42 0
+42 *91:19 *308:55 0
+43 *91:19 *308:66 0
+44 *292:8 *425:A2 5.52959e-06
+45 *293:10 *308:23 0
+46 *293:10 *308:42 7.07065e-05
+47 *296:59 *363:A2 3.02372e-05
+48 *296:59 *308:66 0.000120408
+49 *307:10 *308:42 0
+50 *307:12 *308:42 0
+51 *307:30 *308:42 0
+52 *307:45 *308:42 0
+53 *307:45 *308:55 0
+54 *307:60 *308:55 1.99274e-05
+55 *307:60 *308:66 2.26949e-05
+*RES
+1 *604:Z *308:12 29.6071 
+2 *308:12 *357:A2 5 
+3 *308:12 *308:23 17.2143 
+4 *308:23 *425:A2 14.2143 
+5 *308:23 *308:42 34.6429 
+6 *308:42 *359:A2 10 
+7 *308:42 *308:55 19.5714 
+8 *308:55 *423:A2 10.75 
+9 *308:55 *308:66 11.1071 
+10 *308:66 *361:A2 10.75 
+11 *308:66 *363:A2 26.6071 
+*END
+
+*D_NET *87 0.00137686
+*CONN
+*I *368:A1 I *D NAND2_X1
+*I *589:A I *D BUF_X1
+*I *334:Z O *D BUF_X1
+*CAP
+1 *368:A1 0.000142658
+2 *589:A 0
+3 *334:Z 0.000159652
+4 *87:8 0.00030231
+5 *368:A1 *368:A2 2.52965e-06
+6 *368:A1 *370:A2 0
+7 *368:A1 *419:A1 0.000202771
+8 *368:A1 *419:A2 8.66617e-05
+9 *368:A1 *462:A 0
+10 *368:A1 *462:CI 0
+11 *368:A1 *311:18 2.96955e-05
+12 *87:8 *419:A1 9.07146e-05
+13 *87:8 *88:8 0.000342107
+14 *331:A *87:8 1.65458e-05
+15 *369:A *368:A1 1.21774e-06
+*RES
+1 *334:Z *87:8 36.0357 
+2 *87:8 *589:A 10 
+3 *87:8 *368:A1 31.8214 
+*END
+
+*D_NET *309 0.00380457
+*CONN
+*I *451:A1 I *D NAND2_X1
+*I *354:A1 I *D NAND2_X1
+*I *393:A2 I *D NAND2_X1
+*I *332:A2 I *D NAND2_X1
+*I *343:A2 I *D NAND2_X1
+*I *391:A1 I *D NAND2_X1
+*I *376:A1 I *D NAND2_X1
+*I *605:Z O *D BUF_X1
+*CAP
+1 *451:A1 0
+2 *354:A1 8.27474e-06
+3 *393:A2 0.000286969
+4 *332:A2 0
+5 *343:A2 0
+6 *391:A1 1.42626e-05
+7 *376:A1 0
+8 *605:Z 0.000400633
+9 *309:80 0.000534955
+10 *309:59 0.000348253
+11 *309:57 0.000296271
+12 *309:49 0.00044273
+13 *309:26 0.000391367
+14 *309:12 0.000278529
+15 product[1] *309:12 2.18078e-05
+16 *317:A *309:80 3.83757e-05
+17 *333:A *309:80 7.19234e-06
+18 *344:A *309:59 2.61469e-06
+19 *350:A *309:57 0
+20 *354:A2 *309:57 2.75346e-06
+21 *354:A2 *309:59 4.97191e-06
+22 *355:A *354:A1 1.04584e-06
+23 *355:A *309:57 1.32732e-05
+24 *356:A *309:57 0
+25 *356:A *309:59 0
+26 *365:A1 *309:26 7.29164e-07
+27 *392:A *391:A1 5.10511e-06
+28 *392:A *309:49 6.25876e-06
+29 *393:A1 *393:A2 8.43215e-07
+30 *405:A2 *393:A2 3.27308e-05
+31 *406:A *393:A2 4.68993e-06
+32 *414:A *309:49 2.23415e-06
+33 *427:A1 *309:26 0
+34 *427:A1 *309:49 2.23415e-06
+35 *428:A *309:49 0
+36 *451:A2 *309:49 4.38877e-06
+37 *452:A *309:49 0
+38 *452:A *309:57 1.85676e-05
+39 *463:CI *309:49 0
+40 *464:CI *309:49 3.90865e-05
+41 *470:A *309:49 2.2701e-05
+42 *470:B *309:49 4.43412e-05
+43 *470:CI *309:49 8.56789e-06
+44 *477:A *309:57 3.89107e-05
+45 *477:B *309:57 8.41061e-05
+46 *477:CI *309:57 0
+47 *484:A *309:80 0
+48 *491:CI *309:80 0
+49 *498:A *393:A2 9.27659e-06
+50 *505:A *309:12 0
+51 *507:A *309:26 5.8848e-06
+52 *507:A *309:49 6.56185e-06
+53 *509:A *309:57 1.22401e-05
+54 *509:B *309:57 0.000113795
+55 *510:A *309:59 0
+56 *511:B *309:80 1.3638e-05
+57 *512:B *393:A2 0
+58 *579:A *309:26 1.32323e-05
+59 *583:A *309:80 1.06404e-05
+60 *82:10 *309:12 4.2749e-05
+61 *94:6 *309:80 3.90891e-05
+62 *95:6 *393:A2 3.16848e-05
+63 *95:23 *393:A2 1.99237e-05
+64 *95:23 *309:80 8.43215e-07
+65 *298:18 *391:A1 1.32323e-05
+66 *298:18 *309:26 4.73134e-05
+67 *298:18 *309:49 1.46907e-05
+68 *298:42 *309:80 0
+*RES
+1 *605:Z *309:12 45.4643 
+2 *309:12 *376:A1 5 
+3 *605:Z *309:26 19.3571 
+4 *309:26 *391:A1 7.17857 
+5 *309:26 *309:49 40.8214 
+6 *309:49 *309:57 37.9643 
+7 *309:57 *309:59 10.25 
+8 *309:59 *343:A2 5 
+9 *309:59 *309:80 38.5 
+10 *309:80 *332:A2 5 
+11 *309:80 *393:A2 46.7857 
+12 *309:57 *354:A1 5.92857 
+13 *309:49 *451:A1 5 
+*END
+
+*D_NET *88 0.00110703
+*CONN
+*I *419:A1 I *D NAND2_X1
+*I *588:A I *D BUF_X1
+*I *331:Z O *D BUF_X1
+*CAP
+1 *419:A1 0.000113515
+2 *588:A 9.17379e-06
+3 *331:Z 0.000104211
+4 *88:8 0.0002269
+5 *419:A1 *357:A1 1.76415e-05
+6 *419:A1 *462:A 0
+7 *419:A1 *462:CI 0
+8 *368:A1 *419:A1 0.000202771
+9 *87:8 *419:A1 9.07146e-05
+10 *87:8 *88:8 0.000342107
+*RES
+1 *331:Z *88:8 27.8929 
+2 *88:8 *588:A 10.75 
+3 *88:8 *419:A1 28.1072 
+*END
+
+*D_NET *89 0.000814243
+*CONN
+*I *374:A2 I *D NAND2_X1
+*I *607:A I *D BUF_X1
+*I *455:A2 I *D NAND2_X4
+*I *608:A I *D BUF_X1
+*I *328:Z O *D BUF_X32
+*CAP
+1 *374:A2 5.94662e-05
+2 *607:A 0.000111075
+3 *455:A2 8.71307e-06
+4 *608:A 0
+5 *328:Z 5.55858e-05
+6 *89:22 0.000170541
+7 *89:13 0.000110831
+8 *89:6 0.000157704
+9 *374:A2 *90:14 0
+10 *607:A *90:14 0
+11 *89:13 *457:CI 0
+12 *89:13 *505:B 0
+13 *89:13 *571:A 0
+14 *377:A *89:6 3.19164e-06
+15 *377:A *89:13 6.38328e-07
+16 *455:A1 *374:A2 0.000133405
+17 *455:A1 *89:13 3.09143e-06
+*RES
+1 *328:Z *89:6 10.75 
+2 *89:6 *608:A 5 
+3 *89:6 *89:13 10.25 
+4 *89:13 *455:A2 5.92857 
+5 *89:13 *89:22 5 
+6 *89:22 *607:A 22.4643 
+7 *89:22 *374:A2 18.3929 
+*END
+
+*D_NET *275 0.000244145
+*CONN
+*P product[0] O
+*I *571:Z O *D BUF_X1
+*CAP
+1 product[0] 0.000121318
+2 *571:Z 0.000121318
+3 product[0] product[1] 1.50834e-06
+*RES
+1 *571:Z product[0] 32.4179 
+*END
+
+*D_NET *276 0.000109337
+*CONN
+*P product[10] O
+*I *572:Z O *D BUF_X1
+*CAP
+1 product[10] 4.97225e-05
+2 *572:Z 4.97225e-05
+3 *346:A product[10] 9.89166e-06
+4 *351:A product[10] 0
+*RES
+1 *572:Z product[10] 24.1336 
+*END
+
+*D_NET *277 0.000108864
+*CONN
+*P product[11] O
+*I *573:Z O *D BUF_X1
+*CAP
+1 product[11] 5.4432e-05
+2 *573:Z 5.4432e-05
+*RES
+1 *573:Z product[11] 24.3479 
+*END
+
+*D_NET *278 0.000121797
+*CONN
+*P product[12] O
+*I *574:Z O *D BUF_X1
+*CAP
+1 product[12] 5.78816e-05
+2 *574:Z 5.78816e-05
+3 *345:A product[12] 6.03337e-06
+*RES
+1 *574:Z product[12] 24.9907 
+*END
+
+*D_NET *279 0.000103877
+*CONN
+*P product[13] O
+*I *575:Z O *D BUF_X1
+*CAP
+1 product[13] 5.19387e-05
+2 *575:Z 5.19387e-05
+3 product[13] product[14] 0
+*RES
+1 *575:Z product[13] 24.0621 
+*END
+
+*D_NET *280 0.000372519
+*CONN
+*P product[14] O
+*I *576:Z O *D BUF_X1
+*CAP
+1 product[14] 0.000182854
+2 *576:Z 0.000182854
+3 product[13] product[14] 0
+4 *504:A product[14] 5.11191e-06
+5 *504:CI product[14] 1.69873e-06
+*RES
+1 *576:Z product[14] 28.2936 
+*END
+
+*D_NET *281 0.000280009
+*CONN
+*P product[15] O
+*I *577:Z O *D BUF_X1
+*CAP
+1 product[15] 0.000140005
+2 *577:Z 0.000140005
+*RES
+1 *577:Z product[15] 30.4093 
+*END
+
+*D_NET *282 0.000350051
+*CONN
+*P product[1] O
+*I *578:Z O *D BUF_X1
+*CAP
+1 product[1] 0.000163367
+2 *578:Z 0.000163367
+3 product[1] *309:12 2.18078e-05
+4 product[0] product[1] 1.50834e-06
+*RES
+1 *578:Z product[1] 30.8321 
+*END
+
+*D_NET *283 0.000681724
+*CONN
+*P product[2] O
+*I *579:Z O *D BUF_X1
+*CAP
+1 product[2] 1.30912e-05
+2 *579:Z 0.000318963
+3 *283:14 0.000332055
+4 *463:A *283:14 0
+5 *463:B *283:14 1.36724e-05
+6 *463:CI *283:14 3.94211e-06
+*RES
+1 *579:Z *283:14 48.4072 
+2 *283:14 product[2] 3.4875 
+*END
+
+*D_NET *284 0.000363468
+*CONN
+*P product[3] O
+*I *580:Z O *D BUF_X1
+*CAP
+1 product[3] 0.000181734
+2 *580:Z 0.000181734
+*RES
+1 *580:Z product[3] 35.5061 
+*END
+
+*D_NET *285 0.000374647
+*CONN
+*P product[4] O
+*I *581:Z O *D BUF_X1
+*CAP
+1 product[4] 0.000187324
+2 *581:Z 0.000187324
+3 *318:A product[4] 0
+*RES
+1 *581:Z product[4] 31.0004 
+*END
+
+*D_NET *286 0.000315431
+*CONN
+*P product[5] O
+*I *582:Z O *D BUF_X1
+*CAP
+1 product[5] 0.000157715
+2 *582:Z 0.000157715
+3 *317:A product[5] 0
+4 *356:A product[5] 0
+*RES
+1 *582:Z product[5] 27.6075 
+*END
+
+*D_NET *287 0.000384106
+*CONN
+*P product[6] O
+*I *583:Z O *D BUF_X1
+*CAP
+1 product[6] 0.000192053
+2 *583:Z 0.000192053
+3 *317:A product[6] 0
+*RES
+1 *583:Z product[6] 35.9261 
+*END
+
+*D_NET *288 0.000124065
+*CONN
+*P product[7] O
+*I *584:Z O *D BUF_X1
+*CAP
+1 product[7] 4.60275e-05
+2 *584:Z 4.60275e-05
+3 product[7] product[8] 2.53402e-05
+4 *314:A product[7] 0
+5 *584:A product[7] 6.6701e-06
+*RES
+1 *584:Z product[7] 24.705 
+*END
+
+*D_NET *289 0.000113413
+*CONN
+*P product[8] O
+*I *585:Z O *D BUF_X1
+*CAP
+1 product[8] 3.90904e-05
+2 *585:Z 3.90904e-05
+3 product[7] product[8] 2.53402e-05
+4 *313:A product[8] 9.89166e-06
+*RES
+1 *585:Z product[8] 23.955 
+*END
+
+*D_NET *290 0.000121954
+*CONN
+*P product[9] O
+*I *586:Z O *D BUF_X1
+*CAP
+1 product[9] 6.0977e-05
+2 *586:Z 6.0977e-05
+3 *313:A product[9] 0
+4 *351:A product[9] 0
+*RES
+1 *586:Z product[9] 25.0979 
+*END

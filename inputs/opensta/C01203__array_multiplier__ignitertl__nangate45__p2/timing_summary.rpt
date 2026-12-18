@@ -1,0 +1,26 @@
+min_delay/hold group virtual_clk
+
+                                           Required         Actual
+Endpoint                                      Delay          Delay          Slack
+---------------------------------------------------------------------------------
+product[1] (output)                    -0.129700005    0.220644251    0.350344270 (MET)
+
+max_delay/setup group virtual_clk
+
+                                           Required         Actual
+Endpoint                                      Delay          Delay          Slack
+---------------------------------------------------------------------------------
+product[14] (output)                    0.798400044    1.886443973   -1.088043928 (VIOLATED)
+
+max slew
+
+Pin                                           Limit           Slew          Slack
+---------------------------------------------------------------------------------
+place70/Z                               0.198534995    0.036027815    0.162507176 (MET)
+
+max capacitance
+
+Pin                                           Limit            Cap          Slack
+---------------------------------------------------------------------------------
+_273_/S                                25.253299713    3.769654512   21.483646393 (MET)
+

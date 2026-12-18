@@ -1,0 +1,16 @@
+{
+ "design": "C03027__jtcps15_qsnd_cen__jtcps1",
+ "platform": "nangate45",
+ "status": "pass",
+ "period_ns": 0.205,
+ "clock_k": 0.41,
+ "ref_delay_ns": 0.5012,
+ "timing_path_constrained": true,
+ "wns_ns": 0.0626785,
+ "tns_ns": 0,
+ "violated": false,
+ "cells": 404,
+ "utilization": 0.221091,
+ "signoff": "not run (DRC/LVS not checked for this re-run)",
+ "pilot_period_ns": 2.0
+}

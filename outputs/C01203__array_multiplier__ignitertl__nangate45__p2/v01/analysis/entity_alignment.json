@@ -1,0 +1,38 @@
+{
+  "instance": {
+    "cts": 292,
+    "route": 789,
+    "matched": 292,
+    "route_added": 497,
+    "cts_only": 0,
+    "cts_retention": 1.0,
+    "route_match_rate": 0.3700887198986058
+  },
+  "pin": {
+    "cts": 692,
+    "route": 692,
+    "matched": 692,
+    "route_added": 0,
+    "cts_only": 0,
+    "cts_retention": 1.0,
+    "route_match_rate": 1.0
+  },
+  "port": {
+    "cts": 34,
+    "route": 34,
+    "matched": 34,
+    "route_added": 0,
+    "cts_only": 0,
+    "cts_retention": 1.0,
+    "route_match_rate": 1.0
+  },
+  "net": {
+    "cts": 306,
+    "route": 306,
+    "matched": 306,
+    "route_added": 0,
+    "cts_only": 0,
+    "cts_retention": 1.0,
+    "route_match_rate": 1.0
+  }
+}

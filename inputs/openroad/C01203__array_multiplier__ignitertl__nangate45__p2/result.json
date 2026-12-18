@@ -1,0 +1,16 @@
+{
+ "design": "C01203__array_multiplier__ignitertl",
+ "platform": "nangate45",
+ "status": "pass",
+ "period_ns": 0.998,
+ "clock_k": 0.403,
+ "ref_delay_ns": 2.4772,
+ "timing_path_constrained": true,
+ "wns_ns": -1.08804,
+ "tns_ns": -8.15149,
+ "violated": true,
+ "cells": 292,
+ "utilization": 0.233557,
+ "signoff": "not run (DRC/LVS not checked for this re-run)",
+ "pilot_period_ns": 2.0
+}

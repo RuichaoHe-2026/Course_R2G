@@ -1,0 +1,11 @@
+{
+  "original_manifest_sha256": "1b8a23c2bf123d317ea5316ad8600e8e8d9f701b77dba51de6c96975adca03cd",
+  "old_to_local": {
+    "${DATASET_ROOT}/nangate45_pilot500/C00756__snix_video_alt_pattern_gen__verilaxi__nangate45__p2/5_route.def": "inputs/openroad/C00756__snix_video_alt_pattern_gen__verilaxi__nangate45__p2/5_route.def",
+    "${DATASET_ROOT}/nangate45_pilot500/C00756__snix_video_alt_pattern_gen__verilaxi__nangate45__p2/constraint.sdc": "inputs/openroad/C00756__snix_video_alt_pattern_gen__verilaxi__nangate45__p2/constraint.sdc",
+    "${DATASET_ROOT}/nangate45_pilot500/C00756__snix_video_alt_pattern_gen__verilaxi__nangate45__p2/6_final.spef": "inputs/openroad/C00756__snix_video_alt_pattern_gen__verilaxi__nangate45__p2/6_final.spef",
+    "${DATASET_ROOT}/nangate45/lib/NangateOpenCellLibrary_typical.lib": "inputs/technology/nangate45/lib/NangateOpenCellLibrary_typical.lib",
+    "${DATASET_ROOT}/nangate45/lef/NangateOpenCellLibrary.tech.lef": "inputs/technology/nangate45/lef/NangateOpenCellLibrary.tech.lef",
+    "${DATASET_ROOT}/nangate45/lef/NangateOpenCellLibrary.macro.mod.lef": "inputs/technology/nangate45/lef/NangateOpenCellLibrary.macro.mod.lef"
+  }
+}

@@ -1,0 +1,669 @@
+{
+  "schema": "r2g2_heterograph_metadata_v1",
+  "data_contract_version": "r2g2_four_stage_hetero_pipeline_v4_path_preserving_timing",
+  "feature_availability_contract": {
+    "logical_liberty_sdc_features": true,
+    "die_and_io_floorplan_features": false,
+    "fixed_macro_coordinates": false,
+    "standard_cell_coordinates": false,
+    "pin_coordinates": false,
+    "hpwl": false,
+    "congestion_inputs": false,
+    "gate_gate_geometry": false
+  },
+  "auxiliary_edge_availability_contract": {
+    "logical_gate_pin_net_edges": "model_input_all_stages",
+    "gate_congestion_geom_edges": "model_input_cts_and_route_only",
+    "timing_path_edges": "path_occurrence_preserving_label_only_all_stages_when_available",
+    "rc_coupling_edges": "label_only_all_stages_when_available",
+    "rc_resistance_edges": "label_only_all_stages_when_available",
+    "label_only_edge_encoder_policy": "exclude_from_message_passing_input"
+  },
+  "shared_label_contract": {
+    "source_stage": "route_or_post_route",
+    "same_values_and_masks_across_all_prediction_stages": true,
+    "labels_are_not_model_input_features": true
+  },
+  "design_name": "C01203__array_multiplier__ignitertl__nangate45__p2",
+  "feature_profile": "pre_route",
+  "schemas": {
+    "node_x": {
+      "gate": [
+        "x_um",
+        "y_um",
+        "center_x_um",
+        "center_y_um",
+        "center_x_normalized",
+        "center_y_normalized",
+        "cell_type_id",
+        "cell_function_id",
+        "is_sequential_cell",
+        "is_buffer_cell",
+        "is_inverter_cell",
+        "is_clock_buffer_cell",
+        "is_clock_gate_cell",
+        "drive_strength",
+        "cell_area_um2",
+        "cell_leakage_power",
+        "clock_domain_id",
+        "timing_forward_level",
+        "timing_reverse_level",
+        "timing_level_valid",
+        "orientation_id",
+        "placement_status_id",
+        "placement_valid",
+        "congestion_pin_density",
+        "congestion_cell_density",
+        "congestion_net_density",
+        "congestion_rudy",
+        "congestion_rudy_pin",
+        "congestion_feature_valid",
+        "graph_id"
+      ],
+      "net": [
+        "net_type_id",
+        "pin_count",
+        "fanout",
+        "num_drivers",
+        "num_sinks",
+        "connects_macro_flag",
+        "is_clock_net",
+        "clock_domain_id",
+        "total_sink_cap_fF",
+        "net_bbox_width_um",
+        "net_bbox_height_um",
+        "hpwl_um",
+        "stage_net_count",
+        "stage_direct_net_count",
+        "stage_inferred_backend_net_count",
+        "stage_net_split_flag",
+        "stage_net_renamed_flag",
+        "stage_net_anchor_count",
+        "stage_net_anchor_coverage",
+        "stage_net_alignment_valid",
+        "stage_lineage_ambiguous_flag",
+        "stage_lineage_valid",
+        "stage_segment_total_hpwl_um",
+        "stage_segment_max_hpwl_um",
+        "stage_segment_mean_hpwl_um",
+        "hpwl_valid",
+        "stage_segment_hpwl_valid",
+        "graph_id"
+      ],
+      "io_pin": [
+        "pin_x_um",
+        "pin_y_um",
+        "pin_x_normalized",
+        "pin_y_normalized",
+        "distance_to_die_left_um",
+        "distance_to_die_right_um",
+        "distance_to_die_bottom_um",
+        "distance_to_die_top_um",
+        "pin_position_valid",
+        "pin_direction_id",
+        "pin_role_id",
+        "is_clock_port",
+        "is_driver_pin",
+        "is_sink_pin",
+        "is_timing_startpoint",
+        "is_timing_endpoint",
+        "clock_domain_id",
+        "clock_period_ns",
+        "clock_uncertainty_ns",
+        "clock_constraint_valid",
+        "input_delay_ns",
+        "output_delay_ns",
+        "io_constraint_valid",
+        "pin_layer_id",
+        "timing_forward_level",
+        "timing_reverse_level",
+        "timing_level_valid",
+        "net_type_id",
+        "nearest_tap_distance_um",
+        "graph_id"
+      ],
+      "pin": [
+        "pin_type_id",
+        "pin_role_id",
+        "pin_direction_id",
+        "pin_cap_fF",
+        "pin_max_transition_ns",
+        "pin_max_capacitance_fF",
+        "cell_type_id",
+        "cell_function_id",
+        "owner_drive_strength",
+        "is_clock_pin",
+        "is_data_pin",
+        "is_reset_pin",
+        "is_set_pin",
+        "is_enable_pin",
+        "is_sequential_pin",
+        "is_combinational_pin",
+        "is_driver_pin",
+        "is_sink_pin",
+        "is_timing_startpoint",
+        "is_timing_endpoint",
+        "clock_domain_id",
+        "clock_period_ns",
+        "clock_uncertainty_ns",
+        "clock_constraint_valid",
+        "timing_forward_level",
+        "timing_reverse_level",
+        "timing_level_valid",
+        "pin_x_um",
+        "pin_y_um",
+        "pin_x_normalized",
+        "pin_y_normalized",
+        "distance_to_die_left_um",
+        "distance_to_die_right_um",
+        "distance_to_die_bottom_um",
+        "distance_to_die_top_um",
+        "pin_position_valid",
+        "graph_id"
+      ]
+    },
+    "node_y": {
+      "gate": [
+        "cell_congestion",
+        "ir_drop_mV"
+      ],
+      "net": [
+        "routed_wirelength_um",
+        "ground_cap_pF"
+      ],
+      "io_pin": [
+        "setup_slack_ns",
+        "hold_slack_ns",
+        "setup_point_arrival_ns",
+        "hold_point_arrival_ns",
+        "setup_path_id",
+        "hold_path_id"
+      ],
+      "pin": [
+        "setup_slack_ns",
+        "hold_slack_ns",
+        "setup_point_arrival_ns",
+        "hold_point_arrival_ns",
+        "setup_path_id",
+        "hold_path_id"
+      ]
+    },
+    "node_y_valid_mask": {
+      "gate": [
+        "congestion_valid",
+        "irdrop_valid"
+      ],
+      "net": [
+        "wirelength_valid",
+        "ground_cap_valid"
+      ],
+      "io_pin": [
+        "setup_valid",
+        "hold_valid",
+        "setup_arrival_valid",
+        "hold_arrival_valid",
+        "setup_path_id_valid",
+        "hold_path_id_valid"
+      ],
+      "pin": [
+        "setup_valid",
+        "hold_valid",
+        "setup_arrival_valid",
+        "hold_arrival_valid",
+        "setup_path_id_valid",
+        "hold_path_id_valid"
+      ]
+    },
+    "edge_attr": {
+      "gate→pin": [
+        "cell_type_id",
+        "pin_type_id"
+      ],
+      "pin→net": [
+        "pin_type_id",
+        "net_type_id"
+      ],
+      "io_pin→net": [
+        "pin_direction_id",
+        "net_type_id"
+      ],
+      "gate→congestion_geom→gate": [
+        "euclidean_distance_um"
+      ],
+      "net→rc_coupling→net": [],
+      "pin→rc_resistance→pin": []
+    },
+    "edge_y": {
+      "net→rc_coupling→net": [
+        "coupling_cap_pF"
+      ],
+      "pin→rc_resistance→pin": [
+        "effective_resistance_ohm"
+      ]
+    },
+    "global_features": [
+      "num_logical_cells",
+      "num_logical_nets",
+      "num_ios",
+      "avg_fanout",
+      "die_width_um",
+      "die_height_um",
+      "die_area_um2",
+      "dbu_per_um",
+      "place_density",
+      "place_density_is_default",
+      "core_utilization",
+      "abc_area",
+      "total_lib_pin_cap_fF",
+      "v_nom",
+      "freq_hz",
+      "num_clocks",
+      "min_clock_period_ns",
+      "max_clock_period_ns",
+      "avg_clock_period_ns"
+    ]
+  },
+  "runtime_views": {
+    "helper": "../archive/graph_views.py::to_homogeneous_view",
+    "task_filter": "../archive/graph_views.py::apply_task_view",
+    "pipeline_dependency": false,
+    "duplicated_tensors_stored": false,
+    "homogeneous_target_schema": [
+      "gate:cell_congestion",
+      "gate:ir_drop_mV",
+      "net:routed_wirelength_um",
+      "net:ground_cap_pF",
+      "pin:setup_slack_ns",
+      "pin:hold_slack_ns",
+      "pin:setup_point_arrival_ns",
+      "pin:hold_point_arrival_ns",
+      "pin:setup_path_id",
+      "pin:hold_path_id",
+      "io_pin:setup_slack_ns",
+      "io_pin:hold_slack_ns",
+      "io_pin:setup_point_arrival_ns",
+      "io_pin:hold_point_arrival_ns",
+      "io_pin:setup_path_id",
+      "io_pin:hold_path_id"
+    ]
+  },
+  "label_contract": {
+    "raw_physical_values": true,
+    "normalization_applied": false,
+    "filtering_applied": false,
+    "data_split_applied": false,
+    "valid_mask_semantics": "source_validity_from_label_csv_not_training_selection",
+    "gate": {
+      "schema": [
+        "cell_congestion",
+        "ir_drop_mV"
+      ],
+      "unit": [
+        "dimensionless",
+        "mV"
+      ],
+      "transform": "none",
+      "valid_mask_store": "gate.y_valid_mask"
+    },
+    "net": {
+      "schema": [
+        "routed_wirelength_um",
+        "ground_cap_pF"
+      ],
+      "unit": [
+        "um",
+        "pF"
+      ],
+      "transform": "none",
+      "valid_mask_store": "net.y_valid_mask"
+    },
+    "pin": {
+      "schema": [
+        "setup_slack_ns",
+        "hold_slack_ns",
+        "setup_point_arrival_ns",
+        "hold_point_arrival_ns",
+        "setup_path_id",
+        "hold_path_id"
+      ],
+      "unit": [
+        "ns",
+        "ns",
+        "ns",
+        "ns",
+        "id",
+        "id"
+      ],
+      "transform": "none",
+      "valid_mask_store": "pin.y_valid_mask"
+    },
+    "io_pin": {
+      "schema": [
+        "setup_slack_ns",
+        "hold_slack_ns",
+        "setup_point_arrival_ns",
+        "hold_point_arrival_ns",
+        "setup_path_id",
+        "hold_path_id"
+      ],
+      "unit": [
+        "ns",
+        "ns",
+        "ns",
+        "ns",
+        "id",
+        "id"
+      ],
+      "transform": "none",
+      "valid_mask_store": "io_pin.y_valid_mask"
+    },
+    "timing_edge": {
+      "schema": [
+        "setup_delay_ns",
+        "hold_delay_ns"
+      ],
+      "unit": [
+        "ns",
+        "ns"
+      ],
+      "storage": "edge_y with edge_y_mask",
+      "is_model_input": false,
+      "path_metadata": [
+        "path_id",
+        "path_type_id",
+        "path_edge_index"
+      ],
+      "path_id_scope": "unique_within_graph_id",
+      "path_type_id_map": {
+        "max_setup": 0,
+        "min_hold": 1
+      },
+      "duplicate_endpoint_pairs_are_distinct_occurrences": true
+    },
+    "rc_coupling_edge": {
+      "schema": [
+        "coupling_cap_pF"
+      ],
+      "unit": [
+        "pF"
+      ],
+      "storage": "edge_y with edge_y_mask",
+      "is_model_input": false,
+      "topology_scope": "positive extracted pairs only"
+    },
+    "rc_resistance_edge": {
+      "schema": [
+        "effective_resistance_ohm"
+      ],
+      "unit": [
+        "ohm"
+      ],
+      "storage": "edge_y with edge_y_mask",
+      "is_model_input": false
+    }
+  },
+  "encoding": {
+    "csv": "${COURSE_ROOT}/inputs/encode_map.csv",
+    "sha256": "975fc54a05d74ab7dc7c38b73b7c339a221a1f091bf96b46def3015b9b2e0d91",
+    "selected_rows": 280,
+    "map_sizes": {
+      "cell_type_id": 158,
+      "orientation_id": 9,
+      "placement_status_id": 4,
+      "pin_direction_id": 5,
+      "net_type_id": 7,
+      "pin_type_id": 15,
+      "pin_layer_id": 20,
+      "cell_function_id": 11,
+      "pin_role_id": 18,
+      "clock_domain_id": 33
+    }
+  },
+  "task_edge_policy": {
+    "congestion": {
+      "include_optional": [
+        "gate|congestion_geom|gate"
+      ],
+      "exclude": [
+        "net|rc_coupling|net",
+        "pin|rc_resistance|pin"
+      ]
+    },
+    "wirelength": {
+      "exclude": [
+        "gate|congestion_geom|gate",
+        "net|rc_coupling|net",
+        "pin|rc_resistance|pin"
+      ]
+    },
+    "irdrop": {
+      "exclude": [
+        "gate|congestion_geom|gate",
+        "net|rc_coupling|net",
+        "pin|rc_resistance|pin"
+      ]
+    },
+    "timing": {
+      "include_optional": [],
+      "exclude": [
+        "gate|congestion_geom|gate",
+        "net|rc_coupling|net",
+        "pin|rc_resistance|pin"
+      ]
+    },
+    "ground_cap": {
+      "exclude": [
+        "gate|congestion_geom|gate",
+        "net|rc_coupling|net",
+        "pin|rc_resistance|pin"
+      ]
+    },
+    "coupling_cap": {
+      "include_optional": [
+        "net|rc_coupling|net"
+      ],
+      "exclude": [
+        "gate|congestion_geom|gate",
+        "pin|rc_resistance|pin"
+      ]
+    },
+    "effective_resistance": {
+      "include_optional": [
+        "pin|rc_resistance|pin"
+      ],
+      "exclude": [
+        "gate|congestion_geom|gate",
+        "net|rc_coupling|net"
+      ]
+    },
+    "default": {
+      "exclude": [
+        "gate|congestion_geom|gate",
+        "net|rc_coupling|net",
+        "pin|rc_resistance|pin"
+      ]
+    }
+  },
+  "congestion_geom_stats": {
+    "enabled": false,
+    "requested": true,
+    "prediction_stage": "floorplan",
+    "stage_eligible": false,
+    "disabled_reason": "standard_cell_coordinates_not_trusted_at_input_cutoff",
+    "construction": "four_shifted_2p1um_same_grid_undirected_degree_capped_nearest",
+    "grid_derivation": "15_fast_route_tracks_x_0.14um_metal3_pitch",
+    "grid_step_dbu_at_2000_dbu_per_um": 4200,
+    "window_width_um": 2.1,
+    "window_height_um": 2.1,
+    "link_capacity_per_gate_per_window": 5,
+    "max_undirected_degree_per_window": 5,
+    "max_undirected_degree": 20,
+    "max_undirected_degree_observed": 0,
+    "degree_histogram": {},
+    "neighbor_selection": "deterministic_nearest_with_both_endpoint_degree_cap",
+    "undirected_storage": "two_symmetric_directed_edge_index_entries",
+    "shifted_windows": true,
+    "window_passes": 4,
+    "window_shifts_um": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.05,
+        0.0
+      ],
+      [
+        0.0,
+        1.05
+      ],
+      [
+        1.05,
+        1.05
+      ]
+    ],
+    "windows_per_pass": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "cell_bbox_window_membership": false,
+    "gate_to_grid_mapping": "gate_origin_fixed_2p1um_grid",
+    "multiedges_across_windows_preserved": false,
+    "available_trusted_position_gates": 0,
+    "valid_position_gates": 0,
+    "invalid_position_gates": 200,
+    "connected_gates": 0,
+    "isolated_valid_gates": 0,
+    "grid_count": 0,
+    "max_bucket_occupancy": 0,
+    "candidate_undirected_pairs": 0,
+    "candidate_pair_limit": 10000000,
+    "undirected_pairs": 0,
+    "unique_undirected_pairs": 0,
+    "duplicate_candidate_pairs_across_windows_skipped": 0,
+    "duplicate_undirected_edges_across_windows": 0,
+    "unique_directed_pairs": 0,
+    "directed_edges": 0
+  },
+  "provenance": {
+    "config": "${COURSE_ROOT}/outputs/C01203__array_multiplier__ignitertl__nangate45__p2/v01/fixed_timing.effective_config.json",
+    "base_graph": "${COURSE_ROOT}/outputs/C01203__array_multiplier__ignitertl__nangate45__p2/v01/base_graph/base_graph.pt",
+    "features": "${COURSE_ROOT}/outputs/C01203__array_multiplier__ignitertl__nangate45__p2/v01/stages/floorplan/features",
+    "labels": "${COURSE_ROOT}/outputs/C01203__array_multiplier__ignitertl__nangate45__p2/v01/labels",
+    "feature_profile": "pre_route",
+    "prediction_stage": "floorplan",
+    "feature_cutoff": "post_yosys",
+    "feature_source": "",
+    "encode_map": "${COURSE_ROOT}/inputs/encode_map.csv",
+    "topology_stage": "post_synthesis",
+    "coordinate_stage": "post_yosys",
+    "hpwl_stage": "post_yosys",
+    "hpwl_source": "",
+    "label_stage": "route/post-route",
+    "label_source": "${COURSE_ROOT}/inputs/openroad/C01203__array_multiplier__ignitertl__nangate45__p2/5_route.def",
+    "irdrop_source": "",
+    "timing_source": "${COURSE_ROOT}/inputs/opensta/C01203__array_multiplier__ignitertl__nangate45__p2/paths_max.rpt;${COURSE_ROOT}/inputs/opensta/C01203__array_multiplier__ignitertl__nangate45__p2/paths_min.rpt",
+    "timing_edge_semantics": "directed OpenSTA data paths; delay stored as edge_y, not edge_attr",
+    "rc_source": "${COURSE_ROOT}/inputs/openroad/C01203__array_multiplier__ignitertl__nangate45__p2/6_final.spef",
+    "rc_edge_semantics": "Cc uses symmetric net virtual edges; Reff uses directed driver-pin to sink-pin virtual edges; labels are edge_y only",
+    "label_transform": "none",
+    "label_value_contract": "raw physical values; preprocessing is deferred to model input",
+    "congestion_feature_stage": "current_snapshot",
+    "congestion_geom_edge_source": "trusted gate origins for grid membership; centers for nearest selection",
+    "congestion_geom_edge_reference": "fixed 15xMetal3-pitch (2.1um/4200DBU), same-grid undirected nearest edges with maximum degree five; disabled until standard-cell placement has completed"
+  },
+  "alignment": {
+    "gate_features": {
+      "expected": 200,
+      "actual": 200,
+      "missing": 0,
+      "extra": 0
+    },
+    "net_features": {
+      "expected": 272,
+      "actual": 272,
+      "missing": 0,
+      "extra": 0
+    },
+    "pin_features": {
+      "expected": 624,
+      "actual": 624,
+      "missing": 0,
+      "extra": 0
+    },
+    "gate_labels": {
+      "expected": 200,
+      "actual": 200,
+      "missing": 0,
+      "extra": 0
+    },
+    "net_labels": {
+      "expected": 272,
+      "actual": 272,
+      "missing": 0,
+      "extra": 0
+    },
+    "gate_pin_edges": {
+      "expected": 624,
+      "actual": 624,
+      "missing": 0,
+      "extra": 0
+    },
+    "pin_net_edges": {
+      "expected": 624,
+      "actual": 624,
+      "missing": 0,
+      "extra": 0
+    },
+    "io_net_edges": {
+      "expected": 32,
+      "actual": 32,
+      "missing": 0,
+      "extra": 0
+    },
+    "gate_irdrop_labels": {
+      "expected": 200,
+      "actual": 200,
+      "missing": 0,
+      "extra": 0
+    },
+    "pin_timing_labels": {
+      "expected": 624,
+      "actual": 624,
+      "missing": 0,
+      "extra": 0
+    },
+    "iopin_timing_labels": {
+      "expected": 32,
+      "actual": 32,
+      "missing": 0,
+      "extra": 0
+    },
+    "net_ground_cap_labels": {
+      "expected": 272,
+      "actual": 272,
+      "missing": 0,
+      "extra": 0
+    },
+    "net_coupling_edges": {
+      "source_unordered_pairs": 393,
+      "aligned_unordered_pairs": 393,
+      "missing_endpoints": 0
+    },
+    "pin_net_resistance_edges": {
+      "aligned_directed_edges": 213,
+      "missing_endpoints": 0
+    },
+    "congestion_grid_spec": {
+      "expected": 1,
+      "actual": 0,
+      "missing": 1,
+      "extra": 0,
+      "feature_available_at_cutoff": false
+    }
+  },
+  "alignment_report": "heterograph.alignment.json",
+  "leakage_warning": ""
+}

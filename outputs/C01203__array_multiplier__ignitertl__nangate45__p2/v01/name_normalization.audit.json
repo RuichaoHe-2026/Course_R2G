@@ -1,0 +1,22 @@
+{
+  "floorplan_def": {
+    "COMPONENTS": 258,
+    "NETS": 272,
+    "PINS": 34
+  },
+  "place_def": {
+    "COMPONENTS": 292,
+    "NETS": 306,
+    "PINS": 34
+  },
+  "cts_def": {
+    "COMPONENTS": 292,
+    "NETS": 306,
+    "PINS": 34
+  },
+  "route_def": {
+    "COMPONENTS": 789,
+    "NETS": 306,
+    "PINS": 34
+  }
+}
